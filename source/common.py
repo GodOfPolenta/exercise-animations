@@ -162,7 +162,7 @@ def skull(t):
 @add('chinup','chin-up','Trazioni supine',M(['latissimus','biceps'],['teres-major','brachialis','trapezius',FA]),(-24,-4,(0,.2,1.2),2.7),(156,4,(0,.2,1.2),2.7),down=1.2,up=1.9,low=.35,high=.35)
 def chinup(t):
     """Palms towards the face, hands at shoulder width; the elbows come down in front of the body."""
-    s=S(); zb=2.20; g=.215; lean=mix(-2,-15,t); R=upright(lean); sh=A(0,mix(-.01,-.170,t),zb-mix(.607,.115,t)); s.torso(sh-R@A(0,0,.462),R); hip=s.fr["pelvis"][0]
+    s=S(); zb=2.20; g=.215; lean=mix(-2,-15,t); R=upright(lean); sh=A(0,mix(-.01,-.170,t),zb-mix(.590,.115,t)); s.torso(sh-R@A(0,0,.462),R); hip=s.fr["pelvis"][0]
     for m in(-1,1): s.leg(m,hip+A(m*.07,-.16,-.80),A(0,.55,-1),Y,up=A(0,.6,.8)); s.arm(m,A(m*g,0,zb),A(m*.42,.55,-1),-Y)
     moves.rack(s,0,1.05,2.25,.60,zbar=zb); s.head(mix(.02,.22,t)); s.folds(); return s,None
 
