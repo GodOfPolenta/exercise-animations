@@ -965,10 +965,10 @@
     "main": "front",
     "equipment": [],
     "prime": [
-      "pectoralis",
-      "triceps"
+      "pectoralis"
     ],
     "helper": [
+      "triceps",
       "deltoid-ant",
       "rectus-abdominis",
       "serratus"
