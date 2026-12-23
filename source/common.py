@@ -35,7 +35,7 @@ def dbrow(t):
     sl,sr=s.sho(-1),s.sho(1); s.arm(-1,A(sl[0]-.005,sl[1]+.045,top+.023),A(-.35,-1,0),-Z-Y*.12,flat=unit(Y-Z*.12))
     h=mix(sr+A(.012,.0,-ARM_),hip+R@A(.262,.075,.165),t)+Y*.025*np.sin(np.pi*t); s.arm(1,h,R@A(.16,-1,-.25),-X,bar=Y); s.dumbbell(110,h,Y); s.head(.28); s.folds(); return s,None
 
-@add('pushup','push-up','Piegamenti sulle braccia',M(['pectoralis','triceps'],['deltoid-ant','serratus','rectus-abdominis']),(-62,10,(0,-.5,.3),2.1),(-118,26,(0,-.5,.3),2.1),down=1.6,low=.25,up=1.2,high=.35)
+@add('pushup','push-up','Piegamenti sulle braccia',M(['pectoralis'],['triceps','deltoid-ant','serratus','rectus-abdominis']),(-62,10,(0,-.5,.3),2.1),(-118,26,(0,-.5,.3),2.1),down=1.6,low=.25,up=1.2,high=.35)
 def pushup(t):
     """One straight line from head to heels; hands under the shoulders, elbows about 45 degrees from the trunk."""
     s=S(); L=.462+.8595; p=np.radians(66); toe=A(0,np.cos(p),-np.sin(p)); up=A(0,np.sin(p),np.cos(p)); q=.015*Z-toe*.13+up*.09; z=mix(.576,.215,t)   # the feet do not move: the body turns about the ankles
@@ -50,7 +50,7 @@ def incdb(t):
     for m in(-1,1):
         s.leg(m,A(m*.22,.50,.09),unit(A(m*.25,1,0)),A(m*.2,.8,1)); d=slerp(A(m*.10,.02,1),slerp(A(m*.6,.30,.45),A(m*.68,.42,-.52),q),q)
         e=s.sho(m)+unit(d)*UPPER; w=unit(A(-m*.10*np.sin(np.pi*q)-m*.03,.0,1)); h=e+w*(ARM_-UPPER); s.arm(m,h,A(m*.7,.4,-1),Y,el=e); s.dumbbell(110+5*(m>0),h,X)
-    moves.adjustable_bench(s,hip-f*.110+b*((.110*Rt[2,1]-.104)/b[2]),b,.42,.80); s.head(.04); s.folds(crunch=.2); return s,None
+    moves.adjustable_bench(s,hip-f*.110+b*((.110*Rt[2,1]-.104)/b[2]),b,.42,.80); s.head(-.04,back=.03); s.folds(crunch=.2); return s,None
 
 @add('goblet','goblet-squat','Goblet squat',M([QUAD,GL],['adductors',HAM,ES,'deltoid-ant']),(-38,8,(0,0,.8),1.9),(-142,8,(0,0,.8),1.9))
 def goblet(t):
@@ -72,9 +72,9 @@ def bbcurl(t):
 @add('dbcurl','dumbbell-curl','Curl con manubri',M(['biceps'],['brachialis',FA]),(-36,6,(0,.05,.9),1.95),(-140,8,(0,.05,.9),1.95),down=1.2,up=2.0,low=.3,high=.35)
 def dbcurl(t):
     """Palms look at the thighs at the bottom and turn up on the way: at the top they face the shoulders."""
-    s=S(); stand(s,.12,12,.0,1); a=np.radians(mix(9,134,t)); d=A(0,np.sin(a),-np.cos(a)); up=A(0,np.cos(a),np.sin(a)); q=np.clip(t/.6,0,1); q=q*q*(3-2*q)
+    s=S(); stand(s,.12,12,.0,1); a=np.radians(mix(9,134,t)); d=A(0,np.sin(a),-np.cos(a)); up=A(0,np.cos(a),np.sin(a)); q=np.clip((t-.08)/.62,0,1); q=q*q*(3-2*q); d=unit(d); out=.085*(1-t)**2
     for i,m in enumerate((-1,1)):
-        e=s.sho(m)+unit(A(m*.10,.09,-1))*UPPER; c=np.radians(mix(8,84,q)); n=unit(-X*m*np.cos(c)+up*np.sin(c)); ax=unit(np.cross(d,n)); h=e+d*FORE; s.arm(m,h,palm=n,bar=ax,el=e); s.dumbbell(110+5*i,h,ax)
+        f=unit(d+X*m*out); e=s.sho(m)+unit(A(m*.14,.09,-1))*UPPER; c=np.radians(mix(8,84,q)); n=-X*m*np.cos(c)+up*np.sin(c); n=unit(n-f*(n@f)); ax=unit(np.cross(f,n)); h=e+f*FORE; s.arm(m,h,palm=n,bar=ax,el=e); s.dumbbell(110+5*i,h,ax)
     s.head(); s.folds(); return s,None
 
 @add('dbbench','dumbbell-bench-press','Panca piana con manubri',M(['pectoralis'],['triceps','deltoid-ant','serratus']),(-50,20,(0,-.2,.6),2.0),(-122,24,(0,-.2,.6),2.0))
@@ -103,7 +103,7 @@ def incbb(t):
     s=S(); Rt=upright(35-90); hip=A(0,0,.565); s.torso(hip,Rt); f=Rt[:,1]; b=Rt[:,2]; g=.325; sh=s.sho(1)*A(0,1,1); lo=hip+Rt@A(0,.150,.390); hi=sh+A(0,.02,.604); u=1-t
     bar=A(0,lo[1]+(hi[1]-lo[1])*u**.8,mix(hi[2],lo[2],t)); s.barbell(bar)
     for m in(-1,1): s.leg(m,A(m*.24,.50,.09),unit(A(m*.3,1,0)),A(m*.25,.8,1)); s.arm(m,bar+X*m*g,A(m*.62,.45*t+.35*u,-t-.3*u),unit(Y+Z*.25))
-    moves.adjustable_bench(s,hip-f*.110+b*((.110*Rt[2,1]-.104)/b[2]),b,.42,.80); s.head(.04); s.folds(crunch=.2); return s,None
+    moves.adjustable_bench(s,hip-f*.110+b*((.110*Rt[2,1]-.104)/b[2]),b,.42,.80); s.head(-.04,back=.03); s.folds(crunch=.2); return s,None
 
 @add('cgbench','close-grip-bench-press','Panca piana presa stretta',M(['triceps'],['pectoralis','deltoid-ant']),(-52,22,(0,-.2,.6),2.1),(-124,26,(0,-.2,.6),2.1))
 def cgbench(t):
@@ -112,14 +112,14 @@ def cgbench(t):
     for m in(-1,1): toe=unit(A(m*.42,1,0)); s.leg(m,A(m*.30,.40,.09),toe,A(m*.25,.6,1)); s.arm(m,bar+X*m*g,A(m*.34,.80*t+.55*u,-t-.25*u),Y)
     s.head(-.20,back=.004); s.folds(); return s,None
 
-@add('cablefly','cable-fly','Croci ai cavi in piedi',M(['pectoralis'],['deltoid-ant','serratus']),(-24,8,(0,.1,1.05),3.2),(-156,10,(0,.1,1.05),3.2),down=1.2,up=1.9,low=.35,high=.35)
+@add('cablefly','cable-fly','Croci ai cavi in piedi',M(['pectoralis'],['deltoid-ant','serratus']),(-16,8,(0,.1,1.05),3.0),(-142,10,(0,.1,1.05),3.0),down=1.2,up=1.9,low=.35,high=.35)
 def cablefly(t):
     """The elbows keep the same slight bend: the arms close like a hug, the hands meet in front of the lower chest."""
     s=S(); lean=12; s.torso(A(0,-.02,.915),upright(lean)); s.leg(-1,A(-.10,.22,.09),Y,Y); toe=unit(A(.1,1,-.42)); s.leg(1,A(.10,-.36,.138),toe,Y,up=A(0,.42,1)); o,R=s.fr['torso']; r=.572
     for i,m in enumerate((-1,1)):
         sh=s.sho(m); d0=unit(A(m*.95,-.10,.06)); d1=unit(o+R@A(m*.045,.50,.27)-sh); mid=unit(A(m*.62,.80,-.12)); q=t; d=slerp(slerp(d0,mid,q),slerp(mid,d1,q),q); h=sh+d*r
         pal=slerp(unit(A(-m*.05,1,-.05)),-X*m,q); n=unit(pal-d*(pal@d)); ax=unit(np.cross(d,n)); s.arm(m,h,slerp(A(m*.05,-1,-.12),A(m*1,-.1,-.10),q),n,bar=ax)
-        p=column(s,A(m*1.42,-.12,0),-X*m,.05+.30*t,1,True,g=60 if m<0 else 124,out=.34,h=1.98); s.cyl(90+i,h-ax*.055,h+ax*.055,.0145); g=unit(p-h); k=h+g*.115; s.cone(92+i,h-ax*.055,k,.006,.006); s.cone(94+i,h+ax*.055,k,.006,.006); s.line(96+i,k,p)
+        p=column(s,A(m*1.26,.10,0),-X*m,.05+.30*t,1,True,g=60 if m<0 else 124,out=.34,h=1.98); s.cyl(90+i,h-ax*.055,h+ax*.055,.0145); g=unit(p-h); k=h+g*.115; s.cone(92+i,h-ax*.055,k,.006,.006); s.cone(94+i,h+ax*.055,k,.006,.006); s.line(96+i,k,p)
     s.head(.0); s.folds(); return s,None
 
 @add('facepull','face-pull','Face pull',M(['deltoid-post','trapezius'],['infraspinatus','teres-major','deltoid-lat']),(40,8,(0,.3,1.1),2.4),(142,10,(0,.3,1.1),2.4),down=1.2,up=1.9,low=.4,high=.35)
@@ -159,7 +159,7 @@ def skull(t):
     for m in(-1,1): e,h,n1,bar=H[m]; s.arm(m,h,palm=n1,el=e,bar=bar,bend=w)
     s.ezbar(c,Nb); s.head(-.20,back=.004); s.folds(); return s,None
 
-@add('chinup','chin-up','Trazioni supine',M(['latissimus','biceps'],['teres-major','brachialis','trapezius',FA]),(-24,-4,(0,.2,1.2),2.7),(156,4,(0,.2,1.2),2.7),down=1.2,up=1.9,low=.35,high=.35)
+@add('chinup','chin-up','Trazioni supine',M(['latissimus','biceps'],['teres-major','brachialis','trapezius',FA]),(-7,-4,(0,.2,1.2),2.7),(156,4,(0,.2,1.2),2.7),down=1.2,up=1.9,low=.35,high=.35)
 def chinup(t):
     """Palms towards the face, hands at shoulder width; the elbows come down in front of the body."""
     s=S(); zb=2.20; g=.215; lean=mix(-2,-15,t); R=upright(lean); sh=A(0,mix(-.01,-.170,t),zb-mix(.590,.115,t)); s.torso(sh-R@A(0,0,.462),R); hip=s.fr["pelvis"][0]
@@ -182,4 +182,4 @@ def slbridge(t):
     s=S(); th=np.radians(mix(0,27,t)); zc=A(0,-np.cos(th),-np.sin(th)); fr=A(0,-np.sin(th),np.cos(th)); R=np.stack([X,fr,zc],1); hip=A(0,-.462,.108)-zc*.462; s.torso(hip,R); s.leg(1,A(.10,.40,.09),unit(A(.05,1,0)),A(.05,.1,1))
     ph=np.radians(mix(40,27,t)); u=A(0,np.cos(ph),np.sin(ph)); f=A(0,-np.sin(ph),np.cos(ph)); s.leg(-1,s.fr['pelvis'][0]+s.fr['pelvis'][1]@A(-.088,0,0)+u*.857,unit(f+u*.35),f,up=unit(-u+f*.35))
     for m in(-1,1): q=s.sho(m); s.arm(m,A(m*.32,q[1]+.560,.026),A(m*1,-.1,.2),-Z,flat=unit(A(m*.05,1,0)))
-    mat(s,-.95,.95,.42); s.head(mix(.05,-.12,t),back=.026); s.folds(); return s,None
+    mat(s,-.95,.95,.42); s.head(mix(.05,-.36,t),neck=A(0,mix(-.022,.012,t),.50),back=mix(.026,-.012,t)); s.folds(); return s,None
