@@ -191,7 +191,8 @@
       "trapezius"
     ],
     "free_exercise_db": [
-      "Lying_Rear_Delt_Raise"
+      "Lying_Rear_Delt_Raise",
+      "Reverse_Flyes"
     ],
     "names": []
   },
@@ -257,7 +258,10 @@
     "free_exercise_db": [
       "Leverage_Chest_Press"
     ],
-    "names": []
+    "names": [
+      "converging chest press (machine)",
+      "chest press convergente (macchina)"
+    ]
   },
   "jammer-shoulder-press": {
     "name_en": "Jammer arm shoulder press",
