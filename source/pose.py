@@ -145,7 +145,7 @@ class Body:
         J=b.J; R,t,_=hx; n,fu=g1['n'],g1['fu']; pk=unit(g1['pk']); flat=g1['flat']
         for j in range(2,6):
             P=[J[f'{l}-finger-{j}-{e}'] for e in(1,2,3,4)]; p=R@P[0]+t; an=(8,16,22) if flat else (72,158,222)
-            if g1.get('rel'): an=(22+4*j,48+6*j,66+7*j)
+            if g1.get('rel'): an=(14+3*j,32+5*j,44+6*j)
             if g1.get('gp'): an=g1['gp']['ang'][j]
             for e in range(3):
                 d0=unit(P[e+1]-P[e]); a=np.radians(an[e]); d1=fu*np.cos(a)+n*np.sin(a)+pk*(g1['gp']['lean'][j] if g1.get('gp') else 0); s0=unit(g0['pk']-d0*(g0['pk']@d0)); Rf=fr3(d1,pk)@fr3(d0,s0).T; X[f'finger{j}-{e+1}.{c}']=(Rf,p-Rf@P[e],None); p=p+Rf@(P[e+1]-P[e])
