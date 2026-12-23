@@ -876,5 +876,464 @@
       "front plank",
       "plank frontale"
     ]
+  },
+  "deadlift": {
+    "name_en": "Deadlift",
+    "name_it": "Stacco da terra",
+    "main": "back",
+    "equipment": [
+      "barbell"
+    ],
+    "prime": [
+      "biceps-femoris",
+      "erector-spinae",
+      "gluteus-maximus",
+      "semitendinosus"
+    ],
+    "helper": [
+      "adductors",
+      "brachioradialis",
+      "forearm-flexors",
+      "rectus-femoris",
+      "trapezius",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "free_exercise_db": [
+      "Barbell_Deadlift"
+    ],
+    "names": [
+      "stacco da terra",
+      "stacchi da terra"
+    ]
+  },
+  "barbell-row": {
+    "name_en": "Barbell row",
+    "name_it": "Rematore con bilanciere",
+    "main": "back",
+    "equipment": [
+      "barbell"
+    ],
+    "prime": [
+      "latissimus",
+      "trapezius"
+    ],
+    "helper": [
+      "biceps",
+      "brachialis",
+      "deltoid-post",
+      "erector-spinae",
+      "infraspinatus",
+      "teres-major"
+    ],
+    "free_exercise_db": [
+      "Bent_Over_Barbell_Row"
+    ],
+    "names": [
+      "rematore con bilanciere"
+    ]
+  },
+  "one-arm-dumbbell-row": {
+    "name_en": "One-arm dumbbell row",
+    "name_it": "Rematore con manubrio a un braccio",
+    "main": "back",
+    "equipment": [
+      "dumbbells",
+      "bench"
+    ],
+    "prime": [
+      "latissimus",
+      "trapezius"
+    ],
+    "helper": [
+      "biceps",
+      "brachialis",
+      "deltoid-post",
+      "infraspinatus",
+      "teres-major"
+    ],
+    "free_exercise_db": [
+      "One-Arm_Dumbbell_Row"
+    ],
+    "names": [
+      "rematore con manubrio"
+    ]
+  },
+  "push-up": {
+    "name_en": "Push-up",
+    "name_it": "Piegamenti sulle braccia",
+    "main": "front",
+    "equipment": [],
+    "prime": [
+      "pectoralis",
+      "triceps"
+    ],
+    "helper": [
+      "deltoid-ant",
+      "rectus-abdominis",
+      "serratus"
+    ],
+    "free_exercise_db": [
+      "Pushups"
+    ],
+    "names": [
+      "push up",
+      "piegamenti",
+      "flessioni"
+    ]
+  },
+  "incline-dumbbell-press": {
+    "name_en": "Incline dumbbell press",
+    "name_it": "Panca inclinata con manubri",
+    "main": "front",
+    "equipment": [
+      "dumbbells",
+      "bench"
+    ],
+    "prime": [
+      "pectoralis"
+    ],
+    "helper": [
+      "deltoid-ant",
+      "triceps"
+    ],
+    "free_exercise_db": [
+      "Incline_Dumbbell_Press"
+    ],
+    "names": [
+      "panca inclinata con manubri"
+    ]
+  },
+  "goblet-squat": {
+    "name_en": "Goblet squat",
+    "name_it": "Goblet squat",
+    "main": "front",
+    "equipment": [
+      "dumbbells"
+    ],
+    "prime": [
+      "gluteus-maximus",
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "helper": [
+      "adductors",
+      "biceps-femoris",
+      "deltoid-ant",
+      "erector-spinae",
+      "semitendinosus"
+    ],
+    "free_exercise_db": [
+      "Goblet_Squat"
+    ],
+    "names": []
+  },
+  "barbell-curl": {
+    "name_en": "Barbell curl",
+    "name_it": "Curl con bilanciere",
+    "main": "front",
+    "equipment": [
+      "barbell"
+    ],
+    "prime": [
+      "biceps"
+    ],
+    "helper": [
+      "brachialis",
+      "brachioradialis",
+      "forearm-flexors"
+    ],
+    "free_exercise_db": [
+      "Barbell_Curl"
+    ],
+    "names": [
+      "curl con bilanciere"
+    ]
+  },
+  "dumbbell-curl": {
+    "name_en": "Dumbbell curl",
+    "name_it": "Curl con manubri",
+    "main": "front",
+    "equipment": [
+      "dumbbells"
+    ],
+    "prime": [
+      "biceps"
+    ],
+    "helper": [
+      "brachialis",
+      "brachioradialis",
+      "forearm-flexors"
+    ],
+    "free_exercise_db": [
+      "Dumbbell_Bicep_Curl"
+    ],
+    "names": [
+      "curl con manubri"
+    ]
+  },
+  "dumbbell-bench-press": {
+    "name_en": "Dumbbell bench press",
+    "name_it": "Panca piana con manubri",
+    "main": "front",
+    "equipment": [
+      "dumbbells",
+      "bench"
+    ],
+    "prime": [
+      "pectoralis"
+    ],
+    "helper": [
+      "deltoid-ant",
+      "serratus",
+      "triceps"
+    ],
+    "free_exercise_db": [
+      "Dumbbell_Bench_Press"
+    ],
+    "names": [
+      "panca piana con manubri"
+    ]
+  },
+  "dumbbell-shrug": {
+    "name_en": "Dumbbell shrug",
+    "name_it": "Scrollate con manubri",
+    "main": "back",
+    "equipment": [
+      "dumbbells"
+    ],
+    "prime": [
+      "trapezius"
+    ],
+    "helper": [
+      "brachioradialis",
+      "forearm-flexors"
+    ],
+    "free_exercise_db": [
+      "Dumbbell_Shrug"
+    ],
+    "names": [
+      "scrollate con manubri"
+    ]
+  },
+  "incline-barbell-press": {
+    "name_en": "Incline barbell press",
+    "name_it": "Panca inclinata con bilanciere",
+    "main": "front",
+    "equipment": [
+      "barbell",
+      "bench"
+    ],
+    "prime": [
+      "pectoralis"
+    ],
+    "helper": [
+      "deltoid-ant",
+      "triceps"
+    ],
+    "free_exercise_db": [
+      "Barbell_Incline_Bench_Press_-_Medium_Grip"
+    ],
+    "names": [
+      "panca inclinata con bilanciere"
+    ]
+  },
+  "close-grip-bench-press": {
+    "name_en": "Close-grip bench press",
+    "name_it": "Panca piana presa stretta",
+    "main": "front",
+    "equipment": [
+      "barbell",
+      "bench"
+    ],
+    "prime": [
+      "triceps"
+    ],
+    "helper": [
+      "deltoid-ant",
+      "pectoralis"
+    ],
+    "free_exercise_db": [
+      "Close-Grip_Barbell_Bench_Press"
+    ],
+    "names": [
+      "panca presa stretta"
+    ]
+  },
+  "cable-fly": {
+    "name_en": "Cable fly",
+    "name_it": "Croci ai cavi in piedi",
+    "main": "front",
+    "equipment": [
+      "cable"
+    ],
+    "prime": [
+      "pectoralis"
+    ],
+    "helper": [
+      "deltoid-ant",
+      "serratus"
+    ],
+    "free_exercise_db": [
+      "Cable_Crossover"
+    ],
+    "names": [
+      "croci ai cavi"
+    ]
+  },
+  "face-pull": {
+    "name_en": "Face pull",
+    "name_it": "Face pull",
+    "main": "back",
+    "equipment": [
+      "cable"
+    ],
+    "prime": [
+      "deltoid-post",
+      "trapezius"
+    ],
+    "helper": [
+      "deltoid-lat",
+      "infraspinatus",
+      "teres-major"
+    ],
+    "free_exercise_db": [
+      "Face_Pull"
+    ],
+    "names": []
+  },
+  "bulgarian-split-squat": {
+    "name_en": "Bulgarian split squat",
+    "name_it": "Squat bulgaro",
+    "main": "front",
+    "equipment": [
+      "dumbbells",
+      "bench"
+    ],
+    "prime": [
+      "gluteus-maximus",
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "helper": [
+      "adductors",
+      "biceps-femoris",
+      "semitendinosus",
+      "soleus"
+    ],
+    "free_exercise_db": [],
+    "names": [
+      "bulgarian split squat",
+      "squat bulgaro"
+    ]
+  },
+  "front-squat": {
+    "name_en": "Front squat",
+    "name_it": "Front squat",
+    "main": "front",
+    "equipment": [
+      "barbell",
+      "rack"
+    ],
+    "prime": [
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "helper": [
+      "adductors",
+      "erector-spinae",
+      "gluteus-maximus",
+      "soleus"
+    ],
+    "free_exercise_db": [
+      "Front_Barbell_Squat"
+    ],
+    "names": []
+  },
+  "skull-crusher": {
+    "name_en": "Skull crusher",
+    "name_it": "French press alla panca",
+    "main": "front",
+    "equipment": [
+      "ez-bar",
+      "bench"
+    ],
+    "prime": [
+      "triceps"
+    ],
+    "helper": [],
+    "free_exercise_db": [
+      "EZ-Bar_Skullcrusher"
+    ],
+    "names": [
+      "french press"
+    ]
+  },
+  "chin-up": {
+    "name_en": "Chin-up",
+    "name_it": "Trazioni supine",
+    "main": "back",
+    "equipment": [
+      "pull-up-bar"
+    ],
+    "prime": [
+      "biceps",
+      "latissimus"
+    ],
+    "helper": [
+      "brachialis",
+      "brachioradialis",
+      "forearm-flexors",
+      "teres-major",
+      "trapezius"
+    ],
+    "free_exercise_db": [
+      "Chin-Up"
+    ],
+    "names": [
+      "trazioni supine"
+    ]
+  },
+  "straight-arm-pulldown": {
+    "name_en": "Straight-arm pulldown",
+    "name_it": "Pulldown a braccia tese",
+    "main": "back",
+    "equipment": [
+      "cable"
+    ],
+    "prime": [
+      "latissimus"
+    ],
+    "helper": [
+      "deltoid-post",
+      "teres-major",
+      "triceps"
+    ],
+    "free_exercise_db": [
+      "Straight-Arm_Pulldown"
+    ],
+    "names": []
+  },
+  "single-leg-glute-bridge": {
+    "name_en": "Single-leg glute bridge",
+    "name_it": "Ponte glutei a una gamba",
+    "main": "front",
+    "equipment": [],
+    "prime": [
+      "gluteus-maximus"
+    ],
+    "helper": [
+      "biceps-femoris",
+      "gluteus-medius",
+      "rectus-abdominis",
+      "semitendinosus"
+    ],
+    "free_exercise_db": [
+      "Single_Leg_Glute_Bridge"
+    ],
+    "names": []
   }
 }

@@ -12,20 +12,20 @@ def add(name,id,it,muscles,cam0,cam1,down=1.9,low=.25,up=1.2,high=.5,cyclic=Fals
         setattr(moves,name,f); VW[name]=(muscles,cam0,cam1); return f
     return d
 S=lambda:moves.Scene()
-def station(s,y0,k,zb=1.30,top=2.10):
+def station(s,y0,k,zb=1.30,top=2.10,out=.40):
     """Pull-up and dip tower: two uprights, dip arms with upright grips at the ends, back pad, and on top a wide bar joined to the frame by two short arms (the neutral grips). k=+1: the arms come towards +y."""
     P=lambda x,a,z:A(x,y0+k*a,z); g=.255; gd=.300
     for i,m in enumerate((-1,1)):
         s.tube(60+i,P(m*gd,0,.03),P(m*gd,0,top+.03),.028); s.cyl(62+i,P(m*gd,0,zb),P(m*gd,.56,zb),.0165,.006); s.cyl(64+i,P(m*gd,.545,zb-.01),P(m*gd,.545,zb+.13),.0165,.006)
-        s.box(66+i,P(m*gd,.17,zb+.050),np.eye(3),A(.05,.13,.022),.012); s.tube(68+i,P(m*gd,-.30,.03),P(m*gd,.78,.03),.03,Z); s.cyl(76+i,P(m*g,0,top),P(m*g,.40,top),.0165,.004)
+        s.box(66+i,P(m*gd,.17,zb+.050),np.eye(3),A(.05,.13,.022),.012); s.tube(68+i,P(m*gd,-.30,.03),P(m*gd,.78,.03),.03,Z); s.cyl(76+i,P(m*g,0,top),P(m*g,out,top),.0165,.004)
     for i,z in enumerate((zb-.16,1.78,top)): s.tube((70,71,82)[i],P(-gd,0,z),P(gd,0,z),.026)
     s.tube(72,P(-.50,-.30,.03),P(.50,-.30,.03),.03); s.tube(73,P(-.50,.78,.03),P(.50,.78,.03),.03); s.box(74,P(0,.055,1.56),np.eye(3),A(.12,.030,.23),.014)
-    s.cyl(78,P(-.42,.40,top),P(.42,.40,top),.0165,.004); [s.cone(79+i,P(m*.42,.40,top),P(m*.55,.36,top-.07),.0165,.0165) for i,m in enumerate((-1,1))]
-@add('dip','triceps-dip','Dip',VW['dip'][0],*VW['dip'][1:])
+    s.cyl(78,P(-.42,out,top),P(.42,out,top),.0165,.004); [s.cone(79+i,P(m*.42,out,top),P(m*.55,out-.04,top-.07),.0165,.0165) for i,m in enumerate((-1,1))]
+@add("dip","triceps-dip","Dip",VW["dip"][0],(-82,6,(0,.05,1.1),2.5),(-132,8,(0,.05,1.1),2.5))
 def dip(t):
     s=S(); zb=1.30; dz=mix(.620,.365,t); lean=mix(3,20,t); R=upright(lean); sh=A(0,mix(.02,.125,t),zb+dz); s.torso(sh-R@A(0,0,.462),R); hip=s.fr['pelvis'][0]
     for m in(-1,1): s.leg(m,hip+A(m*.055,-.20,-.77),A(0,.75,-.7),Y,up=A(0,.7,.75)); s.arm(m,A(m*.300,.02,zb),A(m*.06,-1,-.05),-X*m,bar=Y)
-    station(s,-.42,1); s.head(np.radians(lean)*.6); s.folds(); return s,None
+    station(s,.50,-1,out=.15); s.head(np.radians(lean)*.6); s.folds(); return s,None
 _bar=moves.pullup
 @add('pullupbar','pull-up-bar','Trazioni alla sbarra',VW['pullup'][0],*VW['pullup'][1:],down=1.2,up=1.9)
 def pullupbar(t): return _bar(t)
