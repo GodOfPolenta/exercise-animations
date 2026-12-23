@@ -1,0 +1,35 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+"""heat3d.py OUT [px]: standing 3D man for the workout heatmap, front and back, no active muscles: body-<side>.webp (transparent) plus
+body-<side>-map.png in the same frame, a lossless grey picture whose value is the number of the muscle (0 = none, no smoothing); numbers.json: number -> name."""
+from ren import *; import os,json
+from PIL import Image
+OUT=sys.argv[1]; PX=int(sys.argv[2]) if len(sys.argv)>2 else 1400; os.makedirs(OUT,exist_ok=True)
+def figure(t):
+    """Relaxed standing pose, arms a little away from the body, palms towards the thighs and slightly forward."""
+    M=moves; s=M.Scene(); M.stand(s,.125,14,.0,1)
+    for m in(-1,1):
+        a,b=np.radians(19),np.radians(15); e=s.sho(m)+unit(A(m*np.sin(a),-.02,-np.cos(a)))*M.UPPER; d=unit(A(m*np.sin(b),.13,-np.cos(b))); s.arm(m,e+d*M.FORE,palm=unit(A(-m*.8,.6,0)),el=e)
+    s.head(.0); return s,None
+moves.figure=figure; VW['figure']=({},(0,0,(0,0,.93),1.95),(180,0,(0,0,.93),1.95))
+z=Studio(PX,64); z.frame('figure',0,[0,1],[OUT+'/f.png',OUT+'/b.png'],active={})
+names=sorted(set(look.NM.values())); num={i+1:n for i,n in enumerate(names)}; own=np.array([look.NM[int(g)] for g in look.ids]); D=np.stack([look.S[:,own==n].min(1) for n in names],1)
+none=look.head+look.hand+look.foot; me=z.f.data; mt=bpy.data.materials.new('n'); mt.use_nodes=True; N=mt.node_tree.nodes; N.clear(); L=mt.node_tree.links.new
+em=N.new('ShaderNodeEmission'); o=N.new('ShaderNodeOutputMaterial'); L(em.outputs[0],o.inputs[0]); c=N.new('ShaderNodeCombineColor'); L(c.outputs[0],em.inputs[0]); at=[N.new('ShaderNodeAttribute') for _ in range(3)]; [L(a.outputs['Fac'],c.inputs[i]) for i,a in enumerate(at)]
+C=np.concatenate([D,none[:,None]],1); C=np.pad(C,((0,0),(0,-C.shape[1]%3)))+1.   # +1: distances stay positive
+for k in range(C.shape[1]): me.attributes.new(f'd{k}','FLOAT','POINT').data.foreach_set('value',C[z.pm,k].astype(np.float32))
+me.materials.clear(); me.materials.append(mt); s=z.s; s.cycles.samples=1; s.cycles.use_denoising=False; s.cycles.pixel_filter_type='BOX'; s.cycles.filter_width=.01; q=s.render.image_settings; q.file_format='OPEN_EXR'; q.color_depth='32'; q.color_mode='RGBA'
+for g in s.collection.objects:
+    if g.type=='MESH' and g is not z.f: g.hide_render=True
+F={}
+for i,w in enumerate('fb'):
+    X=[]
+    for k in range(0,C.shape[1],3):
+        for j in range(3): at[j].attribute_name=f'd{k+j}'
+        cam(s,*VW['figure'][1+i]); s.render.filepath=f'{OUT}/x.exr'; bpy.ops.render.render(write_still=True); im=bpy.data.images.load(f'{OUT}/x.exr',check_existing=False); a=np.empty(PX*PX*4,np.float32); im.pixels.foreach_get(a); bpy.data.images.remove(im); X.append(a.reshape(PX,PX,4)[::-1])
+    al=X[0][...,3]>.5; Y=np.concatenate([x[...,:3] for x in X],2)-1; d=Y[...,:len(names)]; h=Y[...,len(names)]; m=np.where(al&((.085-d.min(2))*.6-.03*h>0)&(h<.5),d.argmin(2)+1,0).astype(np.uint8); F[w]=m
+os.remove(OUT+'/x.exr'); B=[]
+for w in 'fb': B.append(Image.open(f'{OUT}/{w}.png').convert('RGBA'))
+a=np.maximum(np.array(B[0])[...,3],np.array(B[1])[...,3])>8; ys,xs=np.where(a); half=max(PX/2-xs.min(),xs.max()-PX/2)+10; box=(int(PX/2-half),max(0,ys.min()-10),int(PX/2+half),min(PX,ys.max()+11))
+for w,n,b in zip('fb',('front','back'),B):
+    b.crop(box).save(f'{OUT}/body-{n}.webp',quality=90,method=6); Image.fromarray(F[w],'L').crop(box).save(f'{OUT}/body-{n}-map.png'); os.remove(f'{OUT}/{w}.png'); u=np.unique(F[w]); print(n,b.crop(box).size,[num[i] for i in u if i])
+json.dump(num,open(OUT+'/numbers.json','w'),indent=1)

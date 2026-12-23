@@ -1,0 +1,334 @@
+{
+ "adductors": {
+  "it": "Adduttori",
+  "group": "legs",
+  "front": [
+   "left",
+   "right"
+  ],
+  "back": [
+   "left",
+   "right"
+  ]
+ },
+ "biceps": {
+  "it": "Bicipite",
+  "group": "arms",
+  "front": [
+   "left",
+   "right"
+  ],
+  "back": [
+   "left",
+   "right"
+  ]
+ },
+ "biceps-femoris": {
+  "it": "Bicipite femorale",
+  "group": "legs",
+  "back": [
+   "left",
+   "right"
+  ]
+ },
+ "brachialis": {
+  "it": "Brachiale",
+  "group": "arms",
+  "front": [
+   "left",
+   "right"
+  ],
+  "back": [
+   "left",
+   "right"
+  ]
+ },
+ "brachioradialis": {
+  "it": "Brachioradiale",
+  "group": "arms",
+  "front": [
+   "left",
+   "right"
+  ]
+ },
+ "deltoid-ant": {
+  "it": "Deltoide anteriore",
+  "group": "shoulders",
+  "front": [
+   "left",
+   "right"
+  ]
+ },
+ "deltoid-lat": {
+  "it": "Deltoide laterale",
+  "group": "shoulders",
+  "front": [
+   "left",
+   "right"
+  ],
+  "back": [
+   "left",
+   "right"
+  ]
+ },
+ "deltoid-post": {
+  "it": "Deltoide posteriore",
+  "group": "shoulders",
+  "back": [
+   "left",
+   "right"
+  ]
+ },
+ "erector-spinae": {
+  "it": "Erettori spinali",
+  "group": "back",
+  "back": [
+   "left",
+   "right"
+  ]
+ },
+ "forearm-extensors": {
+  "it": "Estensori dell'avambraccio",
+  "group": "arms",
+  "front": [
+   "left",
+   "right"
+  ],
+  "back": [
+   "left",
+   "right"
+  ]
+ },
+ "forearm-flexors": {
+  "it": "Flessori dell'avambraccio",
+  "group": "arms",
+  "front": [
+   "left",
+   "right"
+  ],
+  "back": [
+   "left",
+   "right"
+  ]
+ },
+ "gastrocnemius": {
+  "it": "Gastrocnemio",
+  "group": "legs",
+  "front": [
+   "left",
+   "right"
+  ],
+  "back": [
+   "left",
+   "right"
+  ]
+ },
+ "gluteus-maximus": {
+  "it": "Grande gluteo",
+  "group": "legs",
+  "back": [
+   "left",
+   "right"
+  ]
+ },
+ "gluteus-medius": {
+  "it": "Medio gluteo",
+  "group": "legs",
+  "front": [
+   "left",
+   "right"
+  ],
+  "back": [
+   "left",
+   "right"
+  ]
+ },
+ "infraspinatus": {
+  "it": "Sottospinato",
+  "group": "back",
+  "back": [
+   "left",
+   "right"
+  ]
+ },
+ "latissimus": {
+  "it": "Gran dorsale",
+  "group": "back",
+  "front": [
+   "left",
+   "right"
+  ],
+  "back": [
+   "left",
+   "right"
+  ]
+ },
+ "neck": {
+  "it": "Collo",
+  "group": "neck",
+  "front": [
+   "left",
+   "right"
+  ],
+  "back": [
+   "left",
+   "right"
+  ]
+ },
+ "obliques": {
+  "it": "Obliqui",
+  "group": "core",
+  "front": [
+   "left",
+   "right"
+  ],
+  "back": [
+   "left",
+   "right"
+  ]
+ },
+ "pectoralis": {
+  "it": "Gran pettorale",
+  "group": "chest",
+  "front": [
+   "left",
+   "right"
+  ]
+ },
+ "peroneus": {
+  "it": "Peroneo",
+  "group": "legs",
+  "front": [
+   "left",
+   "right"
+  ],
+  "back": [
+   "left",
+   "right"
+  ]
+ },
+ "rectus-abdominis": {
+  "it": "Retto dell'addome",
+  "group": "core",
+  "front": [
+   "left",
+   "right"
+  ]
+ },
+ "rectus-femoris": {
+  "it": "Retto femorale",
+  "group": "legs",
+  "front": [
+   "left",
+   "right"
+  ]
+ },
+ "sartorius": {
+  "it": "Sartorio",
+  "group": "legs",
+  "front": [
+   "left",
+   "right"
+  ]
+ },
+ "semitendinosus": {
+  "it": "Semitendinoso",
+  "group": "legs",
+  "back": [
+   "left",
+   "right"
+  ]
+ },
+ "serratus": {
+  "it": "Dentato anteriore",
+  "group": "core",
+  "front": [
+   "left",
+   "right"
+  ]
+ },
+ "soleus": {
+  "it": "Soleo",
+  "group": "legs",
+  "front": [
+   "left",
+   "right"
+  ],
+  "back": [
+   "left",
+   "right"
+  ]
+ },
+ "tensor-fasciae": {
+  "it": "Tensore della fascia lata",
+  "group": "legs",
+  "front": [
+   "left",
+   "right"
+  ],
+  "back": [
+   "left",
+   "right"
+  ]
+ },
+ "teres-major": {
+  "it": "Grande rotondo",
+  "group": "back",
+  "back": [
+   "left",
+   "right"
+  ]
+ },
+ "tibialis-anterior": {
+  "it": "Tibiale anteriore",
+  "group": "legs",
+  "front": [
+   "left",
+   "right"
+  ]
+ },
+ "trapezius": {
+  "it": "Trapezio",
+  "group": "back",
+  "front": [
+   "left",
+   "right"
+  ],
+  "back": [
+   "left",
+   "right"
+  ]
+ },
+ "triceps": {
+  "it": "Tricipite",
+  "group": "arms",
+  "front": [
+   "left",
+   "right"
+  ],
+  "back": [
+   "left",
+   "right"
+  ]
+ },
+ "vastus-lateralis": {
+  "it": "Vasto laterale",
+  "group": "legs",
+  "front": [
+   "left",
+   "right"
+  ],
+  "back": [
+   "left",
+   "right"
+  ]
+ },
+ "vastus-medialis": {
+  "it": "Vasto mediale",
+  "group": "legs",
+  "front": [
+   "left",
+   "right"
+  ]
+ }
+}

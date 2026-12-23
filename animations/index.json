@@ -1,0 +1,879 @@
+{
+  "back-squat": {
+    "name_en": "Back squat",
+    "name_it": "Squat con bilanciere",
+    "main": "front",
+    "equipment": [
+      "barbell",
+      "rack"
+    ],
+    "prime": [
+      "gluteus-maximus",
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "helper": [
+      "adductors",
+      "biceps-femoris",
+      "erector-spinae",
+      "semitendinosus",
+      "soleus"
+    ],
+    "free_exercise_db": [
+      "Barbell_Squat"
+    ],
+    "names": []
+  },
+  "bench-press": {
+    "name_en": "Bench press",
+    "name_it": "Panca piana",
+    "main": "front",
+    "equipment": [
+      "barbell",
+      "rack",
+      "bench"
+    ],
+    "prime": [
+      "pectoralis"
+    ],
+    "helper": [
+      "deltoid-ant",
+      "triceps"
+    ],
+    "free_exercise_db": [
+      "Barbell_Bench_Press_-_Medium_Grip",
+      "Bench_Press_-_Powerlifting"
+    ],
+    "names": []
+  },
+  "overhead-press": {
+    "name_en": "Overhead press",
+    "name_it": "Lento avanti in piedi",
+    "main": "front",
+    "equipment": [
+      "barbell"
+    ],
+    "prime": [
+      "deltoid-ant",
+      "deltoid-lat"
+    ],
+    "helper": [
+      "serratus",
+      "trapezius",
+      "triceps"
+    ],
+    "free_exercise_db": [
+      "Standing_Military_Press"
+    ],
+    "names": []
+  },
+  "romanian-deadlift": {
+    "name_en": "Romanian deadlift",
+    "name_it": "Stacco rumeno",
+    "main": "back",
+    "equipment": [
+      "barbell"
+    ],
+    "prime": [
+      "biceps-femoris",
+      "gluteus-maximus",
+      "semitendinosus"
+    ],
+    "helper": [
+      "adductors",
+      "brachioradialis",
+      "erector-spinae",
+      "forearm-flexors"
+    ],
+    "free_exercise_db": [
+      "Romanian_Deadlift"
+    ],
+    "names": []
+  },
+  "hip-thrust": {
+    "name_en": "Hip thrust",
+    "name_it": "Hip thrust",
+    "main": "front",
+    "equipment": [
+      "barbell",
+      "bench"
+    ],
+    "prime": [
+      "gluteus-maximus"
+    ],
+    "helper": [
+      "adductors",
+      "biceps-femoris",
+      "semitendinosus"
+    ],
+    "free_exercise_db": [
+      "Barbell_Hip_Thrust"
+    ],
+    "names": []
+  },
+  "curl-21": {
+    "name_en": "21s biceps curl",
+    "name_it": "Curl 21",
+    "main": "front",
+    "equipment": [
+      "ez-bar"
+    ],
+    "prime": [
+      "biceps"
+    ],
+    "helper": [
+      "brachialis",
+      "brachioradialis",
+      "forearm-flexors"
+    ],
+    "free_exercise_db": [],
+    "names": [
+      "21s biceps curl",
+      "curl 21",
+      "curl bicipiti 21"
+    ]
+  },
+  "hammer-curl": {
+    "name_en": "Hammer curl",
+    "name_it": "Curl a martello",
+    "main": "front",
+    "equipment": [
+      "dumbbells"
+    ],
+    "prime": [
+      "brachialis",
+      "brachioradialis"
+    ],
+    "helper": [
+      "biceps",
+      "forearm-flexors"
+    ],
+    "free_exercise_db": [
+      "Hammer_Curls"
+    ],
+    "names": []
+  },
+  "lateral-raise": {
+    "name_en": "Lateral raise",
+    "name_it": "Alzate laterali",
+    "main": "back",
+    "equipment": [
+      "dumbbells"
+    ],
+    "prime": [
+      "deltoid-lat"
+    ],
+    "helper": [
+      "deltoid-ant",
+      "deltoid-post",
+      "trapezius"
+    ],
+    "free_exercise_db": [
+      "Side_Lateral_Raise"
+    ],
+    "names": []
+  },
+  "chest-supported-reverse-fly": {
+    "name_en": "Chest-supported reverse fly",
+    "name_it": "Croci inverse su panca",
+    "main": "back",
+    "equipment": [
+      "dumbbells",
+      "bench"
+    ],
+    "prime": [
+      "deltoid-post"
+    ],
+    "helper": [
+      "infraspinatus",
+      "teres-major",
+      "trapezius"
+    ],
+    "free_exercise_db": [
+      "Lying_Rear_Delt_Raise"
+    ],
+    "names": []
+  },
+  "dumbbell-reverse-lunge": {
+    "name_en": "Dumbbell reverse lunge",
+    "name_it": "Affondi indietro con manubri",
+    "main": "front",
+    "equipment": [
+      "dumbbells"
+    ],
+    "prime": [
+      "gluteus-maximus",
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "helper": [
+      "adductors",
+      "biceps-femoris",
+      "semitendinosus",
+      "soleus"
+    ],
+    "free_exercise_db": [
+      "Dumbbell_Rear_Lunge"
+    ],
+    "names": []
+  },
+  "dumbbell-calf-raise": {
+    "name_en": "Standing dumbbell calf raise",
+    "name_it": "Calf in piedi con manubri",
+    "main": "back",
+    "equipment": [
+      "dumbbells"
+    ],
+    "prime": [
+      "gastrocnemius",
+      "soleus"
+    ],
+    "helper": [
+      "peroneus"
+    ],
+    "free_exercise_db": [
+      "Standing_Dumbbell_Calf_Raise"
+    ],
+    "names": []
+  },
+  "jammer-chest-press": {
+    "name_en": "Jammer arm chest press",
+    "name_it": "Chest press con jammer arms",
+    "main": "front",
+    "equipment": [
+      "jammer-arms",
+      "rack",
+      "bench"
+    ],
+    "prime": [
+      "pectoralis"
+    ],
+    "helper": [
+      "deltoid-ant",
+      "triceps"
+    ],
+    "free_exercise_db": [
+      "Leverage_Chest_Press"
+    ],
+    "names": []
+  },
+  "jammer-shoulder-press": {
+    "name_en": "Jammer arm shoulder press",
+    "name_it": "Shoulder press con jammer arms",
+    "main": "back",
+    "equipment": [
+      "jammer-arms",
+      "rack"
+    ],
+    "prime": [
+      "deltoid-ant",
+      "deltoid-lat"
+    ],
+    "helper": [
+      "serratus",
+      "trapezius",
+      "triceps"
+    ],
+    "free_exercise_db": [
+      "Leverage_Shoulder_Press"
+    ],
+    "names": []
+  },
+  "jammer-row": {
+    "name_en": "Jammer arm row",
+    "name_it": "Rematore con jammer arms",
+    "main": "back",
+    "equipment": [
+      "jammer-arms",
+      "rack"
+    ],
+    "prime": [
+      "latissimus",
+      "trapezius"
+    ],
+    "helper": [
+      "biceps",
+      "brachialis",
+      "deltoid-post",
+      "erector-spinae",
+      "infraspinatus",
+      "teres-major"
+    ],
+    "free_exercise_db": [
+      "Leverage_Iso_Row"
+    ],
+    "names": []
+  },
+  "jammer-leg-press": {
+    "name_en": "Jammer arm leg press",
+    "name_it": "Leg press con jammer arms",
+    "main": "back",
+    "equipment": [
+      "jammer-arms",
+      "rack",
+      "bench"
+    ],
+    "prime": [
+      "gluteus-maximus",
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "helper": [
+      "adductors",
+      "biceps-femoris",
+      "semitendinosus"
+    ],
+    "free_exercise_db": [
+      "Leg_Press"
+    ],
+    "names": []
+  },
+  "lat-pulldown": {
+    "name_en": "Lat pulldown",
+    "name_it": "Lat machine",
+    "main": "back",
+    "equipment": [
+      "lat-machine"
+    ],
+    "prime": [
+      "latissimus"
+    ],
+    "helper": [
+      "biceps",
+      "brachialis",
+      "deltoid-post",
+      "teres-major",
+      "trapezius"
+    ],
+    "free_exercise_db": [
+      "Wide-Grip_Lat_Pulldown"
+    ],
+    "names": []
+  },
+  "seated-cable-row": {
+    "name_en": "Seated cable row",
+    "name_it": "Rematore al cavo basso",
+    "main": "back",
+    "equipment": [
+      "low-pulley"
+    ],
+    "prime": [
+      "latissimus",
+      "trapezius"
+    ],
+    "helper": [
+      "biceps",
+      "brachialis",
+      "deltoid-post",
+      "erector-spinae",
+      "teres-major"
+    ],
+    "free_exercise_db": [
+      "Seated_Cable_Rows"
+    ],
+    "names": []
+  },
+  "overhead-cable-triceps": {
+    "name_en": "Overhead cable triceps extension",
+    "name_it": "Estensioni tricipiti sopra la testa al cavo",
+    "main": "front",
+    "equipment": [
+      "cable",
+      "rope"
+    ],
+    "prime": [
+      "triceps"
+    ],
+    "helper": [],
+    "free_exercise_db": [
+      "Cable_Rope_Overhead_Triceps_Extension"
+    ],
+    "names": []
+  },
+  "cable-lateral-raise": {
+    "name_en": "One-arm cable lateral raise",
+    "name_it": "Alzata laterale a un braccio al cavo",
+    "main": "front",
+    "equipment": [
+      "cable"
+    ],
+    "prime": [
+      "deltoid-lat"
+    ],
+    "helper": [
+      "deltoid-ant",
+      "deltoid-post",
+      "trapezius"
+    ],
+    "free_exercise_db": [],
+    "names": [
+      "alzate laterali a braccio singolo (cavo)",
+      "alzate laterali a braccio singolo cavo",
+      "one arm cable lateral raise"
+    ]
+  },
+  "cable-crunch": {
+    "name_en": "Cable crunch",
+    "name_it": "Crunch ai cavi",
+    "main": "front",
+    "equipment": [
+      "cable",
+      "rope"
+    ],
+    "prime": [
+      "rectus-abdominis"
+    ],
+    "helper": [
+      "obliques"
+    ],
+    "free_exercise_db": [
+      "Cable_Crunch"
+    ],
+    "names": [
+      "crunch ai cavi"
+    ]
+  },
+  "pull-up": {
+    "name_en": "Neutral-grip pull-up",
+    "name_it": "Trazioni a presa neutra",
+    "main": "back",
+    "equipment": [
+      "dip-station"
+    ],
+    "prime": [
+      "latissimus"
+    ],
+    "helper": [
+      "biceps",
+      "brachialis",
+      "brachioradialis",
+      "forearm-flexors",
+      "teres-major",
+      "trapezius"
+    ],
+    "free_exercise_db": [
+      "Pullups"
+    ],
+    "names": []
+  },
+  "hanging-leg-raise": {
+    "name_en": "Hanging leg raise",
+    "name_it": "Sollevamento gambe alla sbarra",
+    "main": "front",
+    "equipment": [
+      "pull-up-bar"
+    ],
+    "prime": [
+      "rectus-abdominis"
+    ],
+    "helper": [
+      "brachioradialis",
+      "forearm-flexors",
+      "obliques",
+      "rectus-femoris",
+      "tensor-fasciae"
+    ],
+    "free_exercise_db": [
+      "Hanging_Leg_Raise"
+    ],
+    "names": []
+  },
+  "landmine-row": {
+    "name_en": "Landmine row",
+    "name_it": "Rematore landmine",
+    "main": "back",
+    "equipment": [
+      "landmine",
+      "barbell"
+    ],
+    "prime": [
+      "latissimus",
+      "trapezius"
+    ],
+    "helper": [
+      "biceps",
+      "brachialis",
+      "deltoid-post",
+      "erector-spinae",
+      "teres-major"
+    ],
+    "free_exercise_db": [
+      "T-Bar_Row_with_Handle"
+    ],
+    "names": []
+  },
+  "triceps-dip": {
+    "name_en": "Triceps dip",
+    "name_it": "Dip alle parallele",
+    "main": "back",
+    "equipment": [
+      "dip-station"
+    ],
+    "prime": [
+      "triceps"
+    ],
+    "helper": [
+      "deltoid-ant",
+      "pectoralis"
+    ],
+    "free_exercise_db": [
+      "Dips_-_Triceps_Version"
+    ],
+    "names": []
+  },
+  "landmine-180": {
+    "name_en": "Landmine 180",
+    "name_it": "Landmine 180",
+    "main": "front",
+    "equipment": [
+      "landmine",
+      "barbell"
+    ],
+    "prime": [
+      "obliques"
+    ],
+    "helper": [
+      "deltoid-ant",
+      "deltoid-lat",
+      "deltoid-post",
+      "rectus-abdominis",
+      "serratus"
+    ],
+    "free_exercise_db": [
+      "Landmine_180s"
+    ],
+    "names": []
+  },
+  "lying-leg-curl": {
+    "name_en": "Lying leg curl",
+    "name_it": "Leg curl sdraiato",
+    "main": "back",
+    "equipment": [
+      "bench",
+      "leg-attachment"
+    ],
+    "prime": [
+      "biceps-femoris",
+      "semitendinosus"
+    ],
+    "helper": [
+      "gastrocnemius"
+    ],
+    "free_exercise_db": [
+      "Lying_Leg_Curls"
+    ],
+    "names": []
+  },
+  "leg-extension": {
+    "name_en": "Leg extension",
+    "name_it": "Leg extension",
+    "main": "front",
+    "equipment": [
+      "bench",
+      "leg-attachment"
+    ],
+    "prime": [
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "helper": [],
+    "free_exercise_db": [
+      "Leg_Extensions"
+    ],
+    "names": []
+  },
+  "weighted-back-extension": {
+    "name_en": "Back extension",
+    "name_it": "Iperestensioni",
+    "main": "back",
+    "equipment": [
+      "hyperextension-bench"
+    ],
+    "prime": [
+      "erector-spinae",
+      "gluteus-maximus"
+    ],
+    "helper": [
+      "biceps-femoris",
+      "semitendinosus"
+    ],
+    "free_exercise_db": [
+      "Hyperextensions_Back_Extensions"
+    ],
+    "names": []
+  },
+  "side-plank": {
+    "name_en": "Side plank",
+    "name_it": "Plank laterale",
+    "main": "front",
+    "equipment": [],
+    "prime": [
+      "obliques"
+    ],
+    "helper": [
+      "deltoid-lat",
+      "gluteus-medius",
+      "rectus-abdominis"
+    ],
+    "free_exercise_db": [
+      "Side_Bridge"
+    ],
+    "names": [
+      "plank laterale",
+      "side plank"
+    ]
+  },
+  "bird-dog": {
+    "name_en": "Bird dog",
+    "name_it": "Bird dog",
+    "main": "back",
+    "equipment": [],
+    "prime": [
+      "erector-spinae",
+      "gluteus-maximus"
+    ],
+    "helper": [
+      "biceps-femoris",
+      "deltoid-ant",
+      "semitendinosus",
+      "trapezius"
+    ],
+    "free_exercise_db": [],
+    "names": [
+      "bird dog"
+    ]
+  },
+  "incline-treadmill-walk": {
+    "name_en": "Incline treadmill walk",
+    "name_it": "Camminata in salita",
+    "main": "back",
+    "equipment": [
+      "treadmill"
+    ],
+    "prime": [
+      "gastrocnemius",
+      "gluteus-maximus",
+      "soleus"
+    ],
+    "helper": [
+      "biceps-femoris",
+      "rectus-femoris",
+      "semitendinosus",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "free_exercise_db": [
+      "Walking_Treadmill"
+    ],
+    "names": [
+      "tapis roulant"
+    ]
+  },
+  "split-squat": {
+    "name_en": "Dumbbell split squat",
+    "name_it": "Split squat con manubri",
+    "main": "front",
+    "equipment": [
+      "dumbbells"
+    ],
+    "prime": [
+      "gluteus-maximus",
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "helper": [
+      "adductors",
+      "biceps-femoris",
+      "semitendinosus",
+      "soleus"
+    ],
+    "free_exercise_db": [
+      "Split_Squat_with_Dumbbells"
+    ],
+    "names": [
+      "split squat"
+    ]
+  },
+  "pull-up-bar": {
+    "name_en": "Pull-up",
+    "name_it": "Trazioni alla sbarra",
+    "main": "back",
+    "equipment": [
+      "pull-up-bar"
+    ],
+    "prime": [
+      "latissimus"
+    ],
+    "helper": [
+      "biceps",
+      "brachialis",
+      "brachioradialis",
+      "forearm-flexors",
+      "teres-major",
+      "trapezius"
+    ],
+    "free_exercise_db": [],
+    "names": [
+      "bar pull-up",
+      "pull-up (bar)",
+      "trazioni alla sbarra"
+    ]
+  },
+  "dead-bug": {
+    "name_en": "Dead bug",
+    "name_it": "Dead bug",
+    "main": "front",
+    "equipment": [],
+    "prime": [
+      "rectus-abdominis"
+    ],
+    "helper": [
+      "obliques",
+      "rectus-femoris",
+      "tensor-fasciae"
+    ],
+    "free_exercise_db": [
+      "Dead_Bug"
+    ],
+    "names": []
+  },
+  "seated-dumbbell-press": {
+    "name_en": "Seated dumbbell press",
+    "name_it": "Lento con manubri da seduto",
+    "main": "front",
+    "equipment": [
+      "dumbbells",
+      "bench"
+    ],
+    "prime": [
+      "deltoid-ant",
+      "deltoid-lat"
+    ],
+    "helper": [
+      "serratus",
+      "trapezius",
+      "triceps"
+    ],
+    "free_exercise_db": [
+      "Seated_Dumbbell_Press",
+      "Dumbbell_Shoulder_Press"
+    ],
+    "names": []
+  },
+  "chest-supported-row": {
+    "name_en": "Chest-supported dumbbell row",
+    "name_it": "Rematore con petto appoggiato",
+    "main": "back",
+    "equipment": [
+      "dumbbells",
+      "bench"
+    ],
+    "prime": [
+      "latissimus",
+      "trapezius"
+    ],
+    "helper": [
+      "biceps",
+      "brachialis",
+      "deltoid-post",
+      "infraspinatus",
+      "teres-major"
+    ],
+    "free_exercise_db": [
+      "Dumbbell_Incline_Row"
+    ],
+    "names": [
+      "rematore con petto appoggiato"
+    ]
+  },
+  "preacher-curl": {
+    "name_en": "Preacher curl",
+    "name_it": "Curl alla panca Scott",
+    "main": "front",
+    "equipment": [
+      "ez-bar",
+      "preacher-bench"
+    ],
+    "prime": [
+      "biceps"
+    ],
+    "helper": [
+      "brachialis",
+      "brachioradialis",
+      "forearm-flexors"
+    ],
+    "free_exercise_db": [
+      "Preacher_Curl"
+    ],
+    "names": [
+      "curl panca scott",
+      "panca scott"
+    ]
+  },
+  "rope-pushdown": {
+    "name_en": "Rope pushdown",
+    "name_it": "Pushdown con corda",
+    "main": "back",
+    "equipment": [
+      "cable",
+      "rope"
+    ],
+    "prime": [
+      "triceps"
+    ],
+    "helper": [],
+    "free_exercise_db": [
+      "Triceps_Pushdown_-_Rope_Attachment"
+    ],
+    "names": []
+  },
+  "close-grip-pulldown": {
+    "name_en": "Close-grip pulldown",
+    "name_it": "Lat machine presa stretta neutra",
+    "main": "back",
+    "equipment": [
+      "lat-machine"
+    ],
+    "prime": [
+      "latissimus"
+    ],
+    "helper": [
+      "biceps",
+      "brachialis",
+      "deltoid-post",
+      "teres-major",
+      "trapezius"
+    ],
+    "free_exercise_db": [
+      "Close-Grip_Front_Lat_Pulldown"
+    ],
+    "names": []
+  },
+  "front-plank": {
+    "name_en": "Front plank",
+    "name_it": "Plank frontale",
+    "main": "front",
+    "equipment": [],
+    "prime": [
+      "rectus-abdominis"
+    ],
+    "helper": [
+      "gluteus-maximus",
+      "obliques",
+      "rectus-femoris",
+      "serratus"
+    ],
+    "free_exercise_db": [
+      "Plank"
+    ],
+    "names": [
+      "front plank",
+      "plank frontale"
+    ]
+  }
+}
