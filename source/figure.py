@@ -15,6 +15,7 @@ UPPER,FORE,THIGH,SHIN=.29,.335,.43,.43
 SHO=A(.193,0,.462)
 
 class Scene:
+    lift=0.   # shoulders raised towards the ears, metres
     cables=[]; side=0; anat=False; widths=(3.7,2.6,1.9)
     def __init__(s): s.p=[]; s.strokes=[]; s.fr={}; s.discs=[]; s.warn=[]
     def add(s,g,t,k,vals,cut=None):
@@ -50,7 +51,7 @@ class Scene:
             s.cone(SHIRT,C(.13*m,-.012,.455),C(.045*m,-.03,.535),.055,.048,.06)
             s.ell(SHIRT,C(.115*m,-.05,.30),Rc,(.075,.07,.15),.05)
         s.ell(SHORTS,T(0,-.012,.0),R,(.160,.118,.13)); s.ell(SHORTS,T(0,.0,-.07),R,(.075,.085,.085),.06)
-    def sho(s,m): o,R=s.fr['torso']; return o+R@(SHO*A(m,1,1))
+    def sho(s,m): o,R=s.fr['torso']; return o+R@(SHO*A(m,1,1)+A(0,0,s.lift))
     def arm(s,m,hand,pole=None,palm=None,bar=A(1,0,0),el=None,flat=None):
         """hand: centre of the grip. bar: axis of what is gripped. palm: where the palm looks.
         The thumb side follows from anatomy (right hand: fingers x palm), never set by hand.

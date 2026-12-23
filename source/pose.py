@@ -42,7 +42,7 @@ class Body:
         for k in('root','pelvis.L','pelvis.R','spine05'): X[k]=xf(Rp,h0,h1)
         rel=Rp.T@Rc; p0,p1,Rq=J['spine-4'],None,Rp; p1=Rp@(p0-h0)+h1
         for k,f,nx in(('spine04',.4,'spine-3'),('spine03',.8,'spine-2'),('spine02',1,'spine-1')): Rq=Rp@part(rel,f); X[k]=xf(Rq,p0,p1); n0=J[nx]; p1=Rq@(n0-p0)+p1; p0=n0
-        ch=xf(Rc,(r['arm0'][0]+r['arm1'][0])/2,(q['arm0'][0]+q['arm1'][0])/2); X['spine02']=X['spine01']=ch
+        ch=xf(Rc,(r['arm0'][0]+r['arm1'][0])/2,(q['arm0'][0]+q['arm1'][0])/2-Rc@A(0,0,s.lift)); X['spine02']=X['spine01']=ch
         for k in('breast.L','breast.R','clavicle.L','clavicle.R'): X[k]=ch
         hc0,H0=r['head']; hc1,H1=q['head']; Rh=H1@H0.T; hd=xf(Rh,hc0,hc1); nk0=J['neck']; nk1=ch[0]@nk0+ch[1]
         for k,f in(('neck01',.25),('neck02',.5),('neck03',.8)): Rn=Rc@part(Rc.T@Rh,f); a_=Rn,nk1-Rn@nk0; X[k]=(Rn,a_[1]*(1-f*f)+(hc1-Rn@hc0)*f*f,None)
@@ -55,7 +55,7 @@ class Body:
             for j in range(1,6):
                 bn=s.toeb[i]; ax=np.cross(t1,u1); Rt=rotv(ax,bn)@Rf; p=J[f'{l}-toe-{j}-1']
                 for e in range(1,4): X[f'toe{j}-{e}.{c}']=xf(Rt,p,X['foot.'+c][0]@p+X['foot.'+c][1])
-            s0,e0,w0,n0=r[f'arm{i}']; s1,e1,w1,n1=q[f'arm{i}']; gp=b.grip(s,i,l,m); w0=J[l+'-hand']; w1=w1 if gp is None else gp[1]; s1,Xc=b.girdle(Rc,ch,s0,s1,e1,m,J[l+'-shoulder']); X['clavicle.'+c]=Xc; e1=b.elbow(s1,e1,w1,np.linalg.norm(w0-e0),(s.tab or {}).get(i,{}).get('u'),(lambda q:None if q is None else np.array([np.interp(s.now,np.linspace(0,1,len(q)),c) for c in np.array(q).T]))((s.tab or {}).get(i,{}).get('p'))); b.rch=getattr(b,'rch',{}); b.rch[i]=b.reach; b.sh1=getattr(b,'sh1',{}); b.sh1[i]=(s1,e1); b0=lambda s_,e_,w_,n_:(lambda v:v if np.linalg.norm(v)>.06 else v*0)(np.cross(unit(e_-s_),unit(w_-e_)))
+            s0,e0,w0,n0=r[f'arm{i}']; s1,e1,w1,n1=q[f'arm{i}']; gp=b.grip(s,i,l,m); w0=J[l+'-hand']; w1=w1 if gp is None else gp[1]; s1,Xc=b.girdle(Rc,ch,s0,s1,e1,m,J[l+'-shoulder'],s.lift); X['clavicle.'+c]=Xc; e1=b.elbow(s1,e1,w1,np.linalg.norm(w0-e0),(s.tab or {}).get(i,{}).get('u'),(lambda q:None if q is None else np.array([np.interp(s.now,np.linspace(0,1,len(q)),c) for c in np.array(q).T]))((s.tab or {}).get(i,{}).get('p'))); b.rch=getattr(b,'rch',{}); b.rch[i]=b.reach; b.sh1=getattr(b,'sh1',{}); b.sh1[i]=(s1,e1); b0=lambda s_,e_,w_,n_:(lambda v:v if np.linalg.norm(v)>.06 else v*0)(np.cross(unit(e_-s_),unit(w_-e_)))
             hin1=b0(s1,e1,w1,n1); hin0=b0(s0,e0,w0,n0)
             # elbow hinge: from the bend, from the hand when the arm is straight
             g1=s.hand_[i]; g0=b.an.hand_[i]
@@ -113,10 +113,10 @@ class Body:
         m=(m*b.used)[:,None]; m=m*(m>.02)
         for _ in range(n): V=V+m*(b.L@V-V)
         return V
-    def girdle(b,Rc,ch,s0,s1,e1,m,j):
+    def girdle(b,Rc,ch,s0,s1,e1,m,j,lift=0.):
         """An arm that goes up takes the shoulder with it: the collarbone turns on the breastbone, the joint rises and moves in a little."""
         u=Rc.T@unit(e1-s1); th=np.degrees(np.arccos(np.clip(-u[2],-1,1))); k=np.clip((th-55)/95,0,1); k=k*k*(3-2*k)
-        if k<=0: return s1,ch
+        if k<=0 and lift<=0: return s1,ch
         s2=s1+Rc@A(-m*.010*k,0,.034*k); R0,t0,_=ch; p0=s0*A(.14,1,1)+A(0,.035,.0); p1=R0@p0+t0; a,c=unit(R0@s0+t0-p1),unit(s2-p1); v=np.cross(a,c); n=np.linalg.norm(v); Q=(rotv(v,np.arcsin(np.clip(n,0,1))) if n>1e-6 else np.eye(3))@R0; return s2,(Q,p1-Q@p0,None)
     U0=.268; soft=.9925   # upper arm of this exercise (joints.json 'u'); an arm never locks harder than about 14 degrees of flexion
     def elbow(b,s,e,w,L,U=None,pole=None):
@@ -145,7 +145,7 @@ class Body:
         J=b.J; R,t,_=hx; n,fu=g1['n'],g1['fu']; pk=unit(g1['pk']); flat=g1['flat']
         for j in range(2,6):
             P=[J[f'{l}-finger-{j}-{e}'] for e in(1,2,3,4)]; p=R@P[0]+t; an=(8,16,22) if flat else (72,158,222)
-            if g1.get('rel'): an=(22+4*j,48+6*j,66+7*j)
+            if g1.get('rel'): an=(14+3*j,32+5*j,44+6*j)
             if g1.get('gp'): an=g1['gp']['ang'][j]
             for e in range(3):
                 d0=unit(P[e+1]-P[e]); a=np.radians(an[e]); d1=fu*np.cos(a)+n*np.sin(a)+pk*(g1['gp']['lean'][j] if g1.get('gp') else 0); s0=unit(g0['pk']-d0*(g0['pk']@d0)); Rf=fr3(d1,pk)@fr3(d0,s0).T; X[f'finger{j}-{e+1}.{c}']=(Rf,p-Rf@P[e],None); p=p+Rf@(P[e+1]-P[e])
