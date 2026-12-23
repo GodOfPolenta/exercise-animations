@@ -28,12 +28,12 @@ def run(*jobs: list) -> None:
         sys.exit("a step failed, see the messages above")
 
 
-def prepare() -> None:
-    """Things made once from the sources: the sculpted body and the ray tracer of the drawn style."""
+def prepare(drawn: bool) -> None:
+    """Things made once from the sources: the sculpted body and, if needed, the ray tracer of the drawn style."""
     if not (HERE / "rest.npz").exists():
         run(["rest.py"])
     tracer = HERE / ("march.exe" if os.name == "nt" else "march")
-    if not tracer.exists():
+    if drawn and not tracer.exists():
         subprocess.run(["g++", "-O3", "-pthread", "march.cpp", "-o", tracer.name], cwd=HERE, check=True)
 
 
@@ -49,7 +49,7 @@ def main() -> None:
     if args.gpu:
         os.environ["GPU"] = "1"
     os.environ.update(PYTHONUTF8="1", OMP_NUM_THREADS="1", OPENBLAS_NUM_THREADS="1")
-    prepare()
+    prepare(drawn=not args.style or "drawn" in args.style)
 
     sys.path.insert(0, str(HERE))
     from ren import VW, moves  # needs the files made by prepare()
