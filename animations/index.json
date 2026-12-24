@@ -105,7 +105,10 @@
     "helper": [
       "adductors",
       "biceps-femoris",
-      "semitendinosus"
+      "rectus-femoris",
+      "semitendinosus",
+      "vastus-lateralis",
+      "vastus-medialis"
     ],
     "free_exercise_db": [
       "Barbell_Hip_Thrust"
@@ -596,7 +599,8 @@
     "name_it": "Iperestensioni",
     "main": "back",
     "equipment": [
-      "hyperextension-bench"
+      "hyperextension-bench",
+      "weight-plate"
     ],
     "prime": [
       "erector-spinae",
@@ -644,6 +648,8 @@
     "helper": [
       "biceps-femoris",
       "deltoid-ant",
+      "obliques",
+      "rectus-abdominis",
       "semitendinosus",
       "trapezius"
     ],
@@ -1415,7 +1421,7 @@
   "triceps-pushdown": {
     "name_en": "Triceps pushdown",
     "name_it": "Pushdown con barra",
-    "main": "front",
+    "main": "back",
     "equipment": [
       "cable"
     ],
@@ -1433,7 +1439,7 @@
   "one-arm-triceps-extension": {
     "name_en": "One-arm triceps extension",
     "name_it": "Tricipiti a un braccio con manubrio",
-    "main": "back",
+    "main": "front",
     "equipment": [
       "dumbbells"
     ],

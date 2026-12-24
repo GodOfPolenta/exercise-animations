@@ -32,7 +32,8 @@ VW['bench']=(VW['bench'][0],(-52,26,(.02,-.27,.60),2.05),VW['bench'][2])
 for _n,_a,_b in(('jchest',((-.285,-.092,1.047),2.62),((.158,-.544,.937),2.75)),('jshoulder',((-.149,.86,.993),2.73),((.298,.43,1.042),2.45)),('jrow',((-.051,.759,1.034),2.57),((.249,.526,1.09),2.45)),('jleg',((.002,.127,1.026),2.56),((-.023,.209,.931),2.66)),('legext',((.032,.085,.704),1.71),((-.055,-.014,.62),1.93)),('legcurl',((-.017,.013,.484),1.80),((-.038,-.068,.508),1.84))): VW[_n]=(VW[_n][0],VW[_n][1][:2]+_a,VW[_n][2][:2]+_b)   # whole rack and bench in the picture (fit.py)
 VW['hipthrust']=(VW['hipthrust'][0],VW['hipthrust'][1],(60,-8,(-.02,.245,.40),1.8))   # from low on the side: the glutes are the point of this exercise
 import fixes2; fixes2.install(); import fixes3; fixes3.install()
-import common, rings   # popular exercises, rings, rower and floor, not corrected by the fixes
+import common, rings   # popular exercises, rings, rower and floor
+import fixes4; fixes4.install()
 _c=HERE+'cams.json'   # windows measured by fit.py: man and gear always inside the picture
 if __import__('os').path.exists(_c):
     for _k,_v in __import__('json').load(open(_c)).items():

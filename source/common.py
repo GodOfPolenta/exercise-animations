@@ -9,7 +9,7 @@ ARM_=.6225   # shoulder to grip with a straight, not locked, arm
 def hinge(by,dy,lean,legs,g):
     """Hips and bar height of a pull with straight arms. by: bar in front of the ankle line, dy: shoulder relative to the bar, legs: hip to ankle distance."""
     R=upright(lean); c=(R@A(0,0,.462)); hy=by+dy-c[1]; hz=.09+np.sqrt(legs**2-(hy+.055)**2); return A(0,hy,hz),R,hz+c[2]-np.sqrt(ARM_**2-dy**2-(g-.193)**2)
-_lean=curve([0,.22,.45,.75,1],[57,56,46,19,-1]); _dy=curve([0,.4,1],[.035,.02,-.150]); _by=curve([0,.45,1],[.078,.080,.122]); _rise=curve([0,.25,.5,1],[0,.13,.232,.293]); G=.275
+_lean=curve([0,.22,.45,.75,1],[68,65,51,20,-1]); _dy=curve([0,.4,1],[.035,.02,-.150]); _by=curve([0,.45,1],[.078,.080,.122]); _rise=curve([0,.25,.5,1],[0,.13,.232,.293]); G=.275
 _low=brentq(lambda q:hinge(_by(0),_dy(0),_lean(0),q,G)[2]-.225,.40,.80)
 @add('deadlift','deadlift','Stacco da terra',M([GL,HAM,ES],[QUAD,'trapezius','adductors',FA]),(-52,8,(0,0,.86),2.1),(-128,10,(0,0,.86),2.1),**UPW)
 def deadlift(t):
