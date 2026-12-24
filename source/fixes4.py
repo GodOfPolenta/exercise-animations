@@ -25,12 +25,12 @@ def install():
     patch('fwdlunge',('q=ease(0,.84,t); hy=mix(0,.445,t); hz=mix(.94,.545,t**1.25)','E5=lambda a,b:(lambda u:u**3*(10-15*u+6*u*u))(np.clip((t-a)/(b-a),0,1)); q=E5(0,.66); hy=mix(0,.445,E5(0,.92)); r_=mix(.842,.836,E5(0,.5)); hz=mix(.09+np.sqrt(r_**2-(hy+.055)**2),.545,E5(.40,1.))'),('np.radians(mix(0,50,t))','np.radians(mix(0,50,E5(.12,.95)))'),('.015*t)','.015*E5(.12,.95))'))
     patch('split',('M.mix(.80,.525,t)','M.mix(.845,.525,t)'))
     # hips higher than in a squat at the start
-    patch('hipthrust',('mix(42,0,t)','mix(42,-7,t)'))
+    patch('hipthrust',('mix(42,0,t)','mix(42,-2,t)'))
     patch('sapd',('mix(.642,.606,t*t*(3-2*t))','mix(.638,.618,t)'))
     patch('ezcurl',('mix(16,136,t)','mix(24,136,t)'),('A(m*.05,.12,-1)','A(m*.05,.155,-1)'))
     # wrists in line with the forearms
     patch('skull',('w=mix(-6,4,t)','w=mix(-6,24,t)'))
-    patch('walk',('.17+.895+bob','.17+.905+bob'))
+    patch('walk',('.17+.895+bob','.17+.922+bob'),('bob=.012*np.cos(4*np.pi*(t-.08))','bob=.004*np.cos(4*np.pi*(t-.30))'))
     patch('rower',('mix(.500,.835,leg)','mix(.500,.850,leg)'),('hz=.610','hz=.578+.036*ease(.20,.70,t)'),('hy-.01,.492','hy+.015,.506'),('hy-.01,.452','hy+.015,.458'))
     tempo('onearmtri',1.9,1.3,.35,.3); tempo('rower',1.0,2.0,.2,.2)
     c=lambda n,**k: VW.__setitem__(n,({**VW[n][0],**{a.replace('_','-'):b for a,b in k.items()}},)+VW[n][1:])
