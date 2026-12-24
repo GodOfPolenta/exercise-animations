@@ -3,7 +3,7 @@
 from ren import *; import os,json
 out=sys.argv[1]; os.makedirs(out,exist_ok=True); W=384; z=Studio(W,48); uu=np.unique(z.b.F)
 BACK={'latraise','pushdown','pulldown','pullup','pullupbar','cablerow','lmrow','jrow','csrow','revfly','closepulldown','backext','legcurl','calf','rdl','hipthrust','deadlift','bbrow','dbrow','shrug','facepull','chinup','sapd','ringrow','superman','dbrdl','onearmtri'}   # exercises that show their muscles from behind
-T={'pulldown':.75,'closepulldown':.75,'walk':.1,'landmine':0,'curl21':.6,'hammer':.6,'preacher':.6,'legext':.9,'calf':1,'bench':.35,'jchest':.4,'pullup':.85,'pullupbar':.85,'dip':.8,'deadlift':.3,'bbcurl':.6,'dbcurl':.6,'incdb':.4,'dbbench':.6,'incbb':.4,'cgbench':.5,'chinup':.8,'sapd':.5,'skull':.6,'ezcurl':.6,'ringrow':.85,'ringdip':.8,'rower':.6,'onearmtri':.6,'barpush':.8}
+T={'pulldown':.75,'closepulldown':.75,'walk':.1,'landmine':0,'curl21':.6,'hammer':.6,'preacher':.6,'legext':.9,'calf':1,'bench':.35,'jchest':.4,'pullup':.85,'pullupbar':.85,'dip':.8,'deadlift':.3,'bbcurl':.6,'dbcurl':.6,'incdb':.4,'dbbench':.6,'incbb':.4,'cgbench':.5,'chinup':.8,'sapd':.5,'skull':.6,'ezcurl':.6,'ringrow':.85,'ringdip':.8,'rower':.6,'onearmtri':.9,'barpush':.8}
 for n in sys.argv[2:]:
     v=1 if n in BACK else 0; t=T.get(n,1); P=f'{out}/{n}.png'
     if os.path.exists(P): continue
