@@ -1339,5 +1339,304 @@
       "Single_Leg_Glute_Bridge"
     ],
     "names": []
+  },
+  "ring-row": {
+    "name_en": "Ring row",
+    "name_it": "Trazioni orizzontali agli anelli",
+    "main": "back",
+    "equipment": [
+      "rings"
+    ],
+    "prime": [
+      "latissimus",
+      "trapezius"
+    ],
+    "helper": [
+      "biceps",
+      "brachialis",
+      "deltoid-post",
+      "infraspinatus",
+      "teres-major"
+    ],
+    "free_exercise_db": [
+      "Suspended_Row"
+    ],
+    "names": [
+      "ring row",
+      "rematore agli anelli"
+    ]
+  },
+  "ring-push-up": {
+    "name_en": "Ring push-up",
+    "name_it": "Piegamenti agli anelli",
+    "main": "front",
+    "equipment": [
+      "rings"
+    ],
+    "prime": [
+      "pectoralis"
+    ],
+    "helper": [
+      "deltoid-ant",
+      "rectus-abdominis",
+      "serratus",
+      "triceps"
+    ],
+    "free_exercise_db": [
+      "Suspended_Push-Up"
+    ],
+    "names": [
+      "ring push-up",
+      "piegamenti agli anelli"
+    ]
+  },
+  "ring-dip": {
+    "name_en": "Ring dip",
+    "name_it": "Dip agli anelli",
+    "main": "front",
+    "equipment": [
+      "rings"
+    ],
+    "prime": [
+      "triceps"
+    ],
+    "helper": [
+      "deltoid-ant",
+      "pectoralis"
+    ],
+    "free_exercise_db": [
+      "Ring_Dips"
+    ],
+    "names": [
+      "ring dip",
+      "dip agli anelli"
+    ]
+  },
+  "triceps-pushdown": {
+    "name_en": "Triceps pushdown",
+    "name_it": "Pushdown con barra",
+    "main": "front",
+    "equipment": [
+      "cable"
+    ],
+    "prime": [
+      "triceps"
+    ],
+    "helper": [],
+    "free_exercise_db": [
+      "Triceps_Pushdown"
+    ],
+    "names": [
+      "triceps pushdown"
+    ]
+  },
+  "one-arm-triceps-extension": {
+    "name_en": "One-arm triceps extension",
+    "name_it": "Tricipiti a un braccio con manubrio",
+    "main": "back",
+    "equipment": [
+      "dumbbells"
+    ],
+    "prime": [
+      "triceps"
+    ],
+    "helper": [],
+    "free_exercise_db": [
+      "Dumbbell_One-Arm_Triceps_Extension"
+    ],
+    "names": []
+  },
+  "dumbbell-lunge": {
+    "name_en": "Dumbbell lunge",
+    "name_it": "Affondi con manubri",
+    "main": "front",
+    "equipment": [
+      "dumbbells"
+    ],
+    "prime": [
+      "gluteus-maximus",
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "helper": [
+      "adductors",
+      "biceps-femoris",
+      "gastrocnemius",
+      "semitendinosus",
+      "soleus"
+    ],
+    "free_exercise_db": [
+      "Dumbbell_Lunges"
+    ],
+    "names": [
+      "affondi con manubri"
+    ]
+  },
+  "dumbbell-squat": {
+    "name_en": "Dumbbell squat",
+    "name_it": "Squat con manubri",
+    "main": "front",
+    "equipment": [
+      "dumbbells"
+    ],
+    "prime": [
+      "gluteus-maximus",
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "helper": [
+      "adductors",
+      "biceps-femoris",
+      "erector-spinae",
+      "semitendinosus"
+    ],
+    "free_exercise_db": [
+      "Dumbbell_Squat"
+    ],
+    "names": [
+      "squat con manubri"
+    ]
+  },
+  "dumbbell-romanian-deadlift": {
+    "name_en": "Dumbbell Romanian deadlift",
+    "name_it": "Stacco rumeno con manubri",
+    "main": "back",
+    "equipment": [
+      "dumbbells"
+    ],
+    "prime": [
+      "biceps-femoris",
+      "gluteus-maximus",
+      "semitendinosus"
+    ],
+    "helper": [
+      "adductors",
+      "brachioradialis",
+      "erector-spinae",
+      "forearm-flexors"
+    ],
+    "free_exercise_db": [
+      "Stiff-Legged_Dumbbell_Deadlift"
+    ],
+    "names": [
+      "stacco rumeno con manubri"
+    ]
+  },
+  "ez-bar-curl": {
+    "name_en": "EZ-bar curl",
+    "name_it": "Curl con bilanciere EZ",
+    "main": "front",
+    "equipment": [
+      "ez-bar"
+    ],
+    "prime": [
+      "biceps"
+    ],
+    "helper": [
+      "brachialis",
+      "brachioradialis",
+      "forearm-flexors"
+    ],
+    "free_exercise_db": [
+      "EZ-Bar_Curl"
+    ],
+    "names": [
+      "curl con bilanciere ez"
+    ]
+  },
+  "superman": {
+    "name_en": "Superman",
+    "name_it": "Superman",
+    "main": "back",
+    "equipment": [],
+    "prime": [
+      "erector-spinae"
+    ],
+    "helper": [
+      "biceps-femoris",
+      "deltoid-post",
+      "gluteus-maximus",
+      "semitendinosus",
+      "trapezius"
+    ],
+    "free_exercise_db": [
+      "Superman"
+    ],
+    "names": []
+  },
+  "diamond-push-up": {
+    "name_en": "Diamond push-up",
+    "name_it": "Piegamenti a diamante",
+    "main": "front",
+    "equipment": [],
+    "prime": [
+      "triceps"
+    ],
+    "helper": [
+      "deltoid-ant",
+      "pectoralis",
+      "rectus-abdominis",
+      "serratus"
+    ],
+    "free_exercise_db": [
+      "Push-Ups_-_Close_Triceps_Position"
+    ],
+    "names": [
+      "diamond push-up",
+      "piegamenti a diamante"
+    ]
+  },
+  "plank-to-push-up": {
+    "name_en": "Plank to push-up",
+    "name_it": "Plank con piegamento",
+    "main": "front",
+    "equipment": [],
+    "prime": [
+      "rectus-abdominis",
+      "triceps"
+    ],
+    "helper": [
+      "deltoid-ant",
+      "obliques",
+      "pectoralis",
+      "serratus"
+    ],
+    "free_exercise_db": [],
+    "names": [
+      "plank to push-up",
+      "piegamenti plank"
+    ]
+  },
+  "rowing-machine": {
+    "name_en": "Rowing machine",
+    "name_it": "Vogatore",
+    "main": "front",
+    "equipment": [
+      "rowing-machine"
+    ],
+    "prime": [
+      "latissimus",
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "helper": [
+      "biceps",
+      "biceps-femoris",
+      "brachialis",
+      "deltoid-post",
+      "erector-spinae",
+      "gluteus-maximus",
+      "semitendinosus",
+      "trapezius"
+    ],
+    "free_exercise_db": [
+      "Rowing_Stationary"
+    ],
+    "names": [
+      "vogatore"
+    ]
   }
 }

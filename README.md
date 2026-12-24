@@ -2,13 +2,13 @@
 
 *[Italiano](README.it.md)*
 
-Looping animations of 60 gym exercises, front and back, with the working muscles in
+Looping animations of 73 gym exercises, front and back, with the working muscles in
 colour. Two styles share the same movements: a figure rendered in 3D and a drawing in
 the manner of an anatomy book. The scripts that make them are here too, so you can change
 an exercise or draw your own equipment.
 
 The set shows the equipment of one home gym: rack, adjustable bench, barbell, dumbbells,
-lat machine with low pulley, jammer arms, landmine, dip station, treadmill. It was made for
+lat machine with low pulley, jammer arms, landmine, dip station, rings, rower, treadmill. It was made for
 [liftTracker](https://github.com/GodOfPolenta/liftTracker), a self-hosted workout logger,
 and works in any other project. If you need another exercise or another machine, open an
 issue.
