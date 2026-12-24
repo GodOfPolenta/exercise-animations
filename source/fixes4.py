@@ -35,7 +35,14 @@ def install():
     tempo('onearmtri',1.9,1.3,.35,.3); tempo('rower',1.0,2.0,.2,.2)
     # the way against gravity is quicker than the way back; these four had it the wrong way round (t=0 is the bottom)
     for n in('hammer','latraise','incdb','dbpress'): tempo(n,1.2,1.9,.35,.35)
-    tempo('ohp',1.2,1.7,.45,.4); tempo('jshoulder',1.2,1.8,.4,.5); tempo('jchest',1.2,1.8,.45,.5)
+    tempo('ohp',1.3,2.0,.45,.4); tempo('jshoulder',1.2,1.8,.4,.5); tempo('jchest',1.2,1.8,.45,.5)
+    for n in('pullup','pullupbar','closepulldown','csrow','pushdown','barpush','preacher'):   # as long a pause where the muscle is short as where it is long
+        d,u=[round(b[0]-a[0],3) for a,b in zip(getattr(moves,n).timeline,getattr(moves,n).timeline[1:])][1::2]; tempo(n,d,u,.35,.35)
+    tempo('deadbug',1.9,1.5,.65,.5); tempo('hipthrust',1.2,1.9,.55,.35); tempo('lmrow',1.1,1.9,.35,.35)
+    # 21s: a half from the bottom, a half to the top, then a whole curl without a stop
+    T=[[0,0]]
+    for d,x in((.4,0),(.8,.5),(.2,.5),(1.1,0),(.2,0),(.8,.5),(.2,.5),(.8,1),(.2,1),(1.1,.5),(.2,.5),(1.1,0),(.3,0),(1.2,1),(.3,1),(2.0,0)): T.append([round(T[-1][0]+d,3),x])
+    moves.curl21.timeline=T
     # long ways need more time, or they look like a swing
     tempo('legraise',1.6,2.3,.35,.35); tempo('sapd',1.5,2.1,.35,.35); tempo('fwdlunge',2.2,1.6,.25,.5); tempo('lunge',2.2,1.6,.25,.5)
     c=lambda n,**k: VW.__setitem__(n,({**VW[n][0],**{a.replace('_','-'):b for a,b in k.items()}},)+VW[n][1:])
