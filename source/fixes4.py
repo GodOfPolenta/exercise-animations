@@ -5,7 +5,7 @@ from fixes2 import patch
 from views import V as VW
 def ease(a,b,t): q=min(1,max(0,(t-a)/(b-a))); return q*q*(3-2*q)
 moves.ease4=ease
-def tempo(n,down,up,low,high):
+def tempo(n,down,up,low,high):   # seconds from t=0 to 1, from 1 to 0, pause at 1, pause at 0
     a=high; b=a+down; c=b+low; getattr(moves,n).timeline=[[0,0],[a,0],[b,1],[c,1],[round(c+up,3),0]]
 def install():
     # forearms nearly upright at the bottom: the hands are beside the chest, not in front of the shoulders
@@ -33,5 +33,10 @@ def install():
     patch('walk',('.17+.895+bob','.17+.922+bob'),('bob=.012*np.cos(4*np.pi*(t-.08))','bob=.004*np.cos(4*np.pi*(t-.30))'))
     patch('rower',('mix(.500,.835,leg)','mix(.500,.850,leg)'),('hz=.610','hz=.578+.036*ease(.20,.70,t)'),('hy-.01,.492','hy+.015,.506'),('hy-.01,.452','hy+.015,.458'))
     tempo('onearmtri',1.9,1.3,.35,.3); tempo('rower',1.0,2.0,.2,.2)
+    # the way against gravity is quicker than the way back; these four had it the wrong way round (t=0 is the bottom)
+    for n in('hammer','latraise','incdb','dbpress'): tempo(n,1.2,1.9,.35,.35)
+    tempo('ohp',1.2,1.7,.45,.4); tempo('jshoulder',1.2,1.8,.4,.5); tempo('jchest',1.2,1.8,.45,.5)
+    # long ways need more time, or they look like a swing
+    tempo('legraise',1.6,2.3,.35,.35); tempo('sapd',1.5,2.1,.35,.35); tempo('fwdlunge',2.2,1.6,.25,.5); tempo('lunge',2.2,1.6,.25,.5)
     c=lambda n,**k: VW.__setitem__(n,({**VW[n][0],**{a.replace('_','-'):b for a,b in k.items()}},)+VW[n][1:])
     c('hipthrust',vastus_lateralis=.5,vastus_medialis=.5,rectus_femoris=.5); c('birddog',rectus_abdominis=.5,obliques=.5)
