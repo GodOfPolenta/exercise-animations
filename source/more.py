@@ -12,9 +12,9 @@ def add(name,id,it,muscles,cam0,cam1,down=1.9,low=.25,up=1.2,high=.5,cyclic=Fals
         setattr(moves,name,f); VW[name]=(muscles,cam0,cam1); return f
     return d
 S=lambda:moves.Scene()
-def station(s,y0,k,zb=1.30,top=2.10,out=.40):
+def station(s,y0,k,zb=1.30,top=2.10,out=.40,gd=.300):
     """Pull-up and dip tower: two uprights, dip arms with upright grips at the ends, back pad, and on top a wide bar joined to the frame by two short arms (the neutral grips). k=+1: the arms come towards +y."""
-    P=lambda x,a,z:A(x,y0+k*a,z); g=.255; gd=.300
+    P=lambda x,a,z:A(x,y0+k*a,z); g=.255
     for i,m in enumerate((-1,1)):
         s.tube(60+i,P(m*gd,0,.03),P(m*gd,0,top+.03),.028); s.cyl(62+i,P(m*gd,0,zb),P(m*gd,.56,zb),.0165,.006); s.cyl(64+i,P(m*gd,.545,zb-.01),P(m*gd,.545,zb+.13),.0165,.006)
         s.box(66+i,P(m*gd,.17,zb+.050),np.eye(3),A(.05,.13,.022),.012); s.tube(68+i,P(m*gd,-.30,.03),P(m*gd,.78,.03),.03,Z); s.cyl(76+i,P(m*g,0,top),P(m*g,out,top),.0165,.004)
