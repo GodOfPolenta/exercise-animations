@@ -302,16 +302,16 @@ def walk(t):
 
 JL=.885   # lever arm, pivot to grip, handle included
 @ex('jammer-chest-press',down=1.5,low=.45,up=1.8,high=.5)
-def jchest(t,back=40,pz=1.65):
-    """Seated outside the rack, back to it. back: backrest angle from the floor. It matches the mean direction of the arc, so the push stays square to the chest."""
+def jchest(t,back=40,pz=1.65,off=.165,eh=-.62):
+    """Seated outside the rack, back to it. back: backrest angle from the floor. off: how far the handles start from the chest, eh: height of the elbows at the start. The angle matches the mean direction of the arc, so the push stays square to the chest."""
     s=Scene(); lean=back-90; hip=A(0,0,.565); Rt=upright(lean); s.torso(hip,Rt); sh=s.sho(1); f=Rt[:,1]; g=.33
-    p0=sh*A(0,1,1)+f*.165-Rt[:,2]*.075; a0=np.arccos((pz-p0[2])/JL); py=p0[1]-JL*np.sin(a0)
+    p0=sh*A(0,1,1)+f*off-Rt[:,2]*.075; a0=np.arccos((pz-p0[2])/JL); py=p0[1]-JL*np.sin(a0)
     at=lambda a:A(0,py+JL*np.sin(a),pz-JL*np.cos(a))
     a1=brentq(lambda a:np.linalg.norm(at(a)+X*g-sh)-.605,a0+.1,a0+1.2); a=a0+(a1-a0)*t; h=at(a)
     jammer(s,py,pz,a,JL,1,x=.56,grip=.33); rack(s,py-1.1,py)
     d=unit(A(0,np.cos(a),np.sin(a)))
     for m in(-1,1):
-        s.arm(m,h+X*m*g,Rt@A(m*.85,-.55+.2*t,-.62),d)
+        s.arm(m,h+X*m*g,Rt@A(m*.85,-.55+.2*t,mix(eh,-.62,t)),d)
         toe=unit(A(m*.25,1,0)); s.leg(m,A(m*.22,.50,.09),toe,A(m*.2,.8,1))
     b=Rt[:,2]; adjustable_bench(s,hip-f*.125-b*.10,b,.42,.80); s.head(.30); s.folds(crunch=.2)
     s.info=dict(a0=np.degrees(a0),a1=np.degrees(a1),pivot_y=py,h0=at(a0),h1=at(a1),sh=sh,dir=np.degrees((a0+a1)/2)); return s,cam(-40,12,(0,.1,.95),2.6)
