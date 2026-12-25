@@ -26,7 +26,7 @@ def install():
     patch('sideplank',('q=o+R@A(-.155,.045,.10)','q=o+R@A(-.186,.030,.110)'),('flat=R@A(.35,.55,-.75)','flat=R@A(.16,.55,-.75)'))
     # the hips sit in the corner of the bench whatever the angle of the backrest: seat under the glutes, backrest against the back
     sit=lambda p,q:(f'adjustable_bench(s,hip-{p}*.125-b*.10,b',f'adjustable_bench(s,hip-{p}*.110+b*((.110*{p}[2]-.104)/b[2]),b')
-    patch('jchest',('-.55+.2*t,-.62),d)','-.55+.2*t,-.62),unit(d*.25-Rt[:,2]))'))   # the palm looks towards the feet all the way
+    patch('jchest',('-.55+.2*t,mix(eh,-.62,t)),d)','-.55+.2*t,mix(eh,-.62,t)),unit(d*.25-Rt[:,2]))'))   # the palm looks towards the feet all the way
     patch('jchest',('s.head(.30)','s.head(.04)'))   # head resting on the pad, eyes to the ceiling
     patch('jchest',sit('f','')); patch('jleg',tuple(q.replace('-.104','-.068') for q in sit('Rt[:,1]','')))
     patch('jchest',('rack(s,py-1.1,py)','rack(s,py-.92,py)')); patch('jshoulder',('rack(s,py+1.1,py)','rack(s,py+.92,py)')); patch('jrow',('rack(s,py+1.1,py)','rack(s,py+.92,py)'))

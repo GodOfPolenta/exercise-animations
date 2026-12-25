@@ -1644,5 +1644,177 @@
     "names": [
       "vogatore"
     ]
+  },
+  "assisted-pull-up": {
+    "name_en": "Band-assisted pull-up",
+    "name_it": "Trazioni con elastico",
+    "main": "back",
+    "equipment": [
+      "pull-up-bar",
+      "band"
+    ],
+    "prime": [
+      "latissimus"
+    ],
+    "helper": [
+      "biceps",
+      "brachialis",
+      "brachioradialis",
+      "forearm-flexors",
+      "teres-major",
+      "trapezius"
+    ],
+    "free_exercise_db": [
+      "Band_Assisted_Pull-Up"
+    ],
+    "names": [
+      "band-assisted pull-up",
+      "trazioni con elastico"
+    ]
+  },
+  "assisted-dip": {
+    "name_en": "Band-assisted dip",
+    "name_it": "Dip con elastico",
+    "main": "back",
+    "equipment": [
+      "dip-station",
+      "band"
+    ],
+    "prime": [
+      "triceps"
+    ],
+    "helper": [
+      "deltoid-ant",
+      "pectoralis"
+    ],
+    "free_exercise_db": [],
+    "names": [
+      "assisted dip",
+      "dip con elastico",
+      "dip assistiti"
+    ]
+  },
+  "ring-pull-up": {
+    "name_en": "Ring pull-up, feet on the floor",
+    "name_it": "Trazioni agli anelli con i piedi a terra",
+    "main": "back",
+    "equipment": [
+      "rings"
+    ],
+    "prime": [
+      "latissimus"
+    ],
+    "helper": [
+      "biceps",
+      "brachialis",
+      "brachioradialis",
+      "forearm-flexors",
+      "teres-major",
+      "trapezius"
+    ],
+    "free_exercise_db": [],
+    "names": [
+      "ring pull up",
+      "trazioni agli anelli"
+    ]
+  },
+  "parallel-bar-knee-raise": {
+    "name_en": "Knee raise on the parallel bars",
+    "name_it": "Ginocchia al petto alle parallele",
+    "main": "front",
+    "equipment": [
+      "dip-station"
+    ],
+    "prime": [
+      "rectus-abdominis"
+    ],
+    "helper": [
+      "obliques",
+      "rectus-femoris",
+      "tensor-fasciae"
+    ],
+    "free_exercise_db": [
+      "Knee_Hip_Raise_On_Parallel_Bars"
+    ],
+    "names": []
+  },
+  "jammer-incline-press": {
+    "name_en": "Incline press with jammer arms",
+    "name_it": "Spinta inclinata con jammer arms",
+    "main": "front",
+    "equipment": [
+      "jammer-arms",
+      "rack",
+      "bench"
+    ],
+    "prime": [
+      "deltoid-ant",
+      "pectoralis"
+    ],
+    "helper": [
+      "triceps"
+    ],
+    "free_exercise_db": [
+      "Leverage_Incline_Chest_Press"
+    ],
+    "names": []
+  },
+  "overhead-dumbbell-extension": {
+    "name_en": "Two-hand overhead dumbbell extension",
+    "name_it": "Estensioni tricipiti con manubrio a due mani",
+    "main": "front",
+    "equipment": [
+      "dumbbells"
+    ],
+    "prime": [
+      "triceps"
+    ],
+    "helper": [],
+    "free_exercise_db": [
+      "Standing_Dumbbell_Triceps_Extension"
+    ],
+    "names": []
+  },
+  "dumbbell-floor-press": {
+    "name_en": "Dumbbell floor press",
+    "name_it": "Distensioni con manubri a terra",
+    "main": "front",
+    "equipment": [
+      "dumbbells"
+    ],
+    "prime": [
+      "pectoralis",
+      "triceps"
+    ],
+    "helper": [
+      "deltoid-ant"
+    ],
+    "free_exercise_db": [
+      "Dumbbell_Floor_Press"
+    ],
+    "names": [
+      "distensioni con manubri a terra"
+    ]
+  },
+  "glute-bridge": {
+    "name_en": "Glute bridge",
+    "name_it": "Ponte glutei",
+    "main": "front",
+    "equipment": [],
+    "prime": [
+      "gluteus-maximus"
+    ],
+    "helper": [
+      "adductors",
+      "biceps-femoris",
+      "erector-spinae",
+      "semitendinosus"
+    ],
+    "free_exercise_db": [
+      "Butt_Lift_Bridge"
+    ],
+    "names": [
+      "ponte glutei"
+    ]
   }
 }

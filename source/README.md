@@ -1,6 +1,6 @@
 # Making the animations
 
-Everything is computed: `moves.py`, `more.py`, `common.py` and `rings.py` describe each exercise as joint positions
+Everything is computed: `moves.py`, `more.py`, `common.py`, `rings.py` and `assisted.py` describe each exercise as joint positions
 over time, Blender renders the 3D style and a small ray tracer draws the other one.
 
 ## Set up (Windows, nothing installed yet)
@@ -38,7 +38,7 @@ Each exercise is a function of `t`, 0 at the start and 1 at the end, that places
 hands, feet and equipment; the elbows and knees are solved. `figure.py` has the building
 blocks and `gear.py` the machines, in metres, so your own bench or rack is a few numbers.
 
-1. Edit the exercise in `moves.py`, `more.py`, `common.py` or `rings.py`. `fixes.py`, `fixes2.py` and `fixes3.py`
+1. Edit the exercise in `moves.py`, `more.py`, `common.py`, `rings.py` or `assisted.py`. `fixes.py`, `fixes2.py` and `fixes3.py`
    correct some of them afterwards, in that order: look there too. `views.py` holds the
    muscles and the two cameras.
 2. Run these from `source/` with the short name of the exercise (the name of its function).
