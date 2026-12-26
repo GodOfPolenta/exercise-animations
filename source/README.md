@@ -69,5 +69,6 @@ pictures, so a player must not add its own easing.
 ## Other scripts
 
 - `heat3d.py ../figure 1470` makes the 3D muscle map figure (`MODEL=woman heat3d.py ../figure/woman 1470` hers), `heat.py ../figure/drawn` the drawn one (needs potrace).
+- `strands.py` makes the hair, brows and lashes of the woman. `CLOTHES=1` dresses her in a top and shorts.
 - `angles.py squat` prints the joint angles, to compare with published biomechanics.
 - `tile.py` makes contact sheets for a review, `video.py` films finished sheets.

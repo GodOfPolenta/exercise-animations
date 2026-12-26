@@ -3,7 +3,7 @@
 *[Italiano](README.it.md)*
 
 Looping animations of 101 gym exercises, front and back, with the working muscles in
-colour. Two styles share the same movements: a figure rendered in 3D and a drawing in
+colour. Two styles share the same movements: a figure rendered in 3D, man or woman, and a drawing in
 the manner of an anatomy book. The scripts that make them are here too, so you can change
 an exercise or draw your own equipment.
 
@@ -26,9 +26,11 @@ issue.
 | --- | --- |
 | `animations/<id>-front.webp`, `<id>-back.webp` | Drawn style: animated WebP, 560 px, transparent, meant for a light background |
 | `animations/3d/` | The same files in the 3D style |
+| `animations/3d-woman/` | The same again, shown by a woman |
 | `animations/index.json` | Every exercise: names, side to show first, equipment, muscles |
-| `icons/<id>.webp` | One still per exercise, 384 px |
+| `icons/<id>.webp` | One still per exercise, 384 px; `icons/woman/` with the woman |
 | `figure/` | The standing 3D figure for a muscle map, front and back. In `*-map.png` the grey value of each pixel is the number of the muscle in `numbers.json` (0 = none) |
+| `figure/woman/` | The same with the woman |
 | `figure/drawn/` | The same in the drawn style, as SVG with one path per muscle |
 | `docs/quality.md` | The style, the limits and the reviews every animation has to pass |
 | `source/` | The scripts that make all of it ([how to use them](source/README.md)) |
