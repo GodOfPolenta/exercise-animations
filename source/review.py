@@ -105,7 +105,7 @@ def angles(names: list[str]) -> None:
 
 def pads(names: list[str]) -> None:
     import numpy as np
-    from ren import Body, machines, scene_at
+    from ren import Body, cables, machines, scene_at
 
     found, draw = [], machines.pad
 
@@ -113,7 +113,7 @@ def pads(names: list[str]) -> None:
         found.append((centre, np.asarray(axes), np.asarray(half)))
         draw(scene, centre, axes, half, group)
 
-    machines.pad = note
+    machines.pad = cables.pad = note
     body = Body()
     for name in names:
         for t in (0, 0.5, 1):

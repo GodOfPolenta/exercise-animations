@@ -82,6 +82,12 @@ so deep that the pelvis would lift, too much ankle bend with a straight knee, li
 - **A lever sets the path of the hand.** If the hand ends in the wrong place, move the pivot, not the hand: a high
   pivot for a press that must stay level, one at shoulder height for an overhead press, a low one for a row.
 - **The seat height is a body measure.** With the feet on the floor and thighs level, the hips are about 0.55 m up.
+- **A cable has to pull from the first moment.** Let the plates rise by the length that is pulled out (`cable` in
+  `cables.py`), measured from the end where the cable is shortest: a pulley in the wrong place shows at once, because
+  the stack stands still. Stand so close to a low pulley that a curl is loaded from the start.
+- **Measure cables and straps against the arms too.** The straps of a single handle cut into the wrist when two hands
+  hold it: use a short rope with the cable leaving above the hands. A bar that starts in front of the thighs can hide
+  in them.
 
 ## A different figure
 
