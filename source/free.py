@@ -8,7 +8,7 @@ def floor_leg(by,dy,lean,legs,w,ay):
     """Hips and bar height of a pull with straight arms and a wide stance: like hinge(), but the ankles are w from the middle."""
     R=upright(lean); c=R@A(0,0,.462); hy=by+dy-c[1]; hz=.09+np.sqrt(legs**2-(hy-ay)**2-(w-.088)**2); return A(0,hy,hz),R,hz+c[2]-np.sqrt(ARM_**2-dy**2-(SG-.193)**2)
 SG,SW_,SY=.225,.37,-.045   # half grip, half stance, depth of the ankles
-_sl=curve([0,.25,.5,.75,1],[60,55,41,18,-2]); _sd=curve([0,.4,1],[.030,.015,-.145]); _sb=curve([0,.45,1],[.050,.048,.070]); _sr=curve([0,.25,.5,1],[0,.33,.68,1])
+_sl=curve([0,.25,.5,.75,1],[55,51,39,18,-2]); _sd=curve([0,.4,1],[.030,.015,-.145]); _sb=curve([0,.45,1],[.050,.048,.070]); _sr=curve([0,.25,.5,1],[0,.33,.68,1])
 _slow=brentq(lambda q:floor_leg(_sb(0),_sd(0),_sl(0),q,SW_,SY)[2]-.225,.45,.82)
 @add('sumo','sumo-deadlift','Stacco sumo',M([GL,QUAD,'adductors'],[HAM,ES,'trapezius',FA]),(-24,8,(0,0,.86),2.2),(-150,10,(0,0,.86),2.2),**UPW)
 def sumo(t):
@@ -91,11 +91,11 @@ def slrdl(t):
     s.relaxed=True; sr=s.sho(1); w=A(mix(.16,.34,t),mix(.08,.05,t),-1); s.arm(1,sr+unit(w)*.60,A(.5,-1,0),unit(A(-1,0,-.1)),flat=unit(w)); s.head(np.radians(lean)*.22); s.folds(); return s,None
 
 BOX=.36
-_px=curve([0,.2,.36,.46,.60,.76,.90,1,1.1],[-.475,-.487,-.490,-.430,-.270,-.120,-.065,-.055,-.055]); _pz=curve([0,.15,.32,.46,.60,.76,.90,1,1.1],[0,.030,.225,.410,.470,.430,.377,.36,.36]); _pp=curve([0,.15,.32,.60,.76,1],[-14,-26,-37,-13,-3,0])
+_px=curve([0,.2,.36,.46,.60,.76,.90,1,1.1],[-.475,-.487,-.490,-.430,-.270,-.120,-.065,-.055,-.055]); _pz=curve([0,.08,.16,.32,.46,.60,.76,.90,1,1.1],[0,.020,.062,.225,.410,.470,.430,.377,.36,.36]); _pp=curve([0,.15,.32,.60,.76,1],[-14,-26,-37,-13,-3,0])
 @add('stepup','dumbbell-step-up','Salita sul gradino con manubri',_R(['vastus-lateralis','vastus-medialis','rectus-femoris','gluteus-maximus'],['biceps-femoris','semitendinosus','adductors','gluteus-medius','soleus']),(58,8,(0,-.15,1.),2.5),(128,10,(0,-.15,1.),2.5),down=1.4,up=1.9,low=.4,high=.35)
 def stepup(t):
     """The whole right foot is on the box and does the work: the left one only follows and lands beside it."""
-    s=S(); hy=float(curve([0,.15,.6,1],[-.215,-.185,-.085,-.030])(t)); q=np.clip((t-.04)/.96,0,1); hz=mix(.905,BOX+.945,q*q*(3-2*q)*.5+q*.5); lean=float(curve([0,.2,.6,1],[12,18,10,2])(t)); hx=.070*float(curve([0,.25,.45,.8,1],[0,.7,1,.75,0])(t)); s.torso(A(hx,hy,hz),upright(lean)); s.leg(1,A(.10,-.055,BOX+.09),unit(A(.12,1,0)),unit(A(.12,1,0)))
+    s=S(); hy=float(curve([0,.15,.34,.6,1],[-.215,-.180,-.128,-.072,-.030])(t)); q=np.clip((t-.04)/.96,0,1); hz=mix(.905,BOX+.945,q*q*(3-2*q)*.5+q*.5); lean=float(curve([0,.2,.4,.7,1],[15,25,23,11,2])(t)); hx=.070*float(curve([0,.25,.45,.8,1],[0,.7,1,.75,0])(t)); s.torso(A(hx,hy,hz),upright(lean)); s.leg(1,A(.10,-.055,BOX+.09),unit(A(.12,1,0)),unit(A(.12,1,0)))
     y,z,p=float(_px(t)),float(_pz(t)),float(_pp(t)); toe,up,an=ground(p,y,z); q=np.clip(t/.34,0,1); s.deck=z-.075+.03*(1-q*q*(3-2*q)); s.leg(-1,an-X*.10,toe,A(-.10,1,.1),up=up); s.deck=0.   # the toes let go of the floor little by little
     for i,m in enumerate((-1,1)): h=s.sho(m)+A(m*(.114+(.022 if WOMAN and m<0 else 0)*np.sin(np.pi*t)**2),.015,-.609); s.arm(m,h,A(0,-1,0),-X*m,bar=Y); s.dumbbell(110+5*i,h,Y)
     s.box(42,A(0,.045,BOX-.02),np.eye(3),A(.30,.235,.020),.006); s.box(41,A(0,.045,(BOX-.04)/2),np.eye(3),A(.27,.205,(BOX-.04)/2),.004); s.head(np.radians(lean)*.4); s.folds(); return s,None
@@ -109,7 +109,7 @@ def kbswing(t):
     """A hinge, not a squat: the hips go back and snap forward, and that throws the weight up to the chest; the arms are only a rope."""
     s=S(); w=.268; ay=-.055; hy=float(_kh(t)); hz=.09+np.sqrt(float(_kc(t))**2-(hy-ay)**2-(w-.088)**2); lean=float(_kl(t)); R=upright(lean); s.torso(A(0,hy,hz),R); o=np.radians(20)
     for m in(-1,1): toe=A(m*np.sin(o),np.cos(o),0); s.leg(m,A(m*w,ay,.09),toe,toe+X*m*.10)
-    a=np.radians(float(_ka(t))); d=A(0,np.sin(a),-np.cos(a)); n=A(0,-np.cos(a),-np.sin(a)); sh=s.sho(1)*A(0,1,1); h=sh+d*mix(.594,.585,t); lag=np.radians(float(curve([0,.45,1],[-10,-6,6])(t))); k=A(0,np.sin(a+lag),-np.cos(a+lag))
+    a=np.radians(float(_ka(t))); d=A(0,np.sin(a),-np.cos(a)); n=A(0,-np.cos(a),-np.sin(a)); sh=s.sho(1)*A(0,1,1); h=sh+d*mix(.606,.603,t); lag=np.radians(float(curve([0,.45,1],[-10,-6,6])(t))); k=A(0,np.sin(a+lag),-np.cos(a+lag))
     for m in(-1,1): s.arm(m,h+X*m*.043,A(m*1,0,0)-n*.4,n)
     kettlebell(s,h,k,X); s.head(np.radians(max(lean,0))*.40); s.folds(crunch=(1-t)*.4); return s,None
 
