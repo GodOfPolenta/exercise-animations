@@ -1,6 +1,8 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 """Assisted versions with a band or with the feet, and more exercises on the floor and on the dip tower. Written like common.py: one function of t per exercise, 0 = start, 1 = end."""
 from rings import *
+from sculpt import WOMAN
+FLOOR=.021 if WOMAN else .056   # elbow above the floor when the arm rests on it
 
 def band(s,g,P,r=.011):
     """An elastic band through the points P."""
@@ -63,7 +65,7 @@ def floorpress(t):
     """On the floor with bent knees: the upper arms come to rest gently on the floor, forearms upright."""
     s=S(); hip=A(0,0,.110); s.torso(hip,lying()); q=t*t*(3-2*t)*.5+t*.5
     for m in(-1,1):
-        s.leg(m,A(m*.15,.40,.09),unit(A(m*.1,1,0)),A(m*.1,.3,1)); sh=s.sho(m); dz=(.056-sh[2])/UPPER; h_=unit(A(m*.80,.60,0))*np.sqrt(1-dz*dz); lo=A(h_[0],h_[1],dz)
+        s.leg(m,A(m*.15,.40,.09),unit(A(m*.1,1,0)),A(m*.1,.3,1)); sh=s.sho(m); dz=(FLOOR-sh[2])/UPPER; h_=unit(A(m*.80,.60,0))*np.sqrt(1-dz*dz); lo=A(h_[0],h_[1],dz)
         d=slerp(A(m*.10,.03,1),slerp(A(m*.62,.36,.40),lo,q),q); e=sh+unit(d)*UPPER; h=e+unit(A(-m*.10*np.sin(np.pi*q)-m*.03,.0,1))*(ARM_-UPPER); s.arm(m,h,A(m*.7,.4,-1),Y,el=e); s.dumbbell(110+5*(m>0),h,X)
     mat(s,-.95,.70,.55); s.head(.0,back=.012); s.folds(); return s,None
 

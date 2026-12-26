@@ -107,6 +107,7 @@ class Body:
         for i,l,sg in((0,'l',-1),(1,'r',1)):
             h=b.J[l+'-upper-leg']; h1,k1=s.fr[f'leg{i}'][:2]; f=np.degrees(np.arccos(np.clip(-(Rp.T@unit(k1-h1))[2],-1,1))); f=np.clip((f-45)/55,0,1)
             if f>0: P=b.V-(h+A(sg*.052,.030,-.010)); m=np.maximum(m,f*f*(3-2*f)*np.clip(1.25*np.exp(-(P**2/np.array([.055,.075,.085])**2).sum(1)),0,1))
+            if WOMAN and f>0: P=b.V-(h+A(sg*.045,-.005,.115)); m=np.maximum(m,.8*f*np.clip(1.25*np.exp(-(P**2/np.array([.070,.090,.055])**2).sum(1)),0,1))   # the bare waist does not fold like paper
             sh=b.J[l+'-shoulder']; s1,e1=b.sh1[i]; r=np.degrees(np.arccos(np.clip(-(Rc.T@unit(e1-s1))[2],-1,1))); r=np.clip((r-85)/60,0,1)
             if r>0: P=b.V-(sh+A(-sg*.015,0,.045)); m=np.maximum(m,r*r*(3-2*r)*np.clip(1.2*np.exp(-(P**2/np.array([.060,.065,.055])**2).sum(1)),0,1))
         if not m.any(): return V

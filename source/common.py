@@ -58,7 +58,7 @@ def goblet(t):
     s=S(); s.relaxed=True; lean=mix(2,21,t); hip=A(0,mix(.0,-.235,t),mix(.935,.43,t)); R=upright(lean); s.torso(hip,R); o=np.radians(27); c=hip+R@A(0,.232,.330)
     for m in(-1,1): toe=A(m*np.sin(o),np.cos(o),0); s.leg(m,A(m*.185,-.055,.09),toe,toe+Z*.02)
     ax=R[:,2]; s.dumbbell(110,c,ax,r=.078)
-    for m in(-1,1): s.arm(m,c+ax*.056+R@A(m*.066,-.030,0),R@A(m*.40,-.35,-1),ax,flat=unit(R[:,1]*.9-X*m*.18))   # palms up under the upper head, fingers round its rim
+    for m in(-1,1): s.arm(m,c+ax*.056+R@A(m*.066,-.030,0),R@A(m*1.45,-.40,-1),ax,flat=unit(R[:,1]*.9-X*m*.18))   # palms up under the upper head, fingers round its rim
     s.head(np.radians(lean)*.5); s.folds(crunch=t); return s,None
 
 @add('bbcurl','barbell-curl','Curl con bilanciere',M(['biceps'],['brachialis',FA]),(-34,6,(0,.05,.9),1.95),(-146,8,(0,.05,.9),1.95),down=1.2,up=2.0,low=.3,high=.35)
@@ -72,9 +72,9 @@ def bbcurl(t):
 @add('dbcurl','dumbbell-curl','Curl con manubri',M(['biceps'],['brachialis',FA]),(-36,6,(0,.05,.9),1.95),(-140,8,(0,.05,.9),1.95),down=1.2,up=2.0,low=.3,high=.35)
 def dbcurl(t):
     """Palms look at the thighs at the bottom and turn up on the way: at the top they face the shoulders."""
-    s=S(); stand(s,.12,12,.0,1); a=np.radians(mix(9,134,t)); d=A(0,np.sin(a),-np.cos(a)); up=A(0,np.cos(a),np.sin(a)); q=np.clip((t-.08)/.62,0,1); q=q*q*(3-2*q); d=unit(d); out=.085*(1-t)**2
+    s=S(); stand(s,.12,12,.0,1); a=np.radians(mix(9,134,t)); d=A(0,np.sin(a),-np.cos(a)); up=A(0,np.cos(a),np.sin(a)); q=np.clip((t-.08)/.62,0,1); q=q*q*(3-2*q); d=unit(d); out=.125*(1-t)**2
     for i,m in enumerate((-1,1)):
-        f=unit(d+X*m*out); e=s.sho(m)+unit(A(m*.14,.09,-1))*UPPER; c=np.radians(mix(8,84,q)); n=-X*m*np.cos(c)+up*np.sin(c); n=unit(n-f*(n@f)); ax=unit(np.cross(f,n)); h=e+f*FORE; s.arm(m,h,palm=n,bar=ax,el=e); s.dumbbell(110+5*i,h,ax)
+        f=unit(d+X*m*out); e=s.sho(m)+unit(A(m*.18,.09,-1))*UPPER; c=np.radians(mix(8,84,q)); n=-X*m*np.cos(c)+up*np.sin(c); n=unit(n-f*(n@f)); ax=unit(np.cross(f,n)); h=e+f*FORE; s.arm(m,h,palm=n,bar=ax,el=e); s.dumbbell(110+5*i,h,ax)
     s.head(); s.folds(); return s,None
 
 @add('dbbench','dumbbell-bench-press','Panca piana con manubri',M(['pectoralis'],['triceps','deltoid-ant','serratus']),(-50,20,(0,-.2,.6),2.0),(-122,24,(0,-.2,.6),2.0))

@@ -44,6 +44,7 @@ BEND={**{k:(-17,-5) for k in ('pulldown','closepulldown','pullup','pullupbar')},
 _j=HERE+'joints'+SFX+'.json'; TAB={k:{int(i):v for i,v in q.items()} for k,q in __import__('json').load(open(_j)).items()} if __import__('os').path.exists(_j) else {}
 _w=HERE+'warp'+SFX+'.json'; WARP=__import__('json').load(open(_w)) if __import__('os').path.exists(_w) else {}   # warp.py: even speed of the body along the movement
 OUT=dict.fromkeys(('lunge','calf','dbsquat','split','shrug','bulgarian','fwdlunge'),.022) if WOMAN else {}
+if WOMAN: OUT['fwdlunge']=.032; OUT['dbcurl']=.024
 _g=HERE+'pads'+SFX+'.json'; PADS=__import__('json').load(open(_g)) if WOMAN and __import__('os').path.exists(_g) else {}   # contact.py: how much thicker each pad is for her, so she touches it as he does
 def pads(s,n):
     """Thicker or thinner upholstery: only the face the body touches moves."""

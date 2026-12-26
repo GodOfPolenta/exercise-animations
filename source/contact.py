@@ -14,7 +14,7 @@ import os
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__)) + "/"
-BY_HAND = {"kneeraise": {"17": [1, 1.0, 14.0]}, "rower": {"5": [2, 1.0, -14.0]}}  # thin plates, not taken for pads
+BY_HAND = {"kneeraise": {"17": [1, 1.0, 14.0]}, "rower": {"5": [2, 1.0, -14.0]}, "seatcalf": {"19": [2, 1.0, -16.0]}}  # thin plates, not taken for pads
 what, folder, *names = sys.argv[1:]
 
 

@@ -20,7 +20,7 @@ def install():
     patch('dbrow',('hip+R@A(.262,.075,.165)','hip+R@A(.262,.200,.215)'))
     patch('chinup',('mix(.590,.115,t)','mix(.614,.115,t)'))
     # the dumbbell rests against the breastbone
-    patch('goblet',('A(0,.232,.330)','A(0,.190,.335)'))
+    patch('goblet',('A(0,.232,.330)','A(0,.260,.335)'))
     # step first with the hips high, then straight down
     patch('fwdlunge',('q=ease(0,.84,t); hy=mix(0,.445,t); hz=mix(.94,.545,t**1.25)','E5=lambda a,b:(lambda u:u**3*(10-15*u+6*u*u))(np.clip((t-a)/(b-a),0,1)); q=E5(0,.66); hy=mix(0,.445,E5(0,.92)); r_=mix(.842,.836,E5(0,.5)); hz=mix(.09+np.sqrt(r_**2-(hy+.055)**2),.545,E5(.40,1.))'),('np.radians(mix(0,50,t))','np.radians(mix(0,50,E5(.12,.95)))'),('.015*t)','.015*E5(.12,.95))'))
     patch('split',('M.mix(.80,.525,t)','M.mix(.845,.525,t)'))
