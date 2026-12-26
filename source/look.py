@@ -2,11 +2,11 @@
 """Relief and paint of the subdivided body (rest-pose fields), and its material."""
 import numpy as np,json,bpy,os; _H=os.path.dirname(os.path.abspath(__file__))+'/'
 from scipy.spatial import cKDTree as cKDTree_
-R=dict(np.load(_H+'rest-dummy.npz' if __import__('os').environ.get('FACE')=='dummy' else _H+'rest.npz')); NM={int(k):v for k,v in json.load(open(_H+'names.json')).items()}
-P0=R['P']; lab,gap,s1,fib=R['lab'],R['gap'],R['s1'],R['fib']; ss=lambda x,a,b:(lambda t:t*t*(3-2*t))(np.clip((x-a)/(b-a),0,1))
+R=dict(np.load(_H+'rest-dummy.npz' if __import__('os').environ.get('FACE')=='dummy' else _H+('rest-woman.npz' if __import__('os').environ.get('MODEL')=='woman' else 'rest.npz'))); NM={int(k):v for k,v in json.load(open(_H+'names.json')).items()}
+P0=R['PV'].astype(float) if 'PV' in R else R['P']; lab,gap,s1,fib=R['lab'],R['gap'],R['s1'],R['fib']; ss=lambda x,a,b:(lambda t:t*t*(3-2*t))(np.clip((x-a)/(b-a),0,1))
 x,y,z=P0.T; head=ss(z,.680,.735); hand=np.zeros(len(P0)); distal=hand.copy()
-from sculpt import load,MIX
-_J=load(MIX)[2]
+from sculpt import load,MIX,MAN,WOMAN
+_J=load(MAN)[2]   # with the man's coordinates of every vertex the places below hold for her too
 for q_ in 'lr':   # past the wrist, along the forearm
     e_,w_=_J[q_+'-elbow'],_J[q_+'-hand']; f_=(P0-e_)@(w_-e_)/((w_-e_)@(w_-e_)); g_=(np.sign(x)==np.sign(w_[0]))*(abs(x)>.35); hand=np.maximum(hand,ss(f_,.985,1.09)*g_); distal=np.maximum(distal,ss(f_,.66,.86)*g_)
 foot=ss(z,-.735,-.775)
@@ -15,6 +15,7 @@ pres=ss(s1-_hip,.040,.016)*(1-head)*(1-hand)*(1-foot)
 top=.180+.02*np.clip(y,0,.1)/.1; shF=np.minimum(np.minimum(top-z,z+.095+.10*(abs(x)-.13)),(.30-abs(x))); SW_=__import__('os').environ.get('SHORTS','0')   # 2 shorts, 1 brief, 0 nothing: only muscle, as in an anatomy atlas
 if SW_=='1': _t=.115+.045*np.clip(abs(x)/.17,0,1); shF=np.minimum(_t-z,(z+.075-.95*np.clip(abs(x)-.028,0,1))*.72)
 if SW_=='0': shF=np.full(len(x),-.05)
+if WOMAN: shF=np.maximum(np.minimum(np.minimum(.195+.026*ss(-y,.0,.05)-z,z+.140+.10*(abs(x)-.13)),.30-abs(x)),np.minimum(np.minimum(z-.360,np.maximum(abs(x)-.082,.515+.35*np.clip(abs(x)-.02,0,1)-z)),np.interp(z,(.36,.47,.53,.585,.63),(.30,.176,.150,.130,.122))-abs(x)))   # sports top and shorts, tight on the skin
 sh_=ss(shF,-.003,.003)   # shorts, signed distance
 rg=np.random.default_rng(3); tab=rg.uniform(-1,1,4096); lk=lambda u:np.interp(u%4096,np.arange(4096),tab)
 warp=.0012*np.sin(x*31+z*23+1)*np.sin(y*37-z*17); fine=.55*lk((fib+warp)/.0032+900)+.45*lk((fib-warp)/.0075+2100)   # irregular strands along the fibres
@@ -114,15 +115,15 @@ relief=relief+FK*_amp*(.0016*(1-np.exp(-(fgap/.0065)**2))-.0009+.00016*ffine)
 cav=np.minimum(cav,np.where((z>.735)&(z<.765)&(y>.12),.45,1.)); fshade=(1-.09*head)*(1-.50*FK*fgroove*_gw)*(1-.42*FK*_amp*np.clip(-ffine-.05,0,1))*(1-cav)
 def shade(): return fshade*_shade()
 def _shade(): return tendon*.9+(1-tendon*.9)*np.clip((1-.52*groove)*(1-pres*.42*(1-belly))*(1-.75*streak)*(1-.30*brow)*(1-.62*cordD),0,1)
-glute=ss(-y,-.02,.03)   # colour shows through the shorts only on the back (glutes)
-GLm=np.array([NM[int(g)] in('gluteus-maximus','biceps-femoris','semitendinosus') for g in ids])
+glute=np.ones(len(P0)) if WOMAN else ss(-y,-.02,.03)   # colour shows through the shorts only on the back (glutes)
+GLm=np.array([NM[int(g)] in('gluteus-maximus','biceps-femoris','semitendinosus') or WOMAN for g in ids])
 # short light eyebrows: without them the face looks stern
-_u=np.abs(x); _bz=.8405+.0036*np.sin(np.clip((_u-.012)/.046,0,1)*np.pi*.72); _bw=.0050*np.interp(_u,(.010,.018,.040,.058),(.75,1,.8,.35))
-brow=np.exp(-((z-_bz)/_bw)**2)*ss(_u,.010,.015)*ss(-_u,-.060,-.052)*(y>.10); fshade=fshade*(1-.55*brow)*(1-.16*ss(-(np.sqrt((x/.0275)**2+((z-.7512)/.0085)**2)-1),-.15,.15)*(y>.12))
+_u=np.abs(x); _bz=(.8395+.0072*np.sin(np.clip((_u-.012)/.046,0,1)**1.25*np.pi*.80) if WOMAN else .8405+.0036*np.sin(np.clip((_u-.012)/.046,0,1)*np.pi*.72)); _bw=.0050*np.interp(_u,(.010,.018,.040,.058),(.75,1,.8,.35))
+_bw=_bw*(.62 if WOMAN else 1); brow=np.exp(-((z-_bz)/_bw)**2)*ss(_u,.010,.015)*ss(-_u,-.060,-.052)*(y>.10); fshade=fshade*(1-.55*brow)*(1-(.30 if WOMAN else .16)*ss(-(np.sqrt((x/.0275)**2+((z-.7512)/.0085)**2)-1),-.15,.15)*(y>.12))
 # hair modelled like the rest of the body: HAIR=1 quiff with short sides, HAIR=2 the same with a beard as short as the sides
 DUMMY=__import__('os').environ.get('FACE')=='dummy'
 if DUMMY: _m=ss(z,.745,.775); fshade=fshade*(1-_m)+.91*_m; relief=relief*(1-_m); brow=brow*0
-push=np.zeros((len(P0),3)); HV=int(__import__('os').environ.get('HAIR','2'))
+push=np.zeros((len(P0),3)); HV=int(__import__('os').environ.get('HAIR','1' if WOMAN else '2'))
 def _hair():
     from hair import line,ear
     global haS,push,relief,fshade
@@ -141,4 +142,20 @@ def _hair():
         for _ in range(2): b=b[_nn].mean(1)
         be=ss(b,-.0025,.0045)*(z>.69); beard=be*(.66-.12*ss(z,.752,.775)*ss(-y,-.145,-.10)+.14*(dots-.5)+.10*ss(b,.003,.02)); haS=np.maximum(haS,beard); relief=relief+be*.0014
 haS=np.zeros(len(P0)) if DUMMY else globals().get('haS')
-if HV and not DUMMY: _hair()
+BUN=np.array([0,-.030,.934])   # her hair is gathered in a small bun high on the crown: it never touches a bench or a bar
+def _tied():
+    """Hair combed back into the bun: strands run from the hairline to it, close to the head."""
+    global haS,push,relief
+    from hair import line
+    f,_=line(P0); f=np.where(f<-.5,-.03,f)
+    for _ in range(4): f=f[_nn].mean(1)
+    c=np.array([0,.030,.850]); a=(BUN-c)/np.linalg.norm(BUN-c); d=P0-c; d/=np.linalg.norm(d,axis=1,keepdims=True); e=np.array([1.,0,0]); q=np.cross(a,e); th=np.arctan2(d@e,d@q); far=np.arccos(np.clip(d@a,-1,1))
+    lock=.6*lk(th*13+400)+.4*lk(th*31+900); strand=.6*lk(th*95+1200)+.4*lk(th*61+90); zone=ss(f,-.0025,.0045); near=ss(far,.10,.55)
+    push=Nr*(ss(f,-.001,.016)*(.0060+(.0011*lock+.0004*strand)*near))[:,None]
+    haS=zone*(.97-near*(.13*np.clip(strand+.5*lock,0,1)))
+if HV and not DUMMY: _tied() if WOMAN else _hair()
+
+if WOMAN:
+    P0=R['P']; BUN_AT=P0[np.argsort(np.linalg.norm(R['PV']-BUN,axis=1))[:40]]+np.array([0,-.018,.034])   # top of the bun, for the camera windows
+    relief=relief*.62   # softer relief on her real shape
+    RAD={k:v*.72 for k,v in RAD.items()}

@@ -2171,5 +2171,156 @@
       "calf seduto",
       "seated calf raise"
     ]
+  },
+  "treadmill-run": {
+    "name_en": "Treadmill run",
+    "name_it": "Corsa sul tapis roulant",
+    "main": "front",
+    "equipment": [
+      "treadmill"
+    ],
+    "prime": [
+      "gastrocnemius",
+      "gluteus-maximus",
+      "rectus-femoris",
+      "soleus",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "helper": [
+      "biceps-femoris",
+      "gluteus-medius",
+      "semitendinosus"
+    ],
+    "free_exercise_db": [
+      "Running_Treadmill",
+      "Jogging_Treadmill"
+    ],
+    "names": [
+      "corsa sul tapis roulant",
+      "treadmill run",
+      "running treadmill"
+    ]
+  },
+  "treadmill-walk": {
+    "name_en": "Treadmill walk",
+    "name_it": "Camminata sul tapis roulant",
+    "main": "front",
+    "equipment": [
+      "treadmill"
+    ],
+    "prime": [
+      "gastrocnemius",
+      "soleus"
+    ],
+    "helper": [
+      "biceps-femoris",
+      "gluteus-maximus",
+      "gluteus-medius",
+      "rectus-femoris",
+      "semitendinosus",
+      "tibialis-anterior",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "free_exercise_db": [
+      "Walking_Treadmill"
+    ],
+    "names": [
+      "camminata in piano",
+      "camminata in piano sul tapis roulant",
+      "flat treadmill walk"
+    ],
+    "gear": "gym"
+  },
+  "stationary-bike": {
+    "name_en": "Stationary bike",
+    "name_it": "Cyclette",
+    "main": "front",
+    "equipment": [
+      "stationary-bike"
+    ],
+    "prime": [
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "helper": [
+      "biceps-femoris",
+      "gastrocnemius",
+      "gluteus-maximus",
+      "semitendinosus",
+      "soleus"
+    ],
+    "free_exercise_db": [
+      "Bicycling_Stationary"
+    ],
+    "names": [
+      "cyclette",
+      "stationary bike",
+      "exercise bike"
+    ]
+  },
+  "elliptical-trainer": {
+    "name_en": "Elliptical trainer",
+    "name_it": "Ellittica",
+    "main": "front",
+    "equipment": [
+      "elliptical-trainer"
+    ],
+    "prime": [
+      "gluteus-maximus",
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "helper": [
+      "biceps",
+      "biceps-femoris",
+      "gastrocnemius",
+      "latissimus",
+      "pectoralis",
+      "semitendinosus",
+      "soleus",
+      "triceps"
+    ],
+    "free_exercise_db": [
+      "Elliptical_Trainer"
+    ],
+    "names": [
+      "ellittica",
+      "elliptical",
+      "elliptical trainer"
+    ]
+  },
+  "stair-climber": {
+    "name_en": "Stair climber",
+    "name_it": "Scala a gradini",
+    "main": "front",
+    "equipment": [
+      "stair-climber"
+    ],
+    "prime": [
+      "gluteus-maximus",
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "helper": [
+      "biceps-femoris",
+      "gastrocnemius",
+      "gluteus-medius",
+      "semitendinosus",
+      "soleus"
+    ],
+    "free_exercise_db": [
+      "Step_Mill"
+    ],
+    "names": [
+      "scala a gradini",
+      "stair climber",
+      "stepmill",
+      "step mill"
+    ]
   }
 }

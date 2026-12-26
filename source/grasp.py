@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 """Closes the hand of the rest body around a bar of a given radius: the palm touches it, then every finger joint turns until its phalanx touches. Result in the frame of the hand."""
 import numpy as np
-from sculpt import unit
+from sculpt import unit,WOMAN
 C={}; GAPS={}; LEAN={2:.13,3:.0,4:-.05,5:-.13}   # the fingers lean against each other
 def close(b,l,g0,r,a=.076,yaws=(0,)):
     if (l,round(r,4),a) in C: return C[l,round(r,4),a]
@@ -27,17 +27,19 @@ def close(b,l,g0,r,a=.076,yaws=(0,)):
                 d0=unit(P[e+1]-P[e]); q=np.radians(an[e]); d1=unit(fu*np.cos(q)+n*np.sin(q)+pk*LEAN[j]); R=fr(d1,pk)@fr(d0,unit(pk-d0*(pk@d0))).T; out.append((R,p-R@P[e])); p=p+R@(P[e+1]-P[e])
             return out
         best=(9.,)       # a fist: the middle joint bends most, the last one about half as much; the flesh may flatten a few millimetres
-        for a1 in range(36,101,4):
-            X=pose((a1,a1,a1)); g1=gap(b.V[vs[0]]@X[0][0].T+X[0][1],o,ax,.09)
-            if g1<-.006: continue
-            for f2 in range(40,116,5):
-                X=pose((a1,a1+f2,a1+f2)); g2=gap(b.V[vs[1]]@X[1][0].T+X[1][1],o,ax,.09)
-                if g2<-.006: continue
-                for k in(.4,.55,.7,.85):
-                    X=pose((a1,a1+f2,a1+f2*(1+k))); g3=gap(b.V[vs[2]]@X[2][0].T+X[2][1],o,ax,.09)
-                    if g3<-.005: continue
-                    q=abs(g1+.003)+abs(g2+.004)+abs(g3+.003)+.004*max(0,k-.6)
-                    if q<best[0]: best=(q,(a1,a1+f2,a1+f2*(1+k)),(g1,g2,g3))
+        for give in(0,.003,.006,.010):   # a small hand round a thick handle: the flesh gives a little more
+            if len(best)>1: break
+            for a1 in range(36,77 if WOMAN and give<.010 else 101,4):   # a finger that would miss the handle and close on itself is the last choice
+                X=pose((a1,a1,a1)); g1=gap(b.V[vs[0]]@X[0][0].T+X[0][1],o,ax,.09)
+                if g1<-.006-give: continue
+                for f2 in range(40,116,5):
+                    X=pose((a1,a1+f2,a1+f2)); g2=gap(b.V[vs[1]]@X[1][0].T+X[1][1],o,ax,.09)
+                    if g2<-.006-give: continue
+                    for k in(.4,.55,.7,.85):
+                        X=pose((a1,a1+f2,a1+f2*(1+k))); g3=gap(b.V[vs[2]]@X[2][0].T+X[2][1],o,ax,.09)
+                        if g3<-.005-give: continue
+                        q=abs(g1+.003)+abs(g2+.004)+abs(g3+.003)+.004*max(0,k-.6)
+                        if q<best[0]: best=(q,(a1,a1+f2,a1+f2*(1+k)),(g1,g2,g3))
         an=best[1]; GAPS[l,j]=best[2]
         ang[j]=tuple(an); X=pose(an); chain[j]=[X[e][0]@P[e]+X[e][1] for e in range(3)]+[X[2][0]@P[3]+X[2][1]]
     # thumb: round the other side of the bar and over the fingers

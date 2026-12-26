@@ -9,7 +9,7 @@ from pathlib import Path
 from PIL import Image
 
 REPO = Path(__file__).resolve().parent.parent
-STYLES = {"drawn": REPO / "animations", "3d": REPO / "animations" / "3d"}
+STYLES = {"drawn": REPO / "animations", "3d": REPO / "animations" / "3d", "3d-woman": REPO / "animations" / "3d-woman"}
 
 
 def problems() -> list[str]:

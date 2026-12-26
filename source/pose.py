@@ -107,6 +107,7 @@ class Body:
         for i,l,sg in((0,'l',-1),(1,'r',1)):
             h=b.J[l+'-upper-leg']; h1,k1=s.fr[f'leg{i}'][:2]; f=np.degrees(np.arccos(np.clip(-(Rp.T@unit(k1-h1))[2],-1,1))); f=np.clip((f-45)/55,0,1)
             if f>0: P=b.V-(h+A(sg*.052,.030,-.010)); m=np.maximum(m,f*f*(3-2*f)*np.clip(1.25*np.exp(-(P**2/np.array([.055,.075,.085])**2).sum(1)),0,1))
+            if WOMAN and f>0: P=b.V-(h+A(sg*.045,-.005,.115)); m=np.maximum(m,.8*f*np.clip(1.25*np.exp(-(P**2/np.array([.070,.090,.055])**2).sum(1)),0,1))   # the bare waist does not fold like paper
             sh=b.J[l+'-shoulder']; s1,e1=b.sh1[i]; r=np.degrees(np.arccos(np.clip(-(Rc.T@unit(e1-s1))[2],-1,1))); r=np.clip((r-85)/60,0,1)
             if r>0: P=b.V-(sh+A(-sg*.015,0,.045)); m=np.maximum(m,r*r*(3-2*r)*np.clip(1.2*np.exp(-(P**2/np.array([.060,.065,.055])**2).sum(1)),0,1))
         if not m.any(): return V
@@ -140,7 +141,7 @@ class Body:
         """(closed hand, wrist position) for a hand that holds something; None for an open hand."""
         g1,g0=s.hand_[i],b.an.hand_[i]
         if g1['flat'] or g1.get('rel'): return None
-        import grasp; g=grasp.close(b,l,g0,getattr(s,'grip_r',.0145),getattr(s,'grip_a',.076)); f=lambda q:np.stack([unit(np.cross(q['fu'],q['n'])),q['n'],q['fu']],1); return g,g1['c']-f(g1)@f(g0).T@(g['o']-b.J[l+'-hand'])
+        import grasp; g=grasp.close(b,l,g0,getattr(s,'grip_r',.0145),getattr(s,'grip_a',.076)*(.82 if WOMAN else 1)); f=lambda q:np.stack([unit(np.cross(q['fu'],q['n'])),q['n'],q['fu']],1); return g,g1['c']-f(g1)@f(g0).T@(g['o']-b.J[l+'-hand'])
     def fingers(b,X,l,c,hx,g0,g1,m):
         J=b.J; R,t,_=hx; n,fu=g1['n'],g1['fu']; pk=unit(g1['pk']); flat=g1['flat']
         for j in range(2,6):

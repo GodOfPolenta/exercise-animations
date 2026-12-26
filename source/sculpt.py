@@ -14,7 +14,18 @@ MIX.update({'head-square':.22,'head-oval':.22,'head-scale-horiz-decr':.22,'head-
  'forehead-nubian-decr':.15,'eyebrows-trans-down':.40,'eyebrows-trans-forward':.38,'eyebrows-angle-down':.1,'nose-greek-incr':.45,'nose-scale-vert-decr':.25,'nose-width1-decr':.1,'nose-width2-decr':.1,'nose-point-width-incr':.1,'nose-scale-horiz-decr':.10,'nose-hump-incr':.05,
  'mouth-lowerlip-volume-incr':.35,'mouth-upperlip-volume-incr':.15,'mouth-scale-horiz-incr':.15,'mouth-angles-up':.05,'measure-neck-circ-incr':.55,
  **LR(cheek_bones_incr=.55,cheek_volume_decr=.10,cheek_inner_decr=.35,eye_height1_incr=.12,eye_height2_incr=.16,eye_height3_incr=.12,eye_scale_decr=.0,eye_eyefold_down=.06,eye_corner2_up=.12,eye_bag_decr=.3,ear_wing_decr=.3)})
+MAN=MIX; WOMAN=os.environ.get('MODEL')=='woman'; SCALE=1.; SFX='-woman' if WOMAN else ''   # her own joints, speeds and windows
+if WOMAN:   # an athletic woman; limb lengths set so that the bones measure like the man's, because movements and gear are drawn around them
+    SCALE=1.07; MIX={'universal-female-young-maxmuscle-averageweight':.75,'universal-female-young-averagemuscle-averageweight':.25,'caucasian-female-young':1,'female-young-maxmuscle-averageweight-idealproportions':.6,'female-young-maxmuscle-averageweight-averagecup-maxfirmness':.35,
+     'measure-upperarm-length-incr':.06,'measure-lowerarm-length-incr':.42,'measure-upperleg-height-incr':.33,'measure-lowerleg-height-incr':.08,'stomach-tone-incr':.5,'nipple-point-decr':1,
+     'head-oval':.45,'head-scale-horiz-decr':.45,'head-fat-decr':.55,'chin-height-incr':.40,'chin-triangle':.20,'forehead-nubian-decr':.2,'chin-width-decr':.45,'chin-prominent-incr':.15,'chin-bones-incr':.10,'neck-scale-horiz-decr':.25,'neck-scale-depth-decr':.20,'mouth-lowerlip-volume-incr':.55,'mouth-upperlip-volume-incr':.60,'mouth-lowerlip-height-incr':.35,'mouth-upperlip-height-incr':.35,'mouth-cupidsbow-incr':.30,'mouth-angles-up':.18,'nose-width2-decr':.30,'nose-width3-decr':.30,'nose-point-up':.15,'eyebrows-angle-up':.25,
+     **LR(cheek_bones_incr=.55,cheek_inner_decr=.30,eye_scale_incr=.30,eye_height2_incr=.30,eye_corner2_up=.35,eye_bag_decr=.6)}
 def load(mix):
+    if mix is not MAN: return load_woman(mix)
+    return load_man(mix)
+def load_woman(mix):
+    V,G,J=load0(mix); m=load0(MAN)[2]; dz=np.mean([m[q+'-ankle'][2]-SCALE*J[q+'-ankle'][2] for q in 'lr']); f=lambda P:P*SCALE+A(0,0,dz); return f(V),G,{k:f(v) for k,v in J.items()}
+def load_man(mix):
     """Base body, then real arm girths: the forearm of the base mesh is too thin towards the wrist (12-14 cm around, a real one is about 17)."""
     V,G,J=load0(mix); body=np.unique(np.array(G['body']))
     for q in 'lr':
@@ -55,6 +66,7 @@ class Rec:
     def arm(s,m,hand,pole=None,palm=None,bar=A(1,0,0),el=None,flat=None,bend=None):
         """A closed hand turns with its bar, so the forearm must stay about square to the bar (a wrist gives 15-20 degrees sideways) and the palm cannot turn further than radius and ulna let it. Where the exercise leaves the elbow free, it goes where both are respected."""
         bend=s.bend0 if bend is None else bend
+        if s.out: hand=np.array(hand,float)+A(m*s.out,0,0)
         if flat is not None: return super().arm(m,hand,pole,palm,bar,el,flat)
         from figure import ik,UPPER,FORE
         i=0 if m<0 else 1; sh=s.sho(m); hand=np.array(hand,float); free=el is None; el=ik(sh,hand,UPPER,FORE,pole) if free else el; B=unit(bar)
@@ -76,6 +88,8 @@ class Rec:
         f,fu,n=solve(el); pk=-np.cross(fu,n)*m; dv=np.arcsin(np.clip(f@pk,-1,1)); d=np.clip(dv*.6,-s.tilt,s.tilt); fu,pk=fu*np.cos(d)+pk*np.sin(d),pk*np.cos(d)-fu*np.sin(d)   # the bar may lie a little slanted in the fist
         s.dbg=getattr(s,'dbg',{}); s.dbg[i]=(np.degrees(dv-d),turned(f,n,el)[0])
         wr=hand-fu*.078-n*.012; f=unit(wr-el); s.fr[f'arm{i}']=(sh,el,wr,n); s.arm_body(m,i,11+i,sh,el,wr,unit(el-sh),f,n,pk,pole); s.hand(m,i,11+i,hand,wr,n,fu,pk,None); s.hand_[i]['bar']=B; return el
+    out=0.   # hands this much further from the body: her hips are wider than her shoulders ask for
+    def dumbbell(s,g,c,ax,**k): super().dumbbell(g,np.array(c,float)+A(np.sign(c[0])*s.out,0,0),ax,**k)
     def neutral(s,a): a=a-s.PR0; return (a+180)%360-180
     def ezbar(s,c,N,r=.115,half=.018,inner=.40,sleeve=.20):
         """EZ curl bar: centre c, bends in the plane of x and N; the outer grips rise 22 degrees towards N."""
@@ -83,7 +97,7 @@ class Rec:
         h=[(-.41,0),(-.335,0),(-.278,.031),(-.125,-.031),(-.055,.012),(.055,.012),(.125,-.031),(.278,.031),(.335,0),(.41,0)]; s.ez=[c+X*a+N*b for a,b in h]
     def hinge(s,i,e,w,sh): p=s._pole[i]; p=-s.fr['torso'][1][:,1] if p is None else p; return unit(np.cross(unit(p),unit(w-sh)))
     def shoe(s,m,i,ankle,toe,up):
-        gz=ankle-up*.09; N=s.floor if s.floor is not None else A(0,0,1); w=1. if s.floor is not None else np.clip((.075-(gz+toe*.13)[2])/.03,0,1); bn=0.
+        gz=ankle-up*.09; N=s.floor if s.floor is not None else A(0,0,1); w=1. if s.floor is not None else np.clip((.075-(gz+toe*.13)[2]+getattr(s,'deck',0.))/.03,0,1); bn=0.
         if up@N>.2: bn=w*np.clip(np.arcsin(np.clip(-toe@N,-1,1)),0,1.1)
         elif up@N<-.5: bn=.5*np.clip((.14-ankle[2])/.05,0,1)
         s.foot[i]=(ankle,toe,up); s.toeb[i]=bn; super().shoe(m,i,ankle,toe,up)

@@ -3,6 +3,7 @@
 
     python source/make.py back-squat                 both styles, front and back, and the icon
     python source/make.py back-squat --style 3d      one style only (3d, drawn or icon)
+    python source/make.py back-squat --model woman   the female figure, in animations/3d-woman and icons-woman
     python source/make.py --all --gpu --workers 4    everything, on a graphics card
 
 Frames go to `build/`, which git ignores. A run that was interrupted continues where it
@@ -30,7 +31,7 @@ def run(*jobs: list) -> None:
 
 def prepare(drawn: bool) -> None:
     """Things made once from the sources: the sculpted body and, if needed, the ray tracer of the drawn style."""
-    if not (HERE / "rest.npz").exists():
+    if not (HERE / ("rest-woman.npz" if os.environ.get("MODEL") == "woman" else "rest.npz")).exists():
         run(["rest.py"])
     tracer = HERE / ("march.exe" if os.name == "nt" else "march")
     if drawn and not tracer.exists():
@@ -42,12 +43,20 @@ def main() -> None:
     parser.add_argument("exercises", nargs="*", help="ids, as in animations/index.json")
     parser.add_argument("--all", action="store_true")
     parser.add_argument("--style", choices=("3d", "drawn", "icon"), action="append")
+    parser.add_argument("--model", choices=("man", "woman"), default="man", help="the woman exists in the 3D style only")
     parser.add_argument("--workers", type=int, default=max(1, (os.cpu_count() or 2) - 1))
     parser.add_argument("--gpu", action="store_true", help="render the 3D style on an NVIDIA card (OptiX)")
     parser.add_argument("--again", action="store_true", help="throw away the frames of these exercises first")
     args = parser.parse_args()
     if args.gpu:
         os.environ["GPU"] = "1"
+    woman = args.model == "woman"
+    if woman:
+        os.environ["MODEL"] = "woman"  # read by sculpt.py
+        if "drawn" in (args.style or ()):
+            sys.exit("the drawn style has only the man")
+        args.style = args.style or ["3d", "icon"]
+    suffix = "-woman" if woman else ""
     os.environ.update(PYTHONUTF8="1", OMP_NUM_THREADS="1", OPENBLAS_NUM_THREADS="1")
     prepare(drawn=not args.style or "drawn" in args.style)
 
@@ -62,7 +71,7 @@ def main() -> None:
     names = [short[e] for e in wanted]
 
     for style in args.style or ("3d", "drawn", "icon"):
-        frames, sheets = BUILD / style / "frames", BUILD / style / "sheets"
+        frames, sheets = BUILD / (style + suffix) / "frames", BUILD / (style + suffix) / "sheets"
         frames.mkdir(parents=True, exist_ok=True)
         for exercise, name in zip(wanted, names):
             for lock in frames.glob(f"{name}-*.lock"):  # left by a run that was interrupted
@@ -77,13 +86,14 @@ def main() -> None:
         if style == "icon":
             from PIL import Image
 
+            (REPO / f"icons{suffix}").mkdir(exist_ok=True)
             run(["icons.py", frames, *names])
             for exercise, name in zip(wanted, names):
-                Image.open(frames / f"{name}.png").save(REPO / "icons" / f"{exercise}.webp", quality=86, method=6)
+                Image.open(frames / f"{name}.png").save(REPO / f"icons{suffix}" / f"{exercise}.webp", quality=86, method=6)
             continue
         run(*[["full.py" if style == "3d" else "dfull.py", frames, *names]] * args.workers)
         run(["pack.py", frames, sheets, *names])
-        run(["awebp.py", sheets, REPO / "animations" / ("3d" if style == "3d" else ""), *wanted])
+        run(["awebp.py", sheets, REPO / "animations" / (f"3d{suffix}" if style == "3d" else ""), *wanted])
     print("done:", ", ".join(wanted), "- now run: python tools/check.py")
 
 

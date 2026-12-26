@@ -1,5 +1,6 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 """Exercises on gymnastic rings, on the rower and on the floor, and more with dumbbells. Written like common.py: one function of t per exercise, 0 = start, 1 = end."""
+from sculpt import WOMAN
 from common import *
 ease=lambda a,b,t:(lambda q:q*q*(3-2*q))(np.clip((t-a)/(b-a),0,1))
 
@@ -66,7 +67,7 @@ def dbsquat(t):
     """The dumbbells hang beside the legs with straight arms; the knees follow the toes."""
     s=S(); lean=mix(2,33,t); s.torso(A(0,mix(.0,-.265,t),mix(.935,.475,t)),upright(lean)); o=np.radians(20)
     for i,m in enumerate((-1,1)):
-        toe=A(m*np.sin(o),np.cos(o),0); s.leg(m,A(m*.145,-.055,.09),toe,toe+Z*.02); q=s.sho(m); h=q+unit(A(m*mix(.07,.23,ease(0,1,t)),mix(.02,-.03,t),-1))*ARM_; s.arm(m,h,A(m*.1,-1,0),-X*m,bar=Y); s.dumbbell(110+5*i,h,Y)
+        toe=A(m*np.sin(o),np.cos(o),0); s.leg(m,A(m*.145,-.055,.09),toe,toe+Z*.02); q=s.sho(m); h=q+unit(A(m*mix(.105,.27,ease(0,.55,t)),mix(.02,-.03,t),-1))*ARM_; s.arm(m,h,A(m*.1,-1,0),-X*m,bar=Y); s.dumbbell(110+5*i,h,Y)
     s.head(np.radians(lean)*.55); s.folds(crunch=t); return s,None
 
 @add('dbrdl','dumbbell-romanian-deadlift','Stacco rumeno con manubri',M([GL,*HAM],[ES,'adductors',FA]),(-56,8,(0,-.06,.9),2.1),(-126,8,(0,-.06,.9),2.1))
@@ -89,14 +90,14 @@ def ezcurl(t):
 @add('superman','superman','Superman',M([ES],[GL,*HAM,'trapezius','deltoid-post']),(-64,12,(0,0,.25),2.4),(-118,28,(0,0,.25),2.4),down=1.1,low=.7,up=1.3,high=.45)
 def superman(t):
     """Face down: chest, arms and legs leave the floor together, a little; the eyes stay on the floor."""
-    s=S(); a=np.radians(mix(0,17,t)); R=np.stack([X,-Z,Y],1); zc=A(0,np.cos(a),np.sin(a)); Rc=np.stack([X,np.cross(zc,X),zc],1); s.torso(A(0,0,.112),R,Rc); b=np.radians(mix(-8,15,t)); c=np.radians(mix(-3.2,13,t))
+    s=S(); a=np.radians(mix(0,17,t)); R=np.stack([X,-Z,Y],1); zc=A(0,np.cos(a),np.sin(a)); Rc=np.stack([X,np.cross(zc,X),zc],1); z0=mix(.136,.100,min(1,1.5*t)) if WOMAN else mix(.136,.112,t); s.torso(A(0,0,z0),R,Rc); b=np.radians(mix(-9.2,15,t)); c=np.radians(mix(-5,13,t))
     for m in(-1,1):
-        q=s.sho(m); d=unit(A(m*.10,np.cos(b),np.sin(b))); s.arm(m,q+d*.600,A(m*1,0,.2),-Z,flat=unit(d+Y*.3)); h=A(m*.088,0,.112); u=unit(A(m*.05,-np.cos(c),np.sin(c))); s.leg(m,h+u*.8595,unit(u-Z*mix(.45,.25,t)),-Z,up=unit(A(0,-.1,-1)))
-    mat(s,-1.15,1.32,.38); s.head(mix(.10,-.02,t)); s.folds(); return s,None
+        q=s.sho(m); d=unit(A(m*.10,np.cos(b),np.sin(b))); s.arm(m,q+d*.600,A(m*1,0,.2),-Z,flat=unit(d+Y*.3)); h=A(m*.088,0,z0); u=unit(A(m*.05,-np.cos(c),np.sin(c))); s.leg(m,h+u*.8595,unit(u-Z*mix(.45,.25,t)),-Z,up=unit(A(0,-.1,-1)))
+    mat(s,-1.15,1.32,.38); s.head(mix(.0,-.02,t)); s.folds(); return s,None
 
 @add('diamond','diamond-push-up','Piegamenti a diamante',M(['triceps'],['pectoralis','deltoid-ant','serratus','rectus-abdominis']),(-58,12,(0,-.5,.3),2.1),(-118,26,(0,-.5,.3),2.1),down=1.6,low=.25,up=1.2,high=.35)
 def diamond(t):
-    """Hands together under the chest, thumbs and forefingers touching; the elbows go back along the body."""
+    """Hands together under the chest, thumbs and forefingers almost touching; the elbows go back along the body."""
     s=S(); L=.462+.8595; p=np.radians(66); toe=A(0,np.cos(p),-np.sin(p)); up=A(0,np.sin(p),np.cos(p)); q=.015*Z-toe*.13+up*.09; z0=.555; z=mix(z0,.235,t)
     an=A(0,-np.sqrt(L*L-(z0-q[2])**2),q[2]); i_=np.arcsin((z-an[2])/L); zc=A(0,np.cos(i_),np.sin(i_)); fr=A(0,np.sin(i_),-np.cos(i_)); R=np.stack([X,fr,zc],1); s.torso(an+zc*.8595,R)
     for m in(-1,1): s.leg(m,an+X*m*.088,toe,fr,up=up); s.arm(m,A(m*.078,-.075,.026),A(m*.62,-1,.25),-Z,flat=unit(A(-m*.55,1,0)))

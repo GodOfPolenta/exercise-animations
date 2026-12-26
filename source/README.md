@@ -1,6 +1,6 @@
 # Making the animations
 
-Everything is computed: `moves.py`, `more.py`, `common.py`, `rings.py`, `assisted.py` and `machines.py` describe each exercise as joint positions
+Everything is computed: `moves.py`, `more.py`, `common.py`, `rings.py`, `assisted.py`, `machines.py` and `cardio.py` describe each exercise as joint positions
 over time, Blender renders the 3D style and a small ray tracer draws the other one.
 
 ## Set up (Windows, nothing installed yet)
@@ -38,7 +38,7 @@ Each exercise is a function of `t`, 0 at the start and 1 at the end, that places
 hands, feet and equipment; the elbows and knees are solved. `figure.py` has the building
 blocks and `gear.py` the machines, in metres, so your own bench or rack is a few numbers.
 
-1. Edit the exercise in `moves.py`, `more.py`, `common.py`, `rings.py`, `assisted.py` or `machines.py`. `fixes.py` to `fixes4.py`
+1. Edit the exercise in `moves.py`, `more.py`, `common.py`, `rings.py`, `assisted.py`, `machines.py` or `cardio.py`. `fixes.py` to `fixes4.py`
    correct some of them afterwards, in that order: look there too. `views.py` holds the
    muscles and the two cameras.
 2. Run these from `source/` with the short name of the exercise (the name of its function).
@@ -57,6 +57,7 @@ blocks and `gear.py` the machines, in metres, so your own bench or rack is a few
    python review.py close hands.png squat:0:90:0:hands:.9
    python review.py angles squat                        joints, tempo, muscles
    python review.py pads hack                           mm between skin and pads
+   python contact.py                                    contacts of the woman against those of the man
    ```
    [docs/quality.md](../docs/quality.md) says what to look for and who has to review it.
 4. Look at a trial before rendering everything: `python prev.py trial squat:0`, then
@@ -67,6 +68,6 @@ pictures, so a player must not add its own easing.
 
 ## Other scripts
 
-- `heat3d.py ../figure 1470` makes the 3D muscle map figure, `heat.py ../figure/drawn` the drawn one (needs potrace).
+- `heat3d.py ../figure 1470` makes the 3D muscle map figure (`MODEL=woman heat3d.py ../figure/woman 1470` hers), `heat.py ../figure/drawn` the drawn one (needs potrace).
 - `angles.py squat` prints the joint angles, to compare with published biomechanics.
 - `tile.py` makes contact sheets for a review, `video.py` films finished sheets.
