@@ -90,7 +90,7 @@ def stairs(t):
     hip=A(0,.015,H0+.012*np.cos(2*TAU*(t-.05))); s.torso(hip,upright(9),upright(12))
     for i,(m,p) in enumerate(((-1,(t+.5)%1),(1,t%1))):
         a=land-STEP*2*p; v=max(0,(p-on)/(1-on)); q=float(np.interp(p,[0,.33,.57],[0,0,1])); pit=-24*q*q*(3-2*q) if p<=on else (-24*(1-E(min(1,v/.55))) if v<.55 else 0.)+7*np.sin(np.pi*v)**2
-        toe,up,an=ground(pit,0.); o=a+A(0,STEP[1]*2*E(max(0,(v-.12)/.88))-.075*np.sin(np.pi*min(1,v*1.1))**2,STEP[2]*2*E(min(1,v*1.45))+.075*np.sin(np.pi*v)**2); s.deck=(a+STEP*2*(v>.5))[2]; s.leg(m,o+an+X*m*.095+Z*.010*bump(p,.36,.52,.64),toe,Y,up=up)
+        toe,up,an=ground(pit,0.); o=a+A(0,STEP[1]*2*E(max(0,(v-.12)/.88))-.075*np.sin(np.pi*min(1,v*1.1))**2,STEP[2]*2*E(min(1,v*1.45))+.075*np.sin(np.pi*v)**2); s.deck=(a+STEP*2*(v>.5))[2]; s.leg(m,o+an+X*m*.095+Z*.014*bump(p,.36,.55,.66),toe,Y,up=up)
         h=A(m*.335,.300,H0+.075); s.arm(m,h,A(m*.5,-1,-.3),A(0,-.1,-1),bar=unit(A(0,1,.30)))
     I=np.eye(3)
     for k in range(-3,4):
@@ -101,11 +101,11 @@ def stairs(t):
         u=unit(STEP); n=unit(np.cross(X,u)); a=land+A(m*.285,.075,-.195); s.box(50+i,a+u*.06,np.stack([X,u,n],1),A(.030,.65,.105),.02); f=unit(A(0,1,.30)); h=A(m*.335,.300,H0+.075); s.cyl(52+i,h-f*.30,h+f*.50,.0165); s.tube(56+i,h+f*.50,A(m*.335,.86,.03),.028,X); s.tube(58+i,A(m*.335,-.42,.03),A(m*.335,.92,.03),.030,X)
     s.box(70,A(0,-.36,.10),I,A(.30,.15,.10),.03); s.box(71,A(0,.89,.99),I,A(.262,.17,.135),.03); s.box(72,A(0,.80,H0+.30),rotx(-.5),A(.17,.025,.11),.014); s.tube(73,A(0,.86,1.08),A(0,.82,H0+.28),.03,X); s.head(-.04); s.folds(); return s,None
 
-WALK=PchipInterpolator([p+k for k in(-1,0,1) for p in(0,.08,.15,.38,.50,.62,.72,.84,.95)],[18,4,0,0,-11,-43,-43,-8,14]*3)   # pitch of the foot of the flat walk
+WALK=PchipInterpolator([p+k for k in(-1,0,1) for p in(0,.08,.15,.38,.50,.62,.66,.84,.95)],[22,8,0,0,-8,-47,-64,-5,16]*3)   # pitch of the foot of the flat walk
 def install():
     """The flat walk is the one on the slope (moves.py, with its corrections) on a level belt, a little faster and more upright. After fixes4.py."""
     src=fixes.SRC['walk']
-    for a,b in(('def walk(','def flatwalk('),('np.radians(8); ca','0.; ca'),('upright(9)','upright(3)'),('upright(10)','upright(4)'),('mix(.32,-.36','mix(.330,-.410'),('g=-.68/','g=-.74/'),('*-.36+','*-.410+'),(')*.32+',')*.330+'),('.17+.922+bob','.17+.925+bob'),('.004*np.cos(4','.012*np.cos(4'),('-.02-.17*ca','.03-.17*ca'),('s=Scene();','s=Scene(); s.deck=.17;'),('+up*.09+X*m*.085','+up*.09+X*m*.085+Z*.010*bump(p,.46,.59,.72)'),('60+8*','42+10*')): assert a in src,a; src=src.replace(a,b)
+    for a,b in(('def walk(','def flatwalk('),('np.radians(8); ca','0.; ca'),('upright(9)','upright(3)'),('upright(10)','upright(4)'),('mix(.32,-.36','mix(.312,-.428'),('g=-.68/','g=-.74/'),('*-.36+','*-.428+'),(')*.32+',')*.312+'),('(v**3-2*v*v+v)*g','(v**3-2*v*v+v)*g*.39'),('(v**3-v*v)*g','(v**3-v*v)*g*.40'),('.055*np.sin(np.pi*((p-.62)/.38)**.85)','.045*np.sin(np.pi*((p-.62)/.38)**.60)'),('.17+.922+bob','.17+.925+bob'),('.004*np.cos(4','.012*np.cos(4'),('-.02-.17*ca','.03-.17*ca'),('s=Scene();','s=Scene(); s.deck=.17;'),('+up*.09+X*m*.085','+up*.09+X*m*.085+Z*.010*bump(p,.46,.59,.72)'),('60+8*','42+10*')): assert a in src,a; src=src.replace(a,b)
     i=src.index('    Rr=np.stack'); src=src[:i]+'    treadmill(s); s.head(-.02); s.folds(); return s,None\n'
     ns={**vars(moves),**moves.walk.__globals__,'treadmill':treadmill,'bump':bump,'WALK':WALK}; exec(src,ns)
     add('flatwalk','treadmill-walk','Camminata sul tapis roulant',M([*CALF],[GL,*QUAD,*HAM,'tibialis-anterior','gluteus-medius']),(68,7,(0,.16,1.06),2.5),(120,9,(0,.16,1.0),2.5),cyclic=True,timeline=[[0,0],[1.08,1]])(ns['flatwalk'])
