@@ -90,6 +90,12 @@ proportions, so all the limits, the close-ups and the reviews start again on it,
 joints, speeds and windows are its own files. Movements, gear, colours, light and tempo stay the same, so that both
 figures read as one set.
 
+A face goes wrong quickly. Keep the ordinary proportions of the base body and add only small changes: big eyes, a small
+chin and full lips together looked like an alien, not like a woman. Hair, brows and lashes are real strands
+(`strands.py`), painted ones look like a helmet. Lips and eye sockets stay light, because they are all that is left of a
+face at the size of a phone. She wears nothing, like the man: a muscle figure of an atlas, smooth and without details;
+`CLOTHES=1` dresses her in a sports top and shorts. Show three faces, near and at the size of the app, before rendering a set.
+
 `MODEL=woman` in front of any script, or `make.py --model woman`, works on the female figure (3D style only): limbs as
 long as the man's, so movements and gear hold, and her own `*-woman.json` files. Order for a changed movement:
 `joints.py`, `warp.py`, `smooth.py`, `fit.py`, then `contact.py`, which measures every contact of both figures with the

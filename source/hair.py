@@ -10,6 +10,8 @@ def ear(P):
     for a,b in zip(E,np.roll(E,-1,0)):
         e=b-a; t=np.clip((q-a)@e/(e@e),0,1); d=np.minimum(d,np.linalg.norm(q-a-t[:,None]*e,axis=1)); c=(a[1]>q[:,1])!=(b[1]>q[:,1]); inn^=c&(q[:,0]<(b[0]-a[0])*(q[:,1]-a[1])/(b[1]-a[1]+1e-12)+a[0])
     return np.where(np.abs(P[:,0])>.05,np.where(inn,-d,d),9.)
+from sculpt import WOMAN
+if WOMAN: KZ=(0.8795, 0.876, 0.869, 0.86, 0.849, 0.831, 0.816, 0.806, 0.798, 0.787, 0.785, 0.784, 0.779, 0.773, 0.769)   # a round hairline without corners
 def line(P):
     """Signed height above the hairline (forehead, temples, sideburns, round the ears, nape)."""
     x,y,z=P.T; ph=np.degrees(np.arctan2(abs(x),y-.060)); h=z-np.interp(ph,KP,KZ)+(.0022*np.sin(ph*1.3+x*90)+.0016*np.sin(ph*3.1+2))*(ph<70); return np.where(z<.74,-1,np.minimum(h,(ear(P)-.0030)*1.)),ph
@@ -25,9 +27,3 @@ def make(P,N,n=15000,seed=5):
     cu=bpy.data.hair_curves.new('hair'); cu.add_curves([6]*n); cu.points.foreach_set('position',Q.astype(np.float32).ravel()); cu.points.foreach_set('radius',np.tile(np.array([.00042,.00042,.0004,.00034,.00024,.0001],np.float32),n))
     mt=bpy.data.materials.new('hair'); mt.use_nodes=True; b=mt.node_tree.nodes['Principled BSDF']; b.inputs['Base Color'].default_value=(.050,.044,.040,1); b.inputs['Roughness'].default_value=.42; cu.materials.append(mt); o=bpy.data.objects.new('hair',cu); bpy.context.scene.collection.objects.link(o); return o
 def follow(o,R,t): M=np.eye(4); M[:3,:3]=R; M[:3,3]=t; o.matrix_world=Matrix(M.tolist())
-
-def bun(c,axis,r=.027,n=72):
-    """Bun of the female figure: hair wound round its axis, with a tie at the base. Vertices, faces and shade of each vertex, on the rest head."""
-    axis=axis/np.linalg.norm(axis); e=np.cross(axis,(1.,0,0)); e/=np.linalg.norm(e); q=np.cross(axis,e); th=np.linspace(0,np.pi,n); ph=np.linspace(0,2*np.pi,2*n,endpoint=False); T,H=np.meshgrid(th,ph,indexing='ij')
-    w=T*5.2-H; k=np.sin(w*1.)*np.sin(T); g=np.sin(w*9+np.sin(T*7))*np.sin(T); R=r*(1+.055*k+.012*g); D=np.sin(T)[...,None]*(np.cos(H)[...,None]*e+np.sin(H)[...,None]*q)+.80*np.cos(T)[...,None]*axis
-    V=(np.array(c)+axis*r*.52+D*R[...,None]).reshape(-1,3); m=2*n; F=[(a*m+b,(a+1)*m+b,(a+1)*m+(b+1)%m,a*m+(b+1)%m) for a in range(n-1) for b in range(m)]; return V,F

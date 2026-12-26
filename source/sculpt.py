@@ -16,15 +16,14 @@ MIX.update({'head-square':.22,'head-oval':.22,'head-scale-horiz-decr':.22,'head-
  **LR(cheek_bones_incr=.55,cheek_volume_decr=.10,cheek_inner_decr=.35,eye_height1_incr=.12,eye_height2_incr=.16,eye_height3_incr=.12,eye_scale_decr=.0,eye_eyefold_down=.06,eye_corner2_up=.12,eye_bag_decr=.3,ear_wing_decr=.3)})
 MAN=MIX; WOMAN=os.environ.get('MODEL')=='woman'; SCALE=1.; SFX='-woman' if WOMAN else ''   # her own joints, speeds and windows
 if WOMAN:   # an athletic woman; limb lengths set so that the bones measure like the man's, because movements and gear are drawn around them
-    SCALE=1.07; MIX={'universal-female-young-maxmuscle-averageweight':.75,'universal-female-young-averagemuscle-averageweight':.25,'caucasian-female-young':1,'female-young-maxmuscle-averageweight-idealproportions':.6,'female-young-maxmuscle-averageweight-averagecup-maxfirmness':.35,
-     'measure-upperarm-length-incr':.06,'measure-lowerarm-length-incr':.42,'measure-upperleg-height-incr':.33,'measure-lowerleg-height-incr':.08,'stomach-tone-incr':.5,'nipple-point-decr':1,
-     'head-oval':.45,'head-scale-horiz-decr':.45,'head-fat-decr':.55,'chin-height-incr':.40,'chin-triangle':.20,'forehead-nubian-decr':.2,'chin-width-decr':.45,'chin-prominent-incr':.15,'chin-bones-incr':.10,'neck-scale-horiz-decr':.25,'neck-scale-depth-decr':.20,'mouth-lowerlip-volume-incr':.55,'mouth-upperlip-volume-incr':.60,'mouth-lowerlip-height-incr':.35,'mouth-upperlip-height-incr':.35,'mouth-cupidsbow-incr':.30,'mouth-angles-up':.18,'nose-width2-decr':.30,'nose-width3-decr':.30,'nose-point-up':.15,'eyebrows-angle-up':.25,
-     **LR(cheek_bones_incr=.55,cheek_inner_decr=.30,eye_scale_incr=.30,eye_height2_incr=.30,eye_corner2_up=.35,eye_bag_decr=.6)}
+    SCALE=1.07; MIX={'universal-female-young-maxmuscle-averageweight':0.75,'universal-female-young-averagemuscle-averageweight':0.25,'female-young-maxmuscle-averageweight-idealproportions':0.6,'female-young-maxmuscle-averageweight-averagecup-maxfirmness':0.35,'measure-upperarm-length-incr':0.06,'measure-lowerarm-length-incr':0.42,'measure-upperleg-height-incr':0.33,'measure-lowerleg-height-incr':0.08,'stomach-tone-incr':0.5,'nipple-point-decr':1,'caucasian-female-young':1,
+     'neck-scale-horiz-decr':0.75,'neck-scale-depth-decr':0.45,'mouth-angles-up':0.36,'head-oval':0.3,'head-scale-horiz-decr':0.22,'forehead-temple-decr':0.35,'forehead-scale-vert-decr':0.25,'chin-width-decr':0.1,'chin-bones-decr':0.12,'mouth-lowerlip-volume-incr':0.18,'mouth-upperlip-volume-incr':0.1,'nose-width2-decr':0.2,'nose-volume-decr':0.12,   # an ordinary face: every strong modifier made it look unnatural
+     **LR(ear_wing_decr=0.6,eye_scale_incr=0.38,eye_bag_decr=1,cheek_bones_incr=0.12)}
 def load(mix):
     if mix is not MAN: return load_woman(mix)
     return load_man(mix)
-def load_woman(mix):
-    V,G,J=load0(mix); m=load0(MAN)[2]; dz=np.mean([m[q+'-ankle'][2]-SCALE*J[q+'-ankle'][2] for q in 'lr']); f=lambda P:P*SCALE+A(0,0,dz); return f(V),G,{k:f(v) for k,v in J.items()}
+def load_woman(mix,LIPS=.6):   # LIPS: how far the lips close
+    V,G,J=load0(mix); Q,_,m=load0(MAN); body=np.unique(np.array(G['body'])); P=Q[body]; w=np.clip(1-(P[:,0]/.040)**8,0,1)*(P[:,1]>.140); lo=P[:,2]<.7508; V[body,2]+=LIPS*w*np.where(lo,.0022*np.exp(-((P[:,2]-.7497)/.0045)**2),-.0024*np.exp(-((P[:,2]-.7525)/.0050)**2)); dz=np.mean([m[q+'-ankle'][2]-SCALE*J[q+'-ankle'][2] for q in 'lr']); f=lambda P:P*SCALE+A(0,0,dz); return f(V),G,{k:f(v) for k,v in J.items()}
 def load_man(mix):
     """Base body, then real arm girths: the forearm of the base mesh is too thin towards the wrist (12-14 cm around, a real one is about 17)."""
     V,G,J=load0(mix); body=np.unique(np.array(G['body']))
