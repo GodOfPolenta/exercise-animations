@@ -97,7 +97,7 @@ class Rec:
         h=[(-.41,0),(-.335,0),(-.278,.031),(-.125,-.031),(-.055,.012),(.055,.012),(.125,-.031),(.278,.031),(.335,0),(.41,0)]; s.ez=[c+X*a+N*b for a,b in h]
     def hinge(s,i,e,w,sh): p=s._pole[i]; p=-s.fr['torso'][1][:,1] if p is None else p; return unit(np.cross(unit(p),unit(w-sh)))
     def shoe(s,m,i,ankle,toe,up):
-        gz=ankle-up*.09; N=s.floor if s.floor is not None else A(0,0,1); w=1. if s.floor is not None else np.clip((.075-(gz+toe*.13)[2])/.03,0,1); bn=0.
+        gz=ankle-up*.09; N=s.floor if s.floor is not None else A(0,0,1); w=1. if s.floor is not None else np.clip((.075-(gz+toe*.13)[2]+getattr(s,'deck',0.))/.03,0,1); bn=0.
         if up@N>.2: bn=w*np.clip(np.arcsin(np.clip(-toe@N,-1,1)),0,1.1)
         elif up@N<-.5: bn=.5*np.clip((.14-ankle[2])/.05,0,1)
         s.foot[i]=(ankle,toe,up); s.toeb[i]=bn; super().shoe(m,i,ankle,toe,up)
