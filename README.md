@@ -28,6 +28,7 @@ issue.
 | `animations/index.json` | Every exercise: names, side to show first, equipment, muscles |
 | `icons/<id>.webp` | One still per exercise, 384 px |
 | `figure/` | The standing 3D figure for a muscle map, front and back. In `*-map.png` the grey value of each pixel is the number of the muscle in `numbers.json` (0 = none) |
+| `figure/woman/` | The same figure as a woman, same size and numbers. A muscle under her dark clothes has its number plus 100: lighten the cloth before colouring it |
 | `figure/drawn/` | The same in the drawn style, as SVG with one path per muscle |
 | `docs/quality.md` | The style, the limits and the reviews every animation has to pass |
 | `source/` | The scripts that make all of it ([how to use them](source/README.md)) |

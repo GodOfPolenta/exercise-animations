@@ -18,7 +18,7 @@ serve un altro esercizio o un'altra macchina, apri una issue.
   un fondo chiaro. In `animations/3d/` gli stessi file in 3D.
 - `animations/index.json`: nomi, lato da mostrare per primo, attrezzi e muscoli di ogni esercizio.
 - `icons/`: un'immagine ferma per esercizio, 384 px.
-- `figure/`: la figura in piedi per una mappa dei muscoli, in 3D e disegnata.
+- `figure/`: la figura in piedi per una mappa dei muscoli, uomo e donna in 3D e uomo disegnato.
 - `docs/quality.md`: stile, limiti e revisioni che ogni animazione deve superare (in inglese).
 - `source/`: gli script ([come si usano](source/README.md), in inglese).
 
