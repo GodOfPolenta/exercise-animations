@@ -1,0 +1,91 @@
+# Style and quality
+
+What makes these animations look like one set, and what each has to pass before it is published.
+
+## The fixed style
+
+These are decisions, not suggestions. A reviewer does not question them, a new exercise does not change them.
+
+| Subject | Choice |
+| --- | --- |
+| Figure (3D) | A muscular man, like a statue that moves: grey-white skin, fibres and edges of every muscle visible, pale tendons |
+| Clothing | None, barefoot, a smooth groin as in an anatomy atlas |
+| Face | Swept-back hair, short beard, real eyes, calm look. Nobody in particular, never made from a photo |
+| Muscles | Prime movers red, helpers light orange, everything else grey. The colour follows the muscle, with a soft edge |
+| Gear | Dark grey, plain, no writing, simplified to what explains the movement. It must work: what turns has a pivot, what is pulled hangs on its cable, plates and stacks rise in the lift |
+| Views | Two. `front` sees more of the front of the body, `back` more of the back, both turned enough to read the movement. `main` is the one that shows it best |
+| Picture | 560 px, transparent, made for a light stage (`#eef0f2`), body and gear inside the frame in every picture |
+| Loop | Start, end, start. Soft start and soft stop at both ends; the player adds no easing |
+| Drawn style | Same movements, gear, windows and times, in the manner of an anatomy book |
+
+## Measurable limits
+
+| What | Limit | How |
+| --- | --- | --- |
+| Lifting phase | 1.1 to 1.6 s | `review.py angles` |
+| Lowering phase | 1.7 to 2.3 s, never faster than the lift. Mind which one is which: a squat starts by lowering, a row by lifting | `review.py angles` |
+| Evenness | Jump in speed under 5 mm, up to 10 only at the very start or end | `smooth.py` |
+| Skin against a pad | 0 to 10 mm into it where the body rests, about 20 mm where flesh is pressed hard; no gap | `review.py pads` |
+| Wrists | In line with the forearm, slightly open under a bar; the palm closed around the handle | `review.py close` |
+| Elbows and knees | Never locked: 5 to 15 degrees left at the straight end | `review.py angles` |
+| Reach | No `short by` in the warnings of the scene: the hand must get where the gear is | the scene's `warn` |
+| Window | No `CUT` from `fit.py`: run it a second time and it must be silent | `fit.py` |
+
+## Checks by eye, close up
+
+A picture of the whole figure hides mistakes. Before any review, look at `review.py close` for:
+
+- **Hands**: on the handle at both ends and half way, palm the right way round for the grip, thumb around it,
+  thumb and fingers not through the bar, left and right the same.
+- **Contact**: hips, back, chest, thighs, shins and heels on the pads and plates they should rest on; feet flat
+  where the exercise wants them flat, balls of the feet on the step where it does not.
+- **Clipping**: no limb through the body, no lever, cable or frame through a limb, over the whole movement. A
+  lever that is clear at both ends can still pass through a post half way.
+- **Gear**: levers turn about the joint or pivot they should, nothing floats, nothing ends in the air.
+- **Muscles**: the coloured ones can be seen in at least one view, better in `main`. If not, turn the camera.
+- **Face and neck**: head in line with the trunk, eyes open, nothing in front of them that looks broken.
+
+## The independent reviews
+
+The author does not see their own mistakes, so **whoever made an animation never approves it**. For every new
+set, and for every movement that changes, at least:
+
+1. **Technique**, one or two reviewers in the role of a strength coach (split a large set into upper and lower
+   body): start, end, range, grip, stance, path of the load, contact with the gear.
+2. **Biomechanics**, one reviewer: prime movers and helpers, joint angles, direction of the resistance, range,
+   tempo and which phase is the lift.
+3. After the corrections a **second look** by someone who has not seen the first version, over the whole set:
+   corrections break things too.
+
+Give each of them: the sheets, close-ups, angles and times, the path of the source, the list of fixed style
+choices above, and the known limits. Do not give them your own opinion. Ask for one line per exercise, `OK`,
+`minor` or `fix`, and for a `fix` what is seen, in which picture, and the exact change. Ask them to be sceptical
+and not to invent problems; disputed points of technique need a source. An agent works well as a reviewer.
+
+Every `fix` is corrected or answered with a reason. `minor` is corrected when it is cheap.
+
+Common points of technique they have caught here: hands reversed at the start of a press, a shoulder press that
+ends behind the head, a chest press that drifts upwards, elbows inside the ribs at the end of a row, a leg press
+so deep that the pelvis would lift, too much ankle bend with a straight knee, lifting and lowering swapped.
+
+## Lessons learned
+
+- **Measure contact on the mesh.** Perspective makes a gap look like contact and the other way round. Only the
+  first 13380 vertices of the body are skin, the rest are invisible helpers.
+- **Measure the elbow on the drawn body.** The shoulder glides with the arm, so angles from the solved skeleton
+  alone are off (`review.py angles` does it right, `angles.py` gives the solved ones).
+- **Near a straight elbow or knee the joint rushes.** `warp.py` spreads the speed; if a jump is left, begin or
+  end a few degrees earlier.
+- **Run the scripts again in order** after any change of movement: joints, warp, smooth, fit. A change of gear
+  alone needs only `fit.py`.
+- **`fixes*.py` patch functions by their text.** If an assertion there fails, the function it patches was edited.
+- **A lever sets the path of the hand.** If the hand ends in the wrong place, move the pivot, not the hand: a high
+  pivot for a press that must stay level, one at shoulder height for an overhead press, a low one for a row.
+- **The seat height is a body measure.** With the feet on the floor and thighs level, the hips are about 0.55 m up.
+
+## A different figure
+
+Another body (a woman, another build) is not a change of skin. Grips, seats, pads, reach and clothing move with its
+proportions, so all the limits, the close-ups and the reviews start again on it, for every exercise. Its muscles,
+joints, speeds and windows are its own files. Movements, gear, colours, light and tempo stay the same, so that both
+figures read as one set.

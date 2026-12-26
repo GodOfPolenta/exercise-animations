@@ -2,13 +2,15 @@
 
 *[Italiano](README.it.md)*
 
-Looping animations of 81 gym exercises, front and back, with the working muscles in
+Looping animations of 96 gym exercises, front and back, with the working muscles in
 colour. Two styles share the same movements: a figure rendered in 3D and a drawing in
 the manner of an anatomy book. The scripts that make them are here too, so you can change
 an exercise or draw your own equipment.
 
-The set shows the equipment of one home gym: rack, adjustable bench, barbell, dumbbells,
-lat machine with low pulley, jammer arms, landmine, dip station, rings, rower, treadmill. It was made for
+The set shows the equipment of one home gym (rack, adjustable bench, barbell, dumbbells,
+lat machine with low pulley, jammer arms, landmine, dip station, rings, rower, treadmill) and
+the machines of a commercial gym: leg press, chest and shoulder press, rows, leg extension and
+curls, abductor and adductor, pec deck, hack squat, calf machines. It was made for
 [liftTracker](https://github.com/GodOfPolenta/liftTracker), a self-hosted workout logger,
 and works in any other project. If you need another exercise or another machine, open an
 issue.
@@ -27,6 +29,7 @@ issue.
 | `icons/<id>.webp` | One still per exercise, 384 px |
 | `figure/` | The standing 3D figure for a muscle map, front and back. In `*-map.png` the grey value of each pixel is the number of the muscle in `numbers.json` (0 = none) |
 | `figure/drawn/` | The same in the drawn style, as SVG with one path per muscle |
+| `docs/quality.md` | The style, the limits and the reviews every animation has to pass |
 | `source/` | The scripts that make all of it ([how to use them](source/README.md)) |
 
 An entry of `index.json`:
@@ -48,6 +51,8 @@ An entry of `index.json`:
 - `prime` and `helper`: muscles in full and in lighter colour, named as in `figure/drawn/muscles.json`.
 - `free_exercise_db`: ids of the matching exercises in
   [free-exercise-db](https://github.com/yuhonas/free-exercise-db), for apps that use that catalog.
+- `gear`: `"gym"` on an entry that shows on a gym machine an exercise that is also here on home
+  equipment, with the same `free_exercise_db` id. Pick one of the two.
 - `names`: other names, in lower case, to match exercises people typed in themselves.
 
 ## Use it in your app
