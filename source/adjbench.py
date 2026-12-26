@@ -2,6 +2,7 @@
 """Adjustable bench in the shape of a common home gym bench (short seat, long back pad on a ladder, one front foot, wide rear foot on wheels), drawn from public photos; no logo."""
 from figure import *
 import moves,gear
+from sculpt import WOMAN
 X,Y,Z=A(1,0,0),A(0,1,0),A(0,0,1)
 def bench(s,hinge,back,d,seat_len,back_len,w=.14,sn=Z,seat_dir=None):
     """hinge: top of the pads where they meet. back: unit vector along the back pad. d: horizontal, from the hinge towards the feet of the lifter."""
@@ -27,8 +28,8 @@ def install(Man):
     """Every exercise that uses the bench gets this one, the leg machine attachment included."""
     Man.bench=flat; moves.adjustable_bench=adjustable; lc,le=moves.legcurl,moves.legext
     def strip(s,ids): s.p=[p for p in s.p if int(p[0]) not in ids]
-    def legcurl(t): s,c=lc(t); strip(s,range(40,47)); bench(s,A(0,-.02,.52),Y,-Y,.36,.86,.15); return s,c
+    def legcurl(t): s,c=lc(t); strip(s,range(40,47)); bench(s,A(0,-.02,.52-(0 if WOMAN else .011)),Y,-Y,.36,.86,.15); return s,c
     for n,f,o in(('legcurl',legcurl,lc),): f.__dict__.update(o.__dict__); setattr(moves,n,f)
     def legext(t,adj=adjustable):
-        moves.adjustable_bench=lambda s,*a,**k:None; s,c=le(t); moves.adjustable_bench=adj; strip(s,range(40,49)); bench(s,A(0,-.10,.545),moves.upright(-18)@Z,Y,.46,.78,.15); return s,c
+        moves.adjustable_bench=lambda s,*a,**k:None; s,c=le(t); moves.adjustable_bench=adj; strip(s,range(40,49)); bench(s,A(0,-.10,.545),moves.upright(-18)@Z,Y,.46 if WOMAN else .435,.78,.15); return s,c
     legext.__dict__.update(le.__dict__); moves.legext=legext

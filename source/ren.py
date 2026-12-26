@@ -33,7 +33,7 @@ for _n,_a,_b in(('jchest',((-.285,-.092,1.047),2.62),((.158,-.544,.937),2.75)),(
 VW['hipthrust']=(VW['hipthrust'][0],VW['hipthrust'][1],(60,-8,(-.02,.245,.40),1.8))   # from low on the side: the glutes are the point of this exercise
 import fixes2; fixes2.install(); import fixes3; fixes3.install()
 import common, rings, assisted, machines, cardio, cables, free   # popular exercises, rings, rower and floor, assisted versions, machines of a gym, cardio, cables, more free weights
-import fixes4; fixes4.install(); cardio.install()
+import fixes4; fixes4.install(); import fixes5; fixes5.install(); cardio.install()
 _c=HERE+'cams'+SFX+'.json'   # windows measured by fit.py: man and gear always inside the picture
 if __import__('os').path.exists(_c):
     for _k,_v in __import__('json').load(open(_c)).items():
@@ -44,7 +44,7 @@ BEND={**{k:(-17,-5) for k in ('pulldown','closepulldown','pullup','pullupbar')},
 _j=HERE+'joints'+SFX+'.json'; TAB={k:{int(i):v for i,v in q.items()} for k,q in __import__('json').load(open(_j)).items()} if __import__('os').path.exists(_j) else {}
 _w=HERE+'warp'+SFX+'.json'; WARP=__import__('json').load(open(_w)) if __import__('os').path.exists(_w) else {}   # warp.py: even speed of the body along the movement
 OUT=dict.fromkeys(('lunge','calf','dbsquat','split','shrug','bulgarian','fwdlunge'),.022) if WOMAN else {}
-if WOMAN: OUT['fwdlunge']=.032; OUT['dbcurl']=.024
+if WOMAN: OUT['fwdlunge']=.032; OUT['lunge']=.032; OUT['dbcurl']=.024
 _g=HERE+'pads'+SFX+'.json'; PADS=__import__('json').load(open(_g)) if WOMAN and __import__('os').path.exists(_g) else {}   # contact.py: how much thicker each pad is for her, so she touches it as he does
 def pads(s,n):
     """Thicker or thinner upholstery: only the face the body touches moves."""
