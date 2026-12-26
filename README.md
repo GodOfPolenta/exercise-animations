@@ -28,7 +28,7 @@ issue.
 | `animations/3d/` | The same files in the 3D style |
 | `animations/3d-woman/` | The same again, shown by a woman |
 | `animations/index.json` | Every exercise: names, side to show first, equipment, muscles |
-| `icons/<id>.webp` | One still per exercise, 384 px; `icons/woman/` with the woman |
+| `icons/<id>.webp` | One still per exercise, 384 px; `icons-woman/` with the woman |
 | `figure/` | The standing 3D figure for a muscle map, front and back. In `*-map.png` the grey value of each pixel is the number of the muscle in `numbers.json` (0 = none) |
 | `figure/woman/` | The same with the woman |
 | `figure/drawn/` | The same in the drawn style, as SVG with one path per muscle |
