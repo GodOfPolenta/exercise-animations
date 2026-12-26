@@ -15,7 +15,7 @@ pres=ss(s1-_hip,.040,.016)*(1-head)*(1-hand)*(1-foot)
 top=.180+.02*np.clip(y,0,.1)/.1; shF=np.minimum(np.minimum(top-z,z+.095+.10*(abs(x)-.13)),(.30-abs(x))); SW_=__import__('os').environ.get('SHORTS','0')   # 2 shorts, 1 brief, 0 nothing: only muscle, as in an anatomy atlas
 if SW_=='1': _t=.115+.045*np.clip(abs(x)/.17,0,1); shF=np.minimum(_t-z,(z+.075-.95*np.clip(abs(x)-.028,0,1))*.72)
 if SW_=='0': shF=np.full(len(x),-.05)
-if WOMAN: shF=np.maximum(np.minimum(np.minimum(.150-z,z+.140+.10*(abs(x)-.13)),.30-abs(x)),np.minimum(np.minimum(z-.360,np.maximum(abs(x)-.082,.515+.35*np.clip(abs(x)-.02,0,1)-z)),np.interp(z,(.36,.47,.53,.585,.63),(.30,.176,.150,.130,.122))-abs(x)))   # sports top and shorts, tight on the skin
+if WOMAN: shF=np.maximum(np.minimum(np.minimum(.195+.026*ss(-y,.0,.05)-z,z+.140+.10*(abs(x)-.13)),.30-abs(x)),np.minimum(np.minimum(z-.360,np.maximum(abs(x)-.082,.515+.35*np.clip(abs(x)-.02,0,1)-z)),np.interp(z,(.36,.47,.53,.585,.63),(.30,.176,.150,.130,.122))-abs(x)))   # sports top and shorts, tight on the skin
 sh_=ss(shF,-.003,.003)   # shorts, signed distance
 rg=np.random.default_rng(3); tab=rg.uniform(-1,1,4096); lk=lambda u:np.interp(u%4096,np.arange(4096),tab)
 warp=.0012*np.sin(x*31+z*23+1)*np.sin(y*37-z*17); fine=.55*lk((fib+warp)/.0032+900)+.45*lk((fib-warp)/.0075+2100)   # irregular strands along the fibres
