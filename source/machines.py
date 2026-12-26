@@ -76,7 +76,7 @@ def benchrow(t):
     pad(s,A(0,.09,zt-.034),np.eye(3),(.17,.36,.034)); s.tube(41,A(0,-.16,.03),A(0,-.16,zt-.07),.032); s.tube(42,A(0,-.24,zt-.095),A(0,1.29,.30),.032,Z); s.tube(43,A(-.26,-.16,.03),A(.26,-.16,.03),.03); s.tube(96,A(-.20,.885,.33),A(.20,.885,.33),.022); s.tube(44,A(0,.80,.03),A(0,.80,.31),.03); s.tube(45,A(-.26,.80,.03),A(.26,.80,.03),.03)
     tower(s,A(0,1.32,0),-Y,.02+.42*t); s.head(.03); s.folds(crunch=.4); return s,None
 
-@add('mrow','machine-row','Rematore alla macchina con petto appoggiato',M(['latissimus','trapezius'],['deltoid-post','teres-major','infraspinatus',ARMF]),(128,10,(0,.2,.95),2.4),(52,8,(0,.2,.95),2.4),down=1.2,low=.35,up=1.9,high=.35)
+@add('mrow','machine-row','Rematore alla macchina con petto appoggiato',M(['latissimus','trapezius'],['deltoid-post','teres-major','infraspinatus',ARMF]),(52,8,(0,.2,.95),2.4),(128,10,(0,.2,.95),2.4),down=1.2,low=.35,up=1.9,high=.35)
 def mrow(t):
     """The chest stays on the pad, so only arms and shoulder blades move; elbows travel back beside the trunk."""
     s=S(); hip=A(0,0,.550); lean=6; R=upright(lean); s.torso(hip,R); f,b=R[:,1],R[:,2]; sh=s.sho(1); feet(s,.36,.21,.25); g=.225
@@ -100,7 +100,7 @@ def mlegext(t):
     for m in(-1,1): k=k0+X*m*.088; s.leg(m,k+f*.43,unit(fr-f*.12),None,up=-f,kn=k); rest(s,m,grips(s,hip,m,y=.02))
     lever(s,k0,f,fr,1); s.tube(90,A(.335,k0[1],.03),k0+X*.335,.030); s.tube(91,A(.335,k0[1],.03),A(.335,-.62,.03),.03,Z); s.tube(92,A(0,k0[1]-.27,hip[2]-.215),A(.335,k0[1]-.0,hip[2]-.15),.022,Z); tower(s,A(.02,-.80,0),Y,.02+.34*t); s.head(.10); s.folds(crunch=.3); return s,None
 
-@add('seatcurl','seated-leg-curl','Leg curl da seduto',M(HAM),(60,8,(0,.1,.75),2.1),(122,10,(0,.1,.75),2.1),down=1.2,low=.45,up=2.0,high=.35)
+@add('seatcurl','seated-leg-curl','Leg curl da seduto',M(HAM,['gastrocnemius']),(60,8,(0,.1,.75),2.1),(122,10,(0,.1,.75),2.1),down=1.2,low=.45,up=2.0,high=.35)
 def seatcurl(t):
     """A pad holds the thighs down; the heels pull the roller under the seat."""
     s=S(); hip=A(0,0,.680); lean=-18; s.torso(hip,upright(lean)); chair(s,hip,lean,deep=.35,front=.10); ph=np.radians(mix(78,-18,t)); k0=hip+unit(A(0,.43,-.005))*.43; f=A(0,np.sin(ph),-np.cos(ph)); fr=A(0,np.cos(ph),np.sin(ph))
@@ -108,7 +108,7 @@ def seatcurl(t):
     lever(s,k0,f,fr,-1); c=A(0,k0[1]-.075,hip[2]+.118); s.cyl(93,c-X*.20,c+X*.20,.045,.012); s.tube(94,c+X*.20,k0+X*.27,.020,X); s.tube(95,c+X*.0+Z*.02,A(0,.300,hip[2]+.235),.016,X); s.cyl(96,A(-.21,.300,hip[2]+.235),A(.21,.300,hip[2]+.235),.0155,.004)
     s.tube(90,A(.335,k0[1],.03),k0+X*.335,.030); s.tube(91,A(.335,k0[1],.03),A(.335,-.72,.03),.03,Z); s.tube(92,A(0,k0[1]-.31,hip[2]-.215),A(.335,k0[1]-.0,hip[2]-.15),.022,Z); tower(s,A(.02,-.90,0),Y,.02+.36*t); s.head(.12); s.folds(crunch=.3); return s,None
 
-@add('proncurl','machine-lying-leg-curl','Leg curl sdraiato alla macchina',M(HAM),(118,14,(0,0,.6),2.4),(58,16,(0,0,.6),2.4),down=1.2,low=.45,up=2.0,high=.35)
+@add('proncurl','machine-lying-leg-curl','Leg curl sdraiato alla macchina',M(HAM,['gastrocnemius']),(58,16,(0,0,.6),2.4),(118,14,(0,0,.6),2.4),down=1.2,low=.45,up=2.0,high=.35)
 def proncurl(t):
     """Face down, hips on the pad, knees just off its edge in line with the pivot."""
     s=S(); top=.60; hip=A(0,0,top+.130); Rp=np.stack([X,-Z,Y],1); s.torso(hip,Rp); th=np.radians(mix(5,112,t)); kv=unit(A(0,-.43,-.030))*.43; k0=hip+kv; f=A(0,-np.cos(th),np.sin(th)); fr=A(0,-np.sin(th),-np.cos(th))
@@ -152,7 +152,7 @@ def flymachine(s,q,hz,yt,k):
 def pecdeck(t):
     """Elbows always a little bent, hands at chest height: the arms close in front like a hug."""
     s=S(); hip=A(0,0,.550); lean=-5; s.torso(hip,upright(lean)); chair(s,hip,lean); feet(s,.44,.19); flymachine(s,mix(2,101,t),s.sho(1)[2]-.06,-.62,1); tower(s,A(0,-.66,0),Y,.02+.34*t,h=1.90); s.head(.04); s.folds(crunch=.2); return s,None
-@add('revpec','reverse-pec-deck','Croci inverse alla pec deck',M(['deltoid-post'],['trapezius','infraspinatus']),(152,12,(0,.1,1.),2.3),(50,12,(0,.1,1.),2.3),down=1.2,low=.35,up=2.0,high=.35)
+@add('revpec','reverse-pec-deck','Croci inverse alla pec deck',M(['deltoid-post'],['trapezius','infraspinatus']),(50,12,(0,.1,1.),2.3),(152,12,(0,.1,1.),2.3),down=1.2,low=.35,up=2.0,high=.35)
 def revpec(t):
     """Chest on the pad; the arms open until they are in line with the shoulders, without shrugging."""
     s=S(); hip=A(0,0,.550); lean=5; R=upright(lean); s.torso(hip,R); f,b=R[:,1],R[:,2]; feet(s,.30,.24,.35); flymachine(s,mix(92,4,t),s.sho(1)[2]-.02,.96,1); tower(s,A(0,1.00,0),-Y,.02+.34*t,h=1.90)
@@ -173,7 +173,7 @@ def hack(t):
     s.tube(98,w+b*.36-X*.26,w+b*.36+X*.26,.026); s.tube(99,A(-.26,r1[1],r1[2]-.04),A(.26,r1[1],r1[2]-.04),.028); s.tube(106,A(-.30,r1[1],.03),A(.30,r1[1],.03),.03); s.tube(107,A(-.30,an[1]+.12,.03),A(.30,an[1]+.12,.03),.03)
     s.head(.22); s.folds(crunch=.3*t); return s,None
 
-@add('standcalf','standing-calf-machine','Calf in piedi alla macchina',M(CALF),(128,8,(0,.05,1.),2.4),(58,8,(0,.05,1.),2.4),down=1.1,low=.5,up=1.7,high=.45)
+@add('standcalf','standing-calf-machine','Calf in piedi alla macchina',M(CALF),(58,8,(0,.05,1.),2.4),(128,8,(0,.05,1.),2.4),down=1.1,low=.5,up=1.7,high=.45)
 def standcalf(t):
     """Pads on the shoulders, balls of the feet on the step, knees straight; the heels go below the step and then as high as possible."""
     s=S(); s.floor=Z; p=np.radians(mix(-12,38,t)); toe=A(0,np.cos(p),-np.sin(p)); up=A(0,np.sin(p),np.cos(p)); hs=.16; ball=A(0,0,hs+.002+.007*max(0,np.sin(p))); an=ball-toe*.13+up*.09
