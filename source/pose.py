@@ -140,7 +140,7 @@ class Body:
         """(closed hand, wrist position) for a hand that holds something; None for an open hand."""
         g1,g0=s.hand_[i],b.an.hand_[i]
         if g1['flat'] or g1.get('rel'): return None
-        import grasp; g=grasp.close(b,l,g0,getattr(s,'grip_r',.0145),getattr(s,'grip_a',.076)); f=lambda q:np.stack([unit(np.cross(q['fu'],q['n'])),q['n'],q['fu']],1); return g,g1['c']-f(g1)@f(g0).T@(g['o']-b.J[l+'-hand'])
+        import grasp; g=grasp.close(b,l,g0,getattr(s,'grip_r',.0145),getattr(s,'grip_a',.076)*(.82 if WOMAN else 1)); f=lambda q:np.stack([unit(np.cross(q['fu'],q['n'])),q['n'],q['fu']],1); return g,g1['c']-f(g1)@f(g0).T@(g['o']-b.J[l+'-hand'])
     def fingers(b,X,l,c,hx,g0,g1,m):
         J=b.J; R,t,_=hx; n,fu=g1['n'],g1['fu']; pk=unit(g1['pk']); flat=g1['flat']
         for j in range(2,6):

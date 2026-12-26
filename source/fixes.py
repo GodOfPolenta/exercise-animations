@@ -1,5 +1,6 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 """Corrections found by looking at every exercise with the 3D man: the movement stays that of moves.py, single numbers change so that bars and hands do not enter the thicker body."""
+from sculpt import WOMAN
 import inspect,re,moves
 SRC={}
 from scipy.interpolate import PchipInterpolator
@@ -20,7 +21,7 @@ def install():
         lift=0 if p<.62 else .055*np.sin(np.pi*((p-.62)/.38)**.85)**2;"""))
     patch('lunge',('lift=.10*np.sin(np.pi*min(t/.75,1)); q=np.clip(t/.75,0,1)','q=np.clip(t/.86,0,1); q=q*q*(3-2*q); lift=.085*np.sin(np.pi*q)**2'))
     patch('rdl',('by=mix(.115,-.015,t)','by=mix(.153,-.015,t)'))
-    patch('hipthrust',('r=.20)','r=.225)'),('bar=hip+R@A(0,.158,.015)','bar=hip+R@A(0,mix(.172,.160,t),mix(.062,.015,min(1,t*1.3)))'))
+    patch('hipthrust',('r=.20)','r=.225)'),('bar=hip+R@A(0,.158,.015)','bar=hip+R@A(0,'+('mix(.172,.140,min(1,2*t))' if WOMAN else 'mix(.172,.160,t)')+',mix(.062,.015,min(1,t*1.3)))'))
     patch('pulldown',('ch=o+R@A(0,.135,.415)','ch=o+R@A(0,.166,.415)'))
     patch('lmrow',('toe=A(m*.2,1,0); s.leg(m,A(m*.21,-.08,.09),toe,toe)','toe=unit(A(m*.42,1,0)); s.leg(m,A(m*.31,-.08,.09),toe,unit(A(m*.75,1,0)))'))
     patch('sideplank',('q=o+R@A(-.155,.045,.10)','q=o+R@A(-.186,.030,.110)'),('flat=R@A(.35,.55,-.75)','flat=R@A(.16,.55,-.75)'))

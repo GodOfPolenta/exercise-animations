@@ -57,6 +57,7 @@ blocks and `gear.py` the machines, in metres, so your own bench or rack is a few
    python review.py close hands.png squat:0:90:0:hands:.9
    python review.py angles squat                        joints, tempo, muscles
    python review.py pads hack                           mm between skin and pads
+   python contact.py                                    contacts of the woman against those of the man
    ```
    [docs/quality.md](../docs/quality.md) says what to look for and who has to review it.
 4. Look at a trial before rendering everything: `python prev.py trial squat:0`, then

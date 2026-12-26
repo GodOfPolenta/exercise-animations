@@ -18,7 +18,7 @@ for n in sys.argv[1:] or list(VW):
     for v in(0,1):
         az,el,T,size=VW[n][1+v]; a,e=np.radians(az),np.radians(el); F=A(np.sin(a)*np.cos(e),np.cos(a)*np.cos(e),np.sin(e)); Rr=unit(np.cross(A(0,0,1),F)); U=np.cross(F,Rr); T=A(*T); lo=A(9,9);hi=-lo
         for t in np.linspace(0,1,5):
-            s=scene_at(n,t); P=np.concatenate([b.pose(s)[uu],corners(s)])-T; k=6/(6-P@F); q=np.stack([P@Rr*k,P@U*k],1); lo=np.minimum(lo,q.min(0)); hi=np.maximum(hi,q.max(0))
+            s=scene_at(n,t); P=np.concatenate([b.pose(s)[uu],corners(s)]+([look.BUN_AT@b.headX[0].T+b.headX[1]] if WOMAN else []))-T; k=6/(6-P@F); q=np.stack([P@Rr*k,P@U*k],1); lo=np.minimum(lo,q.min(0)); hi=np.maximum(hi,q.max(0))
         c=(lo+hi)/2; w=(hi-lo).max()*1.05; T2=T+Rr*c[0]+U*c[1]; cut=max(-lo.min(),hi.max())*2/size
         print(f"{n} {v} now {size} fit {w:.2f} T {tuple(np.round(T2,3).tolist())} {'CUT %.2f'%cut if cut>1 else ''}",flush=True)
-        with open(HERE+'.lock','w') as fh: fcntl.flock(fh,2); D=json.load(open(HERE+'cams.json')) if os.path.exists(HERE+'cams.json') else {}; D[f'{n}-{v}']=[*np.round(T2,3).tolist(),round(float(w),3)]; json.dump(D,open(HERE+'cams.json.new','w')); os.replace(HERE+'cams.json.new',HERE+'cams.json')
+        with open(HERE+'.lock','w') as fh: fcntl.flock(fh,2); D=json.load(open(HERE+'cams'+SFX+'.json')) if os.path.exists(HERE+'cams'+SFX+'.json') else {}; D[f'{n}-{v}']=[*np.round(T2,3).tolist(),round(float(w),3)]; json.dump(D,open(HERE+'cams'+SFX+'.json.new','w')); os.replace(HERE+'cams'+SFX+'.json.new',HERE+'cams'+SFX+'.json')

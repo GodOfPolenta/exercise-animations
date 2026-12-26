@@ -89,3 +89,9 @@ Another body (a woman, another build) is not a change of skin. Grips, seats, pad
 proportions, so all the limits, the close-ups and the reviews start again on it, for every exercise. Its muscles,
 joints, speeds and windows are its own files. Movements, gear, colours, light and tempo stay the same, so that both
 figures read as one set.
+
+`MODEL=woman` in front of any script, or `make.py --model woman`, works on the female figure (3D style only): limbs as
+long as the man's, so movements and gear hold, and her own `*-woman.json` files. Order for a changed movement:
+`joints.py`, `warp.py`, `smooth.py`, `fit.py`, then `contact.py`, which measures every contact of both figures with the
+gear and makes her pads a little thicker or thinner, so that she touches them as he does. Hands that would press a
+dumbbell into her wider hips go further out (`OUT` in `ren.py`).
