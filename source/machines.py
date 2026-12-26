@@ -169,6 +169,7 @@ def hack(t):
         sh=s.sho(m); pad(s,A(m*.150,0,0)+hip*A(0,1,1)+b*.573+f*.015,np.stack([X,f,b],1),(.055,.115,.032)); g=sh+f*.200+b*.030+X*m*.035; s.arm(m,g,A(m*.5,-.2,-1),-b,bar=f); s.cyl(82+i,g-f*.075,g+f*.065,.0155,.004); s.tube(84+i,A(m*.190,0,0)+hip*A(0,1,1)+b*.573+f*.115,g-f*.065,.018,X)
         r0=h0-f*.21-b*.86; r1=h0-f*.21+b*.80; s.tube(86+i,r0+X*m*.26,r1+X*m*.26,.028); s.tube(88+i,A(m*.26,r1[1],0),r1+X*m*.26,.030); s.tube(90+i,A(m*.26,r1[1],.03),A(m*.26,an[1]+.15,.03),.030,Z); s.box(92+i,w+b*.36+X*m*.22,np.stack([X,f,b],1),A(.05,.025,.10),.004)
         a=w+b*.10; s.cyl(94+i,a+X*m*.20,a+X*m*.52,.024); s.disc(96+i,a+X*m*.37,X,.028,.20); s.tube(104+i,A(m*.26,an[1]+.05,.03),A(m*.26,an[1]+.05,(an-up*.12)[2]),.026)
+    for i,m in enumerate((-1,1)): s.tube(108+i,h0-f*.21-b*.86+X*m*.26,A(m*.26,an[1]+.05,(h0-f*.21-b*.86)[2]),.026,Z)
     s.tube(98,w+b*.36-X*.26,w+b*.36+X*.26,.026); s.tube(99,A(-.26,r1[1],r1[2]-.04),A(.26,r1[1],r1[2]-.04),.028); s.tube(106,A(-.30,r1[1],.03),A(.30,r1[1],.03),.03); s.tube(107,A(-.30,an[1]+.12,.03),A(.30,an[1]+.12,.03),.03)
     s.head(.22); s.folds(crunch=.3*t); return s,None
 
@@ -178,7 +179,7 @@ def standcalf(t):
     s=S(); s.floor=Z; p=np.radians(mix(-12,38,t)); toe=A(0,np.cos(p),-np.sin(p)); up=A(0,np.sin(p),np.cos(p)); hs=.16; ball=A(0,0,hs+.002+.007*max(0,np.sin(p))); an=ball-toe*.13+up*.09
     hy=mix(-.045,-.02,t); hz=an[2]+np.sqrt(.858**2-(hy-an[1])**2); s.torso(A(0,hy,hz),upright(1)); zt=s.sho(1)[2]; pv=A(0,.78,1.50)
     for i,m in enumerate((-1,1)):
-        s.leg(m,an+X*m*.095,toe,Y,up=up); c=A(m*.160,hy+.015,zt+.118); pad(s,c,np.eye(3),(.055,.13,.034)); g=A(m*.205,hy+.255,zt+.02); s.arm(m,g,A(m*.5,-.2,-1),Y,bar=X); s.cyl(82+i,g-X*m*.06,g+X*m*.075,.0155,.004); s.tube(84+i,g+X*m*.07,A(m*.275,hy+.20,zt+.17),.016); s.tube(86+i,A(m*.275,hy-.06,zt+.17),A(m*.275,pv[1],pv[2]+.02),.026,Z); s.tube(88+i,c+Z*.035,A(m*.275,c[1],zt+.17),.020,Y)
+        s.leg(m,an+X*m*.095,toe,Y,up=up); c=A(m*.160,hy+.015,zt+.118); pad(s,c,np.eye(3),(.055,.13,.034)); g=A(m*.205,hy+.255,zt+.02); s.arm(m,g,A(m*.5,-.2,-1),Y,bar=X); s.cyl(82+i,g-X*m*.06,g+X*m*.075,.0155,.004); s.tube(84+i,g+X*m*.07,A(m*.275,hy+.20,mix(zt+.17,pv[2]+.02,.26/(pv[1]-hy+.06))),.016); s.tube(86+i,A(m*.275,hy-.06,zt+.17),A(m*.275,pv[1],pv[2]+.02),.026,Z); s.tube(88+i,c+Z*.035,A(m*.275,c[1],zt+.17),.020,Y)
         s.tube(90+i,A(m*.275,.78,0),A(m*.275,.78,1.72),.030); s.tube(92+i,A(m*.275,-.28,.03),A(m*.275,.80,.03),.030,Z)
     s.box(94,A(0,.125,hs/2),np.eye(3),A(.30,.13,hs/2),.006); s.cyl(95,A(-.30,.78,1.50),A(.30,.78,1.50),.030); s.tube(96,A(-.275,.78,1.70),A(.275,.78,1.70),.028); s.tube(97,A(-.275,-.28,.03),A(.275,-.28,.03),.03); tower(s,A(0,.92,0),-Y,.02+.16*t); s.head(); s.folds(); return s,None
 
