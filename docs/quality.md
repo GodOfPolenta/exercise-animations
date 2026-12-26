@@ -93,7 +93,7 @@ figures read as one set.
 A face goes wrong quickly. Keep the ordinary proportions of the base body and add only small changes: big eyes, a small
 chin and full lips together looked like an alien, not like a woman. Hair, brows and lashes are real strands
 (`strands.py`), painted ones look like a helmet. Lips and eye sockets stay light, because they are all that is left of a
-face at the size of a phone. She wears nothing, like the man: a muscle figure of an atlas, smooth and without details;
+face at the size of a phone. The muscle areas come from the man, vertex by vertex: measured again on her shape they get ragged edges. She wears nothing, like the man: a muscle figure of an atlas, smooth and without details;
 `CLOTHES=1` dresses her in a sports top and shorts. Show three faces, near and at the size of the app, before rendering a set.
 
 `MODEL=woman` in front of any script, or `make.py --model woman`, works on the female figure (3D style only): limbs as

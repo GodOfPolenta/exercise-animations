@@ -66,7 +66,7 @@ def floorpress(t):
     s=S(); hip=A(0,0,.110); s.torso(hip,lying()); q=t*t*(3-2*t)*.5+t*.5
     for m in(-1,1):
         s.leg(m,A(m*.15,.40,.09),unit(A(m*.1,1,0)),A(m*.1,.3,1)); sh=s.sho(m); dz=(FLOOR-sh[2])/UPPER; h_=unit(A(m*.80,.60,0))*np.sqrt(1-dz*dz); lo=A(h_[0],h_[1],dz)
-        d=slerp(A(m*.10,.03,1),slerp(A(m*.62,.36,.40),lo,q),q); e=sh+unit(d)*UPPER; h=e+unit(A(-m*.10*np.sin(np.pi*q)-m*.03,.0,1))*(ARM_-UPPER); s.arm(m,h,A(m*.7,.4,-1),Y,el=e); s.dumbbell(110+5*(m>0),h,X)
+        d=slerp(A(m*(.20 if WOMAN else .10),.03,1),slerp(A(m*.62,.36,.40),lo,q),q); e=sh+unit(d)*UPPER; h=e+unit(A(-m*.10*np.sin(np.pi*q)-m*(.0 if WOMAN else .03),.0,1))*(ARM_-UPPER); s.arm(m,h,A(m*.7,.4,-1),Y,el=e); s.dumbbell(110+5*(m>0),h,X)
     mat(s,-.95,.70,.55); s.head(.0,back=.012); s.folds(); return s,None
 
 @add('bridge','glute-bridge','Ponte glutei',M([GL],[HAM,'adductors',ES]),(64,8,(0,-.1,.3),2.0),(112,4,(0,-.1,.3),2.0),down=1.1,low=.5,up=1.7,high=.35)

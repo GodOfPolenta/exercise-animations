@@ -1,6 +1,7 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 """The machines found in most commercial gyms: weight stacks, plate loaded sleds, seats with pads. Written like common.py: one function of t per exercise, 0 = start, 1 = end."""
 from assisted import *
+from sculpt import WOMAN
 
 def pad(s,c,R,h,g=40): s.box(g,c,R,A(*h),.014)
 def tower(s,o,d,pull,g=60,h=1.70,w=.17):
@@ -32,7 +33,7 @@ def sledpress(t):
     """Back and hips stay on the pad; the sled slides on rails at 45 degrees until the knees are at about a right angle."""
     s=S(); hip=A(0,0,.44); R=upright(-60); s.torso(hip,R); f,b=R[:,1],R[:,2]; c_=np.sqrt(.5); u=A(0,c_,c_); n=A(0,-c_,c_); hj=s.fr['pelvis'][0]; off=.075
     d=np.sqrt(mix(.838,.595,t)**2-off**2-.052**2); an=hj+u*d+n*off
-    for m in(-1,1): s.leg(m,an+X*m*.14,unit(n+X*m*.14),A(m*.20,-c_,c_),up=-u); s.arm(m,grips(s,hip,m,x=.255,y=.10,z=-.02),A(m*.6,-1,.0),A(-m*.3,0,-1),bar=Y)
+    for m in(-1,1): s.leg(m,an+X*m*.14,unit(n+X*m*.14),A(m*.20,-c_,c_),up=-u); s.arm(m,grips(s,hip,m,x=.255,y=.10,z=-.02),A(m,-.3,.7) if WOMAN else A(m*.6,-1,.0),A(-m*.3,0,-1),bar=Y)
     c=an+u*.105+n*.03; K=np.stack([X,n,u],1); s.box(80,c,K,A(.27,.20,.012),.004); s.box(81,c+u*.045-n*.10,K,A(.33,.035,.035),.004)
     for i,m in enumerate((-1,1)):
         a=c+u*.10-n*.02; s.tube(82+i,c+u*.03+X*m*.24-n*.22,c+u*.03+X*m*.24+n*.12,.022); s.cyl(84+i,a+X*m*.22,a+X*m*.58,.024); s.disc(86+i,a+X*m*.40,X,.028,.21); s.disc(88+i,a+X*m*.462,X,.028,.21)
