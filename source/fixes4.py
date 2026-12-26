@@ -35,6 +35,10 @@ def install():
     tempo('onearmtri',1.9,1.3,.35,.3); tempo('rower',1.0,2.0,.2,.2)
     # the way against gravity is quicker than the way back; these four had it the wrong way round (t=0 is the bottom)
     for n in('hammer','latraise','incdb','dbpress'): tempo(n,1.2,1.9,.35,.35)
+    # every repetition of the overhead press starts and ends with the bar on the front of the shoulders; it goes round the chin, the head makes room
+    from sculpt import WOMAN; from scipy.interpolate import PchipInterpolator as P_
+    moves.ohp_y=P_([0,.10,.24,.42,.62,.82,1],[.050 if WOMAN else .070,.086,.102,.103,.078,.034,0]); moves.ohp_lean=P_([0,.30,.70,1],[-5,-6,-1,1]); moves.ohp_back=P_([0,.20,.42,.75,1],[.022,.036,.034,.006,0])
+    patch('ohp',('-3*(1-t)+1*t','float(ohp_lean(t))'),('mix(.055,.620,t)','mix(.040,.612,t)'),('mix(.155,.0,np.clip((t-.45)/.55,0,1)**1.3)','float(ohp_y(t))'),('mix(.75,.42,t)','mix(.55,.42,t)'),('s.head(.02,back=.02*(1-t))','s.head(.02+2.2*float(ohp_back(t)),back=float(ohp_back(t)))'))
     tempo('ohp',1.3,2.0,.45,.4); tempo('jshoulder',1.2,1.8,.4,.5); tempo('jchest',1.2,1.8,.45,.5)
     for n in('pullup','pullupbar','closepulldown','csrow','pushdown','barpush','preacher'):   # as long a pause where the muscle is short as where it is long
         d,u=[round(b[0]-a[0],3) for a,b in zip(getattr(moves,n).timeline,getattr(moves,n).timeline[1:])][1::2]; tempo(n,d,u,.35,.35)
