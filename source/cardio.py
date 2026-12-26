@@ -83,7 +83,7 @@ def elliptical(t):
     s.head(); s.folds(); return s,None
 
 STEP=A(0,.250,.200)
-@add('stairs','stair-climber','Scala mobile (stair climber)',M([GL,*QUAD],[*HAM,*CALF,'gluteus-medius']),(68,7,(0,.1,1.15),2.8),(122,10,(0,.1,1.1),2.8),cyclic=True,timeline=[[0,0],[1.9,1]])
+@add('stairs','stair-climber','Scala a gradini (stair climber)',M([GL,*QUAD],[*HAM,*CALF,'gluteus-medius']),(68,7,(0,.1,1.15),2.8),(122,10,(0,.1,1.1),2.8),cyclic=True,timeline=[[0,0],[1.9,1]])
 def stairs(t):
     """The steps come down and the body stays where it is: the whole foot lands on a step, the hip and the knee straighten over it. The hands only touch the rails."""
     s=S(); land=A(0,.235,.640); on=.57; E=lambda u:u*u*(3-2*u); H0=land[2]+.742
