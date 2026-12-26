@@ -47,7 +47,7 @@ def smithincline(t):
     for m in(-1,1): s.leg(m,A(m*.24,.50,.09),unit(A(m*.3,1,0)),A(m*.25,.8,1)); s.arm(m,bar+X*m*g,A(m*.62,.45*t+.35*(1-t),-t-.3*(1-t)),unit(Y+Z*.25))
     moves.adjustable_bench(s,hip-f*.110+b*((.110*Rt[2,1]-.104)/b[2]),b,.42,.80); smith(s,y,bar[2],-1,.82); s.head(-.04,back=.03); s.folds(crunch=.2); return s,None
 
-@add('asspull','assisted-pull-up-machine','Trazioni assistite alla macchina',VW['pullup'][0],(148,10,(0,.1,1.3),2.9),(70,8,(0,.1,1.3),2.9),down=1.3,low=.35,up=1.9,high=.35)
+@add('asspull','assisted-pull-up-machine','Trazioni assistite alla macchina',VW['pullup'][0],(70,8,(0,.1,1.3),2.9),(148,10,(0,.1,1.3),2.9),down=1.3,low=.35,up=1.9,high=.35)
 def asspull(t):
     """Kneeling on the pad, facing the machine. The plates pull the pad up: while the body rises they come down."""
     s=S(); zb=2.22; g=.30; lean=mix(-2,-12,t); R=upright(lean); sy=mix(-.090,-.190,t); s.torso(A(0,sy,zb-mix(.600 if WOMAN else .605,.100,t))-R@A(0,0,.462),R); hip=s.fr['pelvis'][0]; th=np.radians(mix(10,12,t)); q=np.radians(-3); sd=A(0,-np.cos(q),np.sin(q))
@@ -127,7 +127,7 @@ def woodchop(t):
     for m in(-1,1): s.arm(m,c+ax*.041*m,Rc@A(m*.8,-.1,-1),Rc@A(-m,.10,.05),bar=ax)
     hang(s,c,ax,p); s.head(.0); s.folds(crunch=.4*t); return s,None
 
-@add('onepull','single-arm-pulldown','Lat machine a un braccio',{'latissimus:R':1,'teres-major:R':.5,'biceps:R':.5,'brachialis:R':.5,'deltoid-post:R':.5,'trapezius:R':.5},(140,8,(0,.17,1.1),2.8),(52,8,(0,.17,1.1),2.8),down=1.2,low=.35,up=1.9,high=.35)
+@add('onepull','single-arm-pulldown','Lat machine a un braccio',{'latissimus:R':1,'teres-major:R':.5,'biceps:R':.5,'brachialis:R':.5,'deltoid-post:R':.5,'trapezius:R':.5},(52,8,(0,.17,1.1),2.8),(140,8,(0,.17,1.1),2.8),down=1.2,low=.35,up=1.9,high=.35)
 def onepull(t):
     """One handle, palm looking inwards: the elbow comes down to the side, towards the hip; the trunk does not turn."""
     s=S(); x0=-.10; hip=A(x0,0,.555); s.torso(hip,upright(mix(-3,-12,t))); s.lift=.030*(1-t)

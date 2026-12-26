@@ -2320,5 +2320,308 @@
       "scala a gradini",
       "stair climber"
     ]
+  },
+  "smith-machine-squat": {
+    "name_en": "Smith machine squat",
+    "name_it": "Squat al multipower",
+    "main": "front",
+    "equipment": [
+      "smith-machine"
+    ],
+    "prime": [
+      "gluteus-maximus",
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "helper": [
+      "adductors",
+      "erector-spinae"
+    ],
+    "free_exercise_db": [
+      "Smith_Machine_Squat"
+    ],
+    "names": [
+      "squat al multipower",
+      "smith machine squat",
+      "multipower squat"
+    ]
+  },
+  "smith-machine-bench-press": {
+    "name_en": "Smith machine bench press",
+    "name_it": "Panca piana al multipower",
+    "main": "front",
+    "equipment": [
+      "smith-machine",
+      "bench"
+    ],
+    "prime": [
+      "pectoralis"
+    ],
+    "helper": [
+      "deltoid-ant",
+      "triceps"
+    ],
+    "free_exercise_db": [
+      "Smith_Machine_Bench_Press"
+    ],
+    "names": [
+      "panca piana al multipower",
+      "panca al multipower",
+      "smith machine bench press"
+    ]
+  },
+  "smith-machine-incline-press": {
+    "name_en": "Smith machine incline press",
+    "name_it": "Panca inclinata al multipower",
+    "main": "front",
+    "equipment": [
+      "smith-machine",
+      "bench"
+    ],
+    "prime": [
+      "pectoralis"
+    ],
+    "helper": [
+      "deltoid-ant",
+      "triceps"
+    ],
+    "free_exercise_db": [
+      "Smith_Machine_Incline_Bench_Press"
+    ],
+    "names": [
+      "panca inclinata al multipower",
+      "smith machine incline press",
+      "smith machine incline bench press"
+    ]
+  },
+  "assisted-pull-up-machine": {
+    "name_en": "Assisted pull-up machine",
+    "name_it": "Trazioni assistite alla macchina",
+    "main": "back",
+    "equipment": [
+      "machine"
+    ],
+    "prime": [
+      "latissimus"
+    ],
+    "helper": [
+      "biceps",
+      "brachialis",
+      "brachioradialis",
+      "forearm-flexors",
+      "teres-major",
+      "trapezius"
+    ],
+    "free_exercise_db": [],
+    "names": [
+      "trazioni assistite alla macchina",
+      "assisted pull-up machine",
+      "assisted pull up machine",
+      "machine assisted pull up"
+    ]
+  },
+  "cable-curl": {
+    "name_en": "Cable curl",
+    "name_it": "Curl al cavo",
+    "main": "front",
+    "equipment": [
+      "cable"
+    ],
+    "prime": [
+      "biceps"
+    ],
+    "helper": [
+      "brachialis",
+      "brachioradialis",
+      "forearm-flexors"
+    ],
+    "free_exercise_db": [
+      "Standing_Biceps_Cable_Curl"
+    ],
+    "names": [
+      "curl al cavo",
+      "curl ai cavi",
+      "cable curl",
+      "cable biceps curl"
+    ]
+  },
+  "low-to-high-cable-fly": {
+    "name_en": "Low-to-high cable fly",
+    "name_it": "Croci ai cavi dal basso",
+    "main": "front",
+    "equipment": [
+      "cable"
+    ],
+    "prime": [
+      "pectoralis"
+    ],
+    "helper": [
+      "deltoid-ant",
+      "serratus"
+    ],
+    "free_exercise_db": [
+      "Low_Cable_Crossover"
+    ],
+    "names": [
+      "croci ai cavi dal basso",
+      "croci ai cavi bassi",
+      "low to high cable fly",
+      "low cable fly"
+    ]
+  },
+  "cable-glute-kickback": {
+    "name_en": "Cable glute kickback",
+    "name_it": "Slanci indietro per i glutei al cavo",
+    "main": "front",
+    "equipment": [
+      "cable"
+    ],
+    "prime": [
+      "gluteus-maximus"
+    ],
+    "helper": [
+      "biceps-femoris",
+      "gluteus-medius",
+      "semitendinosus"
+    ],
+    "free_exercise_db": [
+      "One-Legged_Cable_Kickback"
+    ],
+    "names": [
+      "slanci indietro per i glutei al cavo",
+      "slanci al cavo",
+      "kickback al cavo",
+      "cable glute kickback"
+    ]
+  },
+  "cable-pull-through": {
+    "name_en": "Cable pull-through",
+    "name_it": "Pull-through al cavo",
+    "main": "back",
+    "equipment": [
+      "cable",
+      "rope"
+    ],
+    "prime": [
+      "biceps-femoris",
+      "gluteus-maximus",
+      "semitendinosus"
+    ],
+    "helper": [
+      "adductors",
+      "erector-spinae"
+    ],
+    "free_exercise_db": [
+      "Pull_Through"
+    ],
+    "names": [
+      "pull-through al cavo",
+      "pull through al cavo",
+      "cable pull-through",
+      "cable pull through",
+      "pull through"
+    ]
+  },
+  "pallof-press": {
+    "name_en": "Pallof press",
+    "name_it": "Pallof press",
+    "main": "front",
+    "equipment": [
+      "cable",
+      "rope"
+    ],
+    "prime": [
+      "obliques"
+    ],
+    "helper": [
+      "gluteus-medius",
+      "rectus-abdominis",
+      "serratus"
+    ],
+    "free_exercise_db": [
+      "Pallof_Press"
+    ],
+    "names": [
+      "pallof press"
+    ]
+  },
+  "cable-wood-chop": {
+    "name_en": "High-to-low cable chop",
+    "name_it": "Rotazioni al cavo dall'alto in basso",
+    "main": "front",
+    "equipment": [
+      "cable",
+      "rope"
+    ],
+    "prime": [
+      "obliques"
+    ],
+    "helper": [
+      "deltoid-ant",
+      "deltoid-post",
+      "gluteus-medius",
+      "latissimus",
+      "pectoralis",
+      "rectus-abdominis"
+    ],
+    "free_exercise_db": [
+      "Standing_Cable_Wood_Chop"
+    ],
+    "names": [
+      "rotazioni al cavo dall'alto in basso",
+      "rotazioni al cavo",
+      "wood chop",
+      "cable wood chop"
+    ]
+  },
+  "single-arm-pulldown": {
+    "name_en": "Single-arm pulldown",
+    "name_it": "Lat machine a un braccio",
+    "main": "back",
+    "equipment": [
+      "lat-machine"
+    ],
+    "prime": [
+      "latissimus"
+    ],
+    "helper": [
+      "biceps",
+      "brachialis",
+      "deltoid-post",
+      "teres-major",
+      "trapezius"
+    ],
+    "free_exercise_db": [
+      "One_Arm_Lat_Pulldown"
+    ],
+    "names": [
+      "lat machine a un braccio",
+      "single arm pulldown",
+      "single arm lat pulldown",
+      "one arm lat pulldown"
+    ]
+  },
+  "ab-crunch-machine": {
+    "name_en": "Ab crunch machine",
+    "name_it": "Crunch alla macchina",
+    "main": "front",
+    "equipment": [
+      "machine"
+    ],
+    "prime": [
+      "rectus-abdominis"
+    ],
+    "helper": [
+      "obliques"
+    ],
+    "free_exercise_db": [
+      "Ab_Crunch_Machine"
+    ],
+    "names": [
+      "crunch alla macchina",
+      "ab crunch machine",
+      "machine crunch"
+    ]
   }
 }
