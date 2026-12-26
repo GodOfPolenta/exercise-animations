@@ -88,6 +88,8 @@ so deep that the pelvis would lift, too much ankle bend with a straight knee, li
 - **Measure cables and straps against the arms too.** The straps of a single handle cut into the wrist when two hands
   hold it: use a short rope with the cable leaving above the hands. A bar that starts in front of the thighs can hide
   in them.
+- **One-sided muscles (`:L`, `:R`) belong to the body, not to the room:** when the trunk turns or sits off centre the side
+  comes from the limb or from the chest's own frame. Look at the start, the middle and the end of the drawn style too.
 
 ## A different figure
 

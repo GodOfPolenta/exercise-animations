@@ -8,7 +8,10 @@ SKIN_IDS=[7,8,*range(11,23),HEAD,BEARD,HAIR,*range(150,160)]
 RIB=(A(0,-.005,.325),A(.136,.096,.19))
 class Anat(Scene):
     anat=True; widths=(3.3,1.9,1.5); BASE=1
-    def __init__(s): super().__init__(); s.mus={}; s.n=200
+    def __init__(s): super().__init__(); s.mus={}; s.n=200; s.limb=0
+    def side_of(s,q):
+        """1 for his right side, -1 for his left: from the limb, or from the chest's own frame, so that it stays the same while the trunk turns."""
+        o,Rc=s.fr['torso']; return q['m'] or (1 if (np.mean([l.mean(0) for l,_ in q['poly']],0)-o)@Rc[:,0]>0 else -1)
     def muscle(s,name,strands,r,rest,peak=.5,tip=.3,k=.014,push=None,n=1,sub=1,gain=1.):
         """strands: list of point lists (origin..insertion). r: belly radius at rest length. push: (centre, R, radii) kept clear."""
         g=s.n; s.n+=1; Ls=[]; poly=[]
@@ -24,11 +27,12 @@ class Anat(Scene):
             w=np.where(v<peak,v/peak,(1-v)/(1-peak)); prof=rr*(tip+(1-tip)*np.sin(np.pi/2*w)**.9)
             for a in range(12): s.cone(g,p[a],p[a+1],prof[a],prof[a+1],k); s.p[-1][19]=a>0
             poly.append((p,prof))
-        s.mus[g]=dict(name=name,poly=[(np.stack([np.interp(np.linspace(0,12,49),np.arange(13),p[:,j]) for j in range(3)],1),w) for p,w in poly],n=n,c=rest/np.mean(Ls))
+        s.mus[g]=dict(name=name,m=s.limb,poly=[(np.stack([np.interp(np.linspace(0,12,49),np.arange(13),p[:,j]) for j in range(3)],1),w) for p,w in poly],n=n,c=rest/np.mean(Ls))
         return g
     def pad_(s,name,c,R,rad,ax,box=False):
-        g=s.n; s.n+=1; s.box(g,c,R,rad,min(rad)*.92) if box else s.ell(g,c,R,rad); s.mus[g]=dict(name=name,poly=[(np.linspace(c-ax*.06,c+ax*.06,5),np.full(5,rad[0]))],n=5,c=1.)
+        g=s.n; s.n+=1; s.box(g,c,R,rad,min(rad)*.92) if box else s.ell(g,c,R,rad); s.mus[g]=dict(name=name,m=s.limb,poly=[(np.linspace(c-ax*.06,c+ax*.06,5),np.full(5,rad[0]))],n=5,c=1.)
     def torso(s,hip,R,Rc=None):
+        s.limb=0
         Rc=R if Rc is None else Rc; piv=hip+R@A(0,0,.16); ch=piv-Rc@A(0,0,.16); P=lambda *p:hip+R@A(*p); C=lambda *p:ch+Rc@A(*p); s.fr['pelvis']=(hip,R); s.fr['torso']=(ch,Rc)
         M=frame(R[:,2]+Rc[:,2],R[:,1]+Rc[:,1]); g=s.BASE
         s.ell(g,C(0,-.005,.325),Rc,(.134,.094,.185)); s.ell(g,piv,M,(.099,.078,.13),.05); s.ell(g,P(0,-.004,.040),R,(.118,.078,.078),.05); s.ell(g,P(0,.006,-.026),R,(.046,.054,.034),.05)
@@ -46,6 +50,7 @@ class Anat(Scene):
             s.muscle('erector-spinae',[[P(.022*m,-.078,.02),P(.025*m,-.090,.12),C(.026*m,-.097,.22),C(.024*m,-.097,.32)]],.0285,.30,tip=.75,n=6)
             s.muscle('infraspinatus',[[C(.045*m,-.098,.42),C(.10*m,-.094,.43),C(.165*m,-.040,.455)],[C(.055*m,-.100,.375),C(.105*m,-.098,.39),C(.165*m,-.045,.440)]],.019,.13,k=.02,tip=.65,sub=2)
     def arm_body(s,m,i,g,sh,el,wr,u,f,n,pk,pole):
+        s.limb=m
         o,Rc=s.fr['torso']; hip,Rp=s.fr['pelvis']; C=lambda *p:o+Rc@A(p[0]*m,p[1],p[2]); P=lambda *p:hip+Rp@A(p[0]*m,p[1],p[2]); X_,Y_,Z_=Rc.T
         hint=-unit(pole) if pole is not None else Y_
         a=perp(f+hint*.22,u); a=unit(a) if np.linalg.norm(a)>.05 else unit(perp(Y_+Z_*.3,u)); b=np.cross(u,a); b=b if b@(X_*m)>0 or abs(b@X_)<.05 else -b
@@ -72,6 +77,7 @@ class Anat(Scene):
         s.muscle('forearm-flexors',[[el-t*.020+nn*.012,el+f*.075-t*.014+nn*.026,wr-f*.012+nn*.009]],.0250,L,peak=.33,tip=.27,n=6); s.muscle('forearm-flexors',[[el-t*.026,el+f*.08-t*.030+nn*.004,wr-f*.012-t*.010]],.0215,L,peak=.33,tip=.28,n=5)
         s.muscle('forearm-extensors',[[el+t*.010-nn*.014,el+f*.08+t*.008-nn*.028,wr-f*.012-nn*.010]],.0225,L,peak=.33,tip=.28,n=6); s.muscle('forearm-extensors',[[el-t*.012-nn*.018,el+f*.08-t*.016-nn*.024,wr-f*.012-nn*.009-t*.007]],.0205,L,peak=.33,tip=.28,n=5)
     def leg_body(s,m,i,g,h,kn,ankle,u,f,fw,sf,F,S):
+        s.limb=m
         hip,Rp=s.fr['pelvis']; P=lambda *p:hip+Rp@A(p[0]*m,p[1],p[2]); X_=Rp[:,0]*m
         lt=np.cross(fw,u); lt=lt if lt@X_>0 else -lt; ls=np.cross(sf,f); ls=ls if ls@lt>0 else -ls
         s.cone(g,h,kn,.045,.034); s.cone(g,kn,ankle,.032,.028,.03); s.ell(g,kn+(fw+sf)*.0215,frame(u+f if np.linalg.norm(u+f)>.3 else u,fw+sf),(.026,.025,.029),.010)
@@ -141,7 +147,7 @@ def paints(s,cam,active,W,ss,styles):
     for g,q in s.mus.items():
         m=I==g
         if not m.any(): continue
-        a=active.get(q['name'],active.get(q['name']+(':R' if np.mean([l[:,0].mean() for l,_ in q['poly']])>0 else ':L'),0))*(1 if not s.side or np.mean([l[:,0].mean() for l,_ in q['poly']])*s.side>0 else 0); kind[m]=1 if a==1 else 2 if a else 6; p=P[m].astype(np.float32); ds=[]; off=[]
+        a=active.get(q['name'],active.get(q['name']+(':R' if s.side_of(q)>0 else ':L'),0))*(1 if not s.side or s.side_of(q)==s.side else 0); kind[m]=1 if a==1 else 2 if a else 6; p=P[m].astype(np.float32); ds=[]; off=[]
         if a: boost[m]=1+.22*np.clip(q['c']-1,-.6,.5)   # a shortened muscle glows a little
         for pl,_ in q['poly']:
             d2=((p[:,None]-pl[None].astype(np.float32))**2).sum(-1); j=d2.argmin(1); ar=np.arange(len(p)); ds.append(np.sqrt(d2[ar,j])); off.append(pl[j])
