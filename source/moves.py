@@ -2,6 +2,7 @@
 """The two exercises. t: 0 = start (arms/legs straight), 1 = bottom. Technique rules are solved, not drawn."""
 from figure import *
 from scipy.optimize import brentq
+from sculpt import WOMAN
 ALL=[]; ARM=UPPER+FORE
 def ex(id,down=1.9,low=.25,up=1.2,high=.5,frames=40,keys=(0,1),timeline=None,cyclic=False):
     def d(f):
@@ -188,7 +189,7 @@ def dip(t):
 def cablelat(t):
     s=Scene(); stand(s,.12,12,.0,2); a0=A(-.30,.30,-.86); a1=A(.985,.16,-.03); sh=s.sho(1); mid=A(.42,.50,-.76)
     d=slerp(slerp(a0,mid,t),slerp(mid,a1,t),t); h=sh+d*mix(.585,.612,t); pal=slerp(A(.25,-1,-.05),A(0,.02,-1),t)
-    ax=unit(np.cross(d,pal)); s.arm(1,h,A(.35,-.55,.25),pal,bar=ax); s.arm(-1,s.sho(-1)+A(-.045,.10,-.50),A(-1,-.75,-.1),A(1,-.1,-.1),flat=A(.35,.75,-.55))
+    ax=unit(np.cross(d,pal)); s.arm(1,h,A(.35,-.55,.25),pal,bar=ax); s.arm(-1,s.sho(-1)+A(-.045+WOMAN*.036,.10,-.50),A(-1,-.75,-.1),A(1,-.1,-.1),flat=A(.35,.75,-.55))
     p=column(s,A(-.98,.16,0),X,.05+.55*t,1,False); g=unit(p-h); s.cyl(90,h-ax*.055,h+ax*.055,.0145); q=h+g*.115; s.cone(91,h-ax*.055,q,.006,.006); s.cone(92,h+ax*.055,q,.006,.006); s.line(93,q,p)
     s.side=1; s.head(); s.folds(); return s,cam(12,6,(-.18,0,1.04),2.38)
 
@@ -260,7 +261,7 @@ def hipthrust(t):
 @ex('side-plank',timeline=[[0,0],[1.6,1],[3.2,0]],frames=12,keys=(0,))
 def sideplank(t):
     s=Scene(); a=np.radians(15.5+.5*t); zc=A(np.cos(a),0,np.sin(a)); xr=A(np.sin(a),0,-np.cos(a)); R=np.stack([xr,Y,zc],1); elz=.045; sh=A(.0,0,elz+UPPER+.003); o=sh-R@SHO; s.torso(o,R)
-    for m in(1,-1): h=o+R@A(.088*m,0,0); s.leg(m,h-zc*.852+xr*(.034-m*.044),Y,Y,up=zc)
+    for m in(1,-1): h=o+R@A(.088*m+WOMAN*(m<0)*.014,0,0); s.leg(m,o+R@A(.088*m,0,0)-zc*.852+xr*(.034-m*.044+WOMAN*(m<0)*.006),Y,Y,up=zc)
     s.arm(1,sh+A(-.150,.294,-UPPER-.012),-Y-Z,-Z,flat=A(-.35,.94,0),el=sh-Z*UPPER+Y*.0); q=o+R@A(-.155,.045,.10); s.arm(-1,q,R@A(-1,-.35,.1),R@A(1,-.2,0),flat=R@A(.35,.55,-.75))
     s.box(40,A(-.55,.12,.007),np.eye(3),A(1.0,.36,.007),.004); s.head(.0); s.folds(); return s,cam(8,13,(-.53,.05,.45),2.45)
 
