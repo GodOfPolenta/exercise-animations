@@ -9,7 +9,8 @@ disegnare la tua attrezzatura.
 
 Il gruppo mostra l'attrezzatura di una palestra in casa: rack, panca regolabile, bilanciere,
 manubri, lat machine con puleggia bassa, jammer arms, landmine, stazione per dip, anelli, vogatore, tapis
-roulant. È nato per [liftTracker](https://github.com/GodOfPolenta/liftTracker), un diario di
+roulant. Ci sono anche le macchine delle palestre: leg press, chest e shoulder press, rematori, leg
+extension e leg curl, abductor e adductor, pec deck, hack squat, calf. È nato per [liftTracker](https://github.com/GodOfPolenta/liftTracker), un diario di
 allenamento da installare sul proprio server, e funziona in qualsiasi altro progetto. Se ti
 serve un altro esercizio o un'altra macchina, apri una issue.
 
@@ -18,6 +19,7 @@ serve un altro esercizio o un'altra macchina, apri una issue.
 - `animations/index.json`: nomi, lato da mostrare per primo, attrezzi e muscoli di ogni esercizio.
 - `icons/`: un'immagine ferma per esercizio, 384 px.
 - `figure/`: la figura in piedi per una mappa dei muscoli, in 3D e disegnata.
+- `docs/quality.md`: stile, limiti e revisioni che ogni animazione deve superare (in inglese).
 - `source/`: gli script ([come si usano](source/README.md), in inglese).
 
 Per cambiare un esercizio: modifica il movimento in `source/`, lancia

@@ -1816,5 +1816,360 @@
     "names": [
       "ponte glutei"
     ]
+  },
+  "leg-press-45": {
+    "name_en": "45-degree leg press",
+    "name_it": "Leg press a 45 gradi",
+    "main": "front",
+    "equipment": [
+      "machine",
+      "weight-plate"
+    ],
+    "prime": [
+      "gluteus-maximus",
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "helper": [
+      "adductors",
+      "biceps-femoris",
+      "semitendinosus"
+    ],
+    "free_exercise_db": [
+      "Leg_Press"
+    ],
+    "names": [
+      "leg press 45",
+      "leg press a 45 gradi",
+      "45 degree leg press"
+    ],
+    "gear": "gym"
+  },
+  "machine-chest-press": {
+    "name_en": "Machine chest press",
+    "name_it": "Chest press alla macchina",
+    "main": "front",
+    "equipment": [
+      "machine"
+    ],
+    "prime": [
+      "pectoralis"
+    ],
+    "helper": [
+      "deltoid-ant",
+      "triceps"
+    ],
+    "free_exercise_db": [
+      "Machine_Bench_Press",
+      "Leverage_Chest_Press"
+    ],
+    "names": [
+      "chest press alla macchina",
+      "machine chest press"
+    ],
+    "gear": "gym"
+  },
+  "machine-shoulder-press": {
+    "name_en": "Machine shoulder press",
+    "name_it": "Shoulder press alla macchina",
+    "main": "front",
+    "equipment": [
+      "machine"
+    ],
+    "prime": [
+      "deltoid-ant",
+      "deltoid-lat"
+    ],
+    "helper": [
+      "serratus",
+      "trapezius",
+      "triceps"
+    ],
+    "free_exercise_db": [
+      "Machine_Shoulder_Military_Press",
+      "Leverage_Shoulder_Press"
+    ],
+    "names": [
+      "shoulder press alla macchina",
+      "machine shoulder press"
+    ],
+    "gear": "gym"
+  },
+  "cable-row-bench": {
+    "name_en": "Seated cable row on the bench",
+    "name_it": "Pulley basso sulla panca",
+    "main": "back",
+    "equipment": [
+      "machine",
+      "cable"
+    ],
+    "prime": [
+      "latissimus",
+      "trapezius"
+    ],
+    "helper": [
+      "biceps",
+      "brachialis",
+      "deltoid-post",
+      "erector-spinae",
+      "teres-major"
+    ],
+    "free_exercise_db": [
+      "Seated_Cable_Rows"
+    ],
+    "names": [
+      "pulley basso"
+    ],
+    "gear": "gym"
+  },
+  "machine-row": {
+    "name_en": "Chest-supported machine row",
+    "name_it": "Rematore alla macchina con petto appoggiato",
+    "main": "back",
+    "equipment": [
+      "machine"
+    ],
+    "prime": [
+      "latissimus",
+      "trapezius"
+    ],
+    "helper": [
+      "biceps",
+      "brachialis",
+      "deltoid-post",
+      "infraspinatus",
+      "teres-major"
+    ],
+    "free_exercise_db": [
+      "Leverage_Iso_Row"
+    ],
+    "names": [
+      "rematore alla macchina",
+      "machine row"
+    ],
+    "gear": "gym"
+  },
+  "machine-leg-extension": {
+    "name_en": "Machine leg extension",
+    "name_it": "Leg extension alla macchina",
+    "main": "front",
+    "equipment": [
+      "machine"
+    ],
+    "prime": [
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "helper": [],
+    "free_exercise_db": [
+      "Leg_Extensions"
+    ],
+    "names": [
+      "leg extension alla macchina"
+    ],
+    "gear": "gym"
+  },
+  "seated-leg-curl": {
+    "name_en": "Seated leg curl",
+    "name_it": "Leg curl da seduto",
+    "main": "front",
+    "equipment": [
+      "machine"
+    ],
+    "prime": [
+      "biceps-femoris",
+      "semitendinosus"
+    ],
+    "helper": [
+      "gastrocnemius"
+    ],
+    "free_exercise_db": [
+      "Seated_Leg_Curl"
+    ],
+    "names": [
+      "leg curl da seduto",
+      "leg curl seduto",
+      "seated leg curl"
+    ]
+  },
+  "machine-lying-leg-curl": {
+    "name_en": "Machine lying leg curl",
+    "name_it": "Leg curl sdraiato alla macchina",
+    "main": "back",
+    "equipment": [
+      "machine"
+    ],
+    "prime": [
+      "biceps-femoris",
+      "semitendinosus"
+    ],
+    "helper": [
+      "gastrocnemius"
+    ],
+    "free_exercise_db": [
+      "Lying_Leg_Curls"
+    ],
+    "names": [
+      "leg curl sdraiato alla macchina"
+    ],
+    "gear": "gym"
+  },
+  "hip-abduction-machine": {
+    "name_en": "Hip abduction machine",
+    "name_it": "Abductor",
+    "main": "front",
+    "equipment": [
+      "machine"
+    ],
+    "prime": [
+      "gluteus-medius",
+      "tensor-fasciae"
+    ],
+    "helper": [
+      "gluteus-maximus"
+    ],
+    "free_exercise_db": [
+      "Thigh_Abductor"
+    ],
+    "names": [
+      "abductor",
+      "abductor machine",
+      "hip abduction machine"
+    ]
+  },
+  "hip-adduction-machine": {
+    "name_en": "Hip adduction machine",
+    "name_it": "Adductor",
+    "main": "front",
+    "equipment": [
+      "machine"
+    ],
+    "prime": [
+      "adductors"
+    ],
+    "helper": [],
+    "free_exercise_db": [
+      "Thigh_Adductor"
+    ],
+    "names": [
+      "adductor",
+      "adductor machine",
+      "hip adduction machine"
+    ]
+  },
+  "pec-deck-fly": {
+    "name_en": "Pec deck fly",
+    "name_it": "Pec deck",
+    "main": "front",
+    "equipment": [
+      "machine"
+    ],
+    "prime": [
+      "pectoralis"
+    ],
+    "helper": [
+      "deltoid-ant"
+    ],
+    "free_exercise_db": [
+      "Butterfly"
+    ],
+    "names": [
+      "pec deck",
+      "pectoral machine",
+      "croci alla macchina"
+    ]
+  },
+  "reverse-pec-deck": {
+    "name_en": "Reverse pec deck",
+    "name_it": "Croci inverse alla pec deck",
+    "main": "back",
+    "equipment": [
+      "machine"
+    ],
+    "prime": [
+      "deltoid-post"
+    ],
+    "helper": [
+      "infraspinatus",
+      "trapezius"
+    ],
+    "free_exercise_db": [
+      "Reverse_Machine_Flyes"
+    ],
+    "names": [
+      "reverse pec deck",
+      "croci inverse alla pec deck",
+      "croci inverse alla macchina"
+    ]
+  },
+  "hack-squat": {
+    "name_en": "Hack squat",
+    "name_it": "Hack squat",
+    "main": "front",
+    "equipment": [
+      "machine",
+      "weight-plate"
+    ],
+    "prime": [
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "helper": [
+      "adductors",
+      "gluteus-maximus"
+    ],
+    "free_exercise_db": [
+      "Hack_Squat"
+    ],
+    "names": [
+      "hack squat",
+      "hack squat alla macchina"
+    ]
+  },
+  "standing-calf-machine": {
+    "name_en": "Standing calf raise on the machine",
+    "name_it": "Calf in piedi alla macchina",
+    "main": "back",
+    "equipment": [
+      "machine"
+    ],
+    "prime": [
+      "gastrocnemius",
+      "soleus"
+    ],
+    "helper": [],
+    "free_exercise_db": [
+      "Standing_Calf_Raises"
+    ],
+    "names": [
+      "calf in piedi alla macchina",
+      "standing calf machine"
+    ]
+  },
+  "seated-calf-raise": {
+    "name_en": "Seated calf raise",
+    "name_it": "Calf da seduto",
+    "main": "front",
+    "equipment": [
+      "machine",
+      "weight-plate"
+    ],
+    "prime": [
+      "soleus"
+    ],
+    "helper": [
+      "gastrocnemius"
+    ],
+    "free_exercise_db": [
+      "Seated_Calf_Raise"
+    ],
+    "names": [
+      "calf da seduto",
+      "calf seduto",
+      "seated calf raise"
+    ]
   }
 }

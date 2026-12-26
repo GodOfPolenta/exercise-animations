@@ -1,6 +1,6 @@
 # Making the animations
 
-Everything is computed: `moves.py`, `more.py`, `common.py`, `rings.py` and `assisted.py` describe each exercise as joint positions
+Everything is computed: `moves.py`, `more.py`, `common.py`, `rings.py`, `assisted.py` and `machines.py` describe each exercise as joint positions
 over time, Blender renders the 3D style and a small ray tracer draws the other one.
 
 ## Set up (Windows, nothing installed yet)
@@ -38,7 +38,7 @@ Each exercise is a function of `t`, 0 at the start and 1 at the end, that places
 hands, feet and equipment; the elbows and knees are solved. `figure.py` has the building
 blocks and `gear.py` the machines, in metres, so your own bench or rack is a few numbers.
 
-1. Edit the exercise in `moves.py`, `more.py`, `common.py`, `rings.py` or `assisted.py`. `fixes.py`, `fixes2.py` and `fixes3.py`
+1. Edit the exercise in `moves.py`, `more.py`, `common.py`, `rings.py`, `assisted.py` or `machines.py`. `fixes.py` to `fixes4.py`
    correct some of them afterwards, in that order: look there too. `views.py` holds the
    muscles and the two cameras.
 2. Run these from `source/` with the short name of the exercise (the name of its function).
@@ -50,7 +50,16 @@ blocks and `gear.py` the machines, in metres, so your own bench or rack is a few
    python smooth.py squat    prints the jumps in speed: under 5 mm is good
    python fit.py squat       camera windows, so nothing leaves the frame
    ```
-3. Look at a trial before rendering everything: `python prev.py trial squat:0`, then
+3. Look closely, before any render: `review.py` makes sheets and close-ups and measures joints and pads.
+
+   ```
+   python review.py sheet sheet.png squat               four moments, both views
+   python review.py close hands.png squat:0:90:0:hands:.9
+   python review.py angles squat                        joints, tempo, muscles
+   python review.py pads hack                           mm between skin and pads
+   ```
+   [docs/quality.md](../docs/quality.md) says what to look for and who has to review it.
+4. Look at a trial before rendering everything: `python prev.py trial squat:0`, then
    `python pv.py trial trial.mp4 squat:0` (0 is the front, 1 the back; needs ffmpeg).
 
 `clock.py` decides which moments are drawn. The soft start and stop are already in the
