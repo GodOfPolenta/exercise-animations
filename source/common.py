@@ -3,6 +3,7 @@
 from scipy.interpolate import PchipInterpolator as curve
 from scipy.optimize import brentq
 from more import *
+from sculpt import WOMAN
 UPW=dict(down=1.2,low=.35,up=1.9,high=.35)   # the effort comes first, the way back is slower
 ARM_=.6225   # shoulder to grip with a straight, not locked, arm
 
@@ -83,8 +84,8 @@ def dbbench(t):
     s=S(); top=.45; hip=A(0,0,top+.112); s.torso(hip,lying()); s.bench(top,-.80,.10); q=1-(t*t*(3-2*t)*.5+t*.5)
     q=1-q
     for m in(-1,1):
-        toe=unit(A(m*.42,1,0)); s.leg(m,A(m*.30,.40,.09),toe,A(m*.25,.6,1)); d=slerp(A(m*.10,.03,1),slerp(A(m*.62,.36,.40),A(m*.72,.50,-.42),q),q)
-        e=s.sho(m)+unit(d)*UPPER; h=e+unit(A(-m*.10*np.sin(np.pi*q)-m*.03,.0,1))*(ARM_-UPPER); s.arm(m,h,A(m*.7,.4,-1),Y,el=e); s.dumbbell(110+5*(m>0),h,X)
+        toe=unit(A(m*.42,1,0)); s.leg(m,A(m*.30,.40,.09),toe,A(m*.25,.6,1)); d=slerp(A(m*(.20 if WOMAN else .10),.03,1),slerp(A(m*.62,.36,.40),A(m*.72,.50,-.42),q),q)
+        e=s.sho(m)+unit(d)*UPPER; h=e+unit(A(-m*.10*np.sin(np.pi*q)-m*(.0 if WOMAN else .03),.0,1))*(ARM_-UPPER); s.arm(m,h,A(m*.7,.4,-1),Y,el=e); s.dumbbell(110+5*(m>0),h,X)
     s.head(-.20,back=.004); s.folds(); return s,None
 
 @add('shrug','dumbbell-shrug','Scrollate con manubri',M(['trapezius'],[FA]),(-30,8,(0,0,.9),1.95),(-150,10,(0,0,.9),1.95),down=.9,up=1.4,low=.5,high=.35)

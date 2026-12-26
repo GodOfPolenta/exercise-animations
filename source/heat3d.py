@@ -28,7 +28,7 @@ C=np.concatenate([D,none[:,None],look.shF[:,None]],1); C=np.pad(C,((0,0),(0,-C.s
 for k in range(C.shape[1]): me.attributes.new(f'd{k}','FLOAT','POINT').data.foreach_set('value',C[z.pm,k].astype(np.float32))
 me.materials.clear(); me.materials.append(mt); s=z.s; s.cycles.samples=1; s.cycles.use_denoising=False; s.cycles.pixel_filter_type='BOX'; s.cycles.filter_width=.01; q=s.render.image_settings; q.file_format='OPEN_EXR'; q.color_depth='32'; q.color_mode='RGBA'
 for g in s.collection.objects:
-    if g.type=='MESH' and g is not z.f: g.hide_render=True
+    if g is not z.f and g.type not in('CAMERA','LIGHT'): g.hide_render=True
 F={}
 for i,w in enumerate('fb'):
     X=[]

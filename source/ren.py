@@ -65,9 +65,9 @@ class Studio:
         z.s=scene(W,samples); z.b=Body(); z.o=mesh(z.s,z.b.V0,z.b.G['body'],sub=2); z.used=np.unique(z.b.F); z.mat=z.o.data.materials[0]; z.shader(); z.o.hide_render=True; z.match()
         ef=z.b.G['helper-l-eye']+z.b.G['helper-r-eye']; z.e=mesh(z.s,z.b.V,ef,'e',(.75,.75,.75)); z.eu=np.unique(np.array(ef)); z.egg=egg() if FACE=='dummy' else None; z.e.hide_render=FACE=='dummy'; z.e=mesh(z.s,z.egg[0],[list(f) for f in z.egg[1]],'egg',(.43,.43,.44)) if z.egg else z.e; z.gear=[]; z.f=None; z.lash=0.; Man.bend0=0.; z.ref=look.lengths(moves.curl21(0.)[0])
         if z.egg: return
-        z.bun=None
         if WOMAN:
-            import hair; from scipy.spatial import cKDTree as K_; i_=K_(look.R['PV']).query(look.BUN)[1]; V_,F_=hair.bun(look.P0[i_],look.P0[i_]-A(0,look.P0[i_][1]+.050,look.P0[i_][2]-.09)); z.bun=(V_,mesh(z.s,V_,[list(f) for f in F_],'bun',z.HAIR))
+            import strands as T_,hair; f_=look.HF; P_,N_=look.P0,look.R['N']; B_=look.BUNP; c_=lambda n,q,r,t,col=z.HAIR,**k:z.str.append(T_.curves(n,q,r,t,col,**k)); z.str=[]; t1=1-.35*np.linspace(0,1,14)**4
+            c_('scalp',T_.scalp(P_,N_,f_,B_,style='part'),.00034,t1); c_('bun_',T_.knot(B_,B_-A(0,.030,.850)),.00036,np.ones(16)); c_('baby',T_.baby(P_,N_,f_),.00013,1-np.linspace(0,1,6)*.8); c_('brow_',T_.brows(P_,N_,look.BRW),.00014,1-np.linspace(0,1,5)*.8,(.050,.046,.043)); L_=T_.lashes(z.b.V,z.b.G); c_('lash_',L_,.00016,1-np.linspace(0,1,6)*.85,(.006,.006,.006))
         import eyes; eyes.material(z.e,z.b.V,z.b.J,z.eu,z.b.G); z.o.data.vertices.foreach_set('co',z.b.V[z.used].astype(np.float32).ravel()); z.o.data.update(); me=bpy.data.meshes.new_from_object(z.o.evaluated_get(bpy.context.evaluated_depsgraph_get())); Q=np.empty(len(me.vertices)*3,np.float32); me.vertices.foreach_get('co',Q); bpy.data.meshes.remove(me); z.lash=np.empty(len(z.pm)); z.lash[z.pm]=eyes.lash(Q.reshape(-1,3).astype(float),z.b.V,z.b.G)   # in rest.npz order
     def edges(z,me): e=np.empty(len(me.edges)*2,np.int32); me.edges.foreach_get('vertices',e); return e
     def match(z):
@@ -76,7 +76,7 @@ class Studio:
         me=bpy.data.meshes.new_from_object(z.o.evaluated_get(bpy.context.evaluated_depsgraph_get())); P=np.empty(len(me.vertices)*3,np.float32); me.vertices.foreach_get('co',P); d,z.pm=cKDTree(look.P0).query(P.reshape(-1,3)); u=len(np.unique(z.pm)); z.ed=z.edges(me); bpy.data.meshes.remove(me); assert u==len(look.P0)==len(z.pm) and d.max()<1e-4,(u,d.max())
     TEND=(.86,.83,.77); SKIN=(.56,.56,.57); RED=(.74,.060,.018); PINK=(.80,.27,.15); BLACK=(.016,.016,.018); HAIR=(.024,.022,.021) if WOMAN else (.055,.052,.050)
     def shader(z):
-        nt=z.mat.node_tree; N=nt.nodes; L=nt.links.new; bs=N['Principled BSDF']; bs.inputs['Roughness'].default_value=.5
+        nt=z.mat.node_tree; N=nt.nodes; L=nt.links.new; bs=N['Principled BSDF']; bs.inputs['Roughness'].default_value=.6 if WOMAN else .5
         def at(k): a=N.new('ShaderNodeAttribute'); a.attribute_name=k; return a.outputs['Fac']
         def edge(k,w,o=0.): m=N.new('ShaderNodeMapRange'); L(at(k),m.inputs['Value']); m.inputs['From Min'].default_value=o-w; m.inputs['From Max'].default_value=o+w; return m.outputs[0]
         def mix(f,a,b,mode='MIX',k=1.):
@@ -94,7 +94,9 @@ class Studio:
         mx=N.new('ShaderNodeMath'); mx.operation='MAXIMUM'; L(pc,mx.inputs[0]); L(hc,mx.inputs[1]); on=N.new('ShaderNodeMath'); on.operation='SUBTRACT'; on.inputs[0].default_value=1.; L(mx.outputs[0],on.inputs[1]); so=N.new('ShaderNodeMath'); so.operation='MULTIPLY'; L(sh,so.inputs[0]); L(on.outputs[0],so.inputs[1]); dk=mix(mx.outputs[0],z.BLACK,c,k=.30 if WOMAN else .86); c=mix(sh,c,dk); c=mix(at('hair'),c,z.HAIR); L(c,bs.inputs['Base Color'])
     def frame(z,n,t,view,out,active=None,cams=None):
         s=scene_at(n,t); V=z.b.pose(s); z.o.data.vertices.foreach_set('co',V[z.used].astype(np.float32).ravel()); z.o.data.update(); z.e.data.vertices.foreach_set('co',(z.egg[0]@z.b.headX[0].T+z.b.headX[1] if z.egg else V[z.eu]).astype(np.float32).ravel()); z.e.data.update()
-        if getattr(z,'bun',None): z.bun[1].data.vertices.foreach_set('co',(z.bun[0]@z.b.headX[0].T+z.b.headX[1]).astype(np.float32).ravel()); z.bun[1].data.update()
+        if WOMAN:
+            import hair
+            for o_ in z.str: hair.follow(o_,*z.b.headX[:2])
         z.o.hide_viewport=False; me=bpy.data.meshes.new_from_object(z.o.evaluated_get(bpy.context.evaluated_depsgraph_get())); k=len(me.vertices); assert np.array_equal(z.edges(me),z.ed),'vertex order changed'; P=np.empty(k*3,np.float32); N=P.copy(); me.vertices.foreach_get('co',P); me.vertex_normals.foreach_get('vector',N); me.vertices.foreach_set('co',P+N*np.repeat((look.relief+look.swell(s,z.ref))[z.pm],3).astype(np.float32)+(look.push@z.b.headX[0].T)[z.pm].ravel().astype(np.float32))
         p,h=look.fields(VW[n][0] if active is None else active)
         for nm,v in(('prime',p),('helper',h),('shorts',look.shF),('hair',look.haS),('cfade',1-look.distal),('glute',look.glute*(look.S[:,look.GLm].min(1)<.012)),('tendon',look.tendon),('shade',look.shade()*(1-.90*z.lash)),('fine',look.fine*look.pres)): me.attributes.new(nm,'FLOAT','POINT').data.foreach_set('value',np.asarray(v)[z.pm].astype(np.float32))
