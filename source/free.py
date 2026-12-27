@@ -100,10 +100,10 @@ def stepup(t):
     for i,m in enumerate((-1,1)): h=s.sho(m)+A(m*(.114+(.022 if WOMAN and m<0 else 0)*np.sin(np.pi*t)**2),.015,-.609); s.arm(m,h,A(0,-1,0),-X*m,bar=Y); s.dumbbell(110+5*i,h,Y)
     s.box(42,A(0,.045,BOX-.02),np.eye(3),A(.30,.235,.020),.006); s.box(41,A(0,.045,(BOX-.04)/2),np.eye(3),A(.27,.205,(BOX-.04)/2),.004); s.head(np.radians(lean)*.4); s.folds(); return s,None
 
-def kettlebell(s,h,u,ax,g=90,r=.098):
+def kettlebell(s,h,u,ax,g=90,r=.098,neck=.050):
     """h: middle of the handle, u: from the handle to the ball, ax: along the handle."""
-    c=h+u*(.050+r); s.ell(g,c,np.stack([ax,np.cross(u,ax),u],1),A(r,r,r*.97)); Q=[(-.066,.108),(-.086,.060),(-.088,.030),(-.080,.009),(-.062,0),(.062,0),(.080,.009),(.088,.030),(.086,.060),(.066,.108)]; P=[h+ax*x+u*y for x,y in Q]; [s.cone(g+1,a,b,.0155,.0155) for a,b in zip(P,P[1:])]; [s.ell(g+1,q,np.eye(3),(.0158,)*3) for q in P[1:-1]]
-_kl=curve([0,.18,.45,.70,1],[52,47,22,2,-3]); _ka=curve([0,.18,.45,.70,1],[-47,-37,4,42,80]); _kh=curve([0,.18,.45,.70,1],[-.285,-.255,-.115,-.010,.010]); _kc=curve([0,.18,.45,.70,1],[.735,.752,.815,.850,.855])
+    c=h+u*(neck+r); s.ell(g,c,np.stack([ax,np.cross(u,ax),u],1),A(r,r,r*.97)); Q=[(-.066,.108),(-.086,.060),(-.088,.030),(-.080,.009),(-.062,0),(.062,0),(.080,.009),(.088,.030),(.086,.060),(.066,.108)]; P=[h+ax*x+u*y for x,y in Q]; [s.cone(g+1,a,b,.0155,.0155) for a,b in zip(P,P[1:])]; [s.ell(g+1,q,np.eye(3),(.0158,)*3) for q in P[1:-1]]
+_kl=curve([0,.18,.45,.70,1],[60,54,31,5,-3]); _ka=curve([0,.18,.45,.70,1],[-24,-17,9,42,80]); _kh=curve([0,.18,.45,.70,1],[-.310,-.275,-.115,-.010,.010]); _kc=curve([0,.18,.45,.70,1],[.735,.752,.815,.850,.855])
 @add('kbswing','kettlebell-swing','Swing con kettlebell',M([GL,HAM],[ES,QUAD,'deltoid-ant',FA]),(-60,7,(0,.1,.95),2.4),(-128,9,(0,.1,.95),2.4),timeline=[[0,0],[.90,1],[1.85,0]])
 def kbswing(t):
     """A hinge, not a squat: the hips go back and snap forward, and that throws the weight up to the chest; the arms are only a rope."""

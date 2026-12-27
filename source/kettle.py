@@ -5,10 +5,10 @@ from free import _ka
 from scipy.spatial.transform import Rotation,Slerp
 def rolled(s,m,h,pole,n,f,ax=None,lie=1.,g=90,el=None):
     """One hand on the handle: the ball hangs along the fingers (lie=0) or lies on the back of the forearm (1), as after a clean."""
-    n=unit(n-f*(n@f)); ax=unit(np.cross(n,f)) if ax is None else ax; a=np.radians(112*lie); u=f*np.cos(a)-n*np.sin(a); s.arm(m,h,pole,n,bar=ax,el=el); kettlebell(s,h,unit(u),ax,g); return u
+    n=unit(n-f*(n@f)); ax=unit(np.cross(n,f)) if ax is None else ax; a=np.radians(112*lie); u=f*np.cos(a)-n*np.sin(a); s.arm(m,h,pole,n,bar=ax,el=el); kettlebell(s,h,unit(u),ax,g,r=.092,neck=.056); return u
 def hangs(s,m,out=.12,fwd=.06): s.relaxed=True; w=unit(A(m*out,fwd,-1)); s.arm(m,s.sho(m)+w*.595,A(m*.4,-1,0),unit(A(-m*1,.15,-.1)),flat=w)
 
-_dl=curve([0,.25,.5,.75,1],[66,60,43,19,-1]); _dd=curve([0,.4,1],[.030,.010,-.150]); _db=curve([0,.45,1],[.005,.040,.170]); _dr=curve([0,.25,.5,1],[0,.36,.68,1])
+_dl=curve([0,.25,.5,.75,1],[66,60,43,19,-1]); _dd=curve([0,.4,1],[.030,.010,-.150]); _db=curve([0,.45,1],[.005,.040,.182]); _dr=curve([0,.25,.5,1],[0,.36,.68,1])
 def _kbz(t,q): R=upright(float(_dl(t))); c=R@A(0,0,.462); hy=float(_db(t)+_dd(t))-c[1]; hz=.09+np.sqrt(q*q-(hy+.055)**2-(.18-.088)**2); return A(0,hy,hz),R,hz+c[2]-np.sqrt(ARM_**2-float(_dd(t))**2-.150**2)
 _dlow=brentq(lambda q:_kbz(0,q)[2]-.244,.45,.82)
 @add('kbdeadlift','kettlebell-deadlift','Stacco con kettlebell',M([GL,HAM],[QUAD,'adductors',ES,'trapezius',FA]),(-50,8,(0,0,.86),2.1),(-130,10,(0,0,.86),2.1),**UPW)
@@ -21,38 +21,39 @@ def kbdeadlift(t):
 @add('kbgoblet','kettlebell-goblet-squat','Goblet squat con kettlebell',M([QUAD,GL],['adductors',HAM,ES,'deltoid-ant']),(-38,8,(0,0,.8),1.9),(-142,8,(0,0,.8),1.9))
 def kbgoblet(t):
     """The kettlebell is held by the sides of its handle, close to the chest; the elbows go down between the knees."""
-    s=S(); lean=mix(2,21,t); hip=A(0,mix(.0,-.235,t),mix(.935,.43,t)); R=upright(lean); s.torso(hip,R); o=np.radians(27); u=-R[:,2]; h=hip+R@A(0,.228,.455)
-    for m in(-1,1): toe=A(m*np.sin(o),np.cos(o),0); s.leg(m,A(m*.185,-.055,.09),toe,toe+Z*.02); g=h+X*m*.084+u*.045; s.arm(m,g,R@A(m*.3,.1,-1),unit(-X*m-R[:,1]*.25),bar=R@unit(A(m*.10,-.38,1)),el=ik(s.sho(m),g,UPPER,FORE,R@A(m*.45,-.05,-1)))
+    s=S(); lean=mix(2,21,t); hip=A(0,mix(.0,-.245,t),mix(.935,.40,t)); R=upright(lean); s.torso(hip,R); o=np.radians(27); u=-R[:,2]; h=hip+R@A(0,.228,.455)
+    for m in(-1,1): toe=A(m*np.sin(o),np.cos(o),0); s.leg(m,A(m*.185,-.055,.09),toe,toe+Z*.02); g=h+X*m*.084+u*.045; s.arm(m,g,R@A(m*.3,.1,-1),unit(-X*m-R[:,1]*.25),bar=R@unit(A(m*.10,-.38,1)),el=ik(s.sho(m),g,UPPER,FORE,R@A(m*mix(.35,.05,t),-.05,-1)))
     kettlebell(s,h,u,X); s.head(np.radians(lean)*.5); s.folds(crunch=t); return s,None
 
 @add('kbrow','kettlebell-row','Rematore con kettlebell a un braccio',{'latissimus:R':1,'trapezius:R':1,'teres-major:R':.5,'deltoid-post:R':.5,'infraspinatus:R':.5,'biceps:R':.5,'brachialis:R':.5},(46,10,(0,0,.75),2.1),(118,16,(0,0,.75),2.1),down=1.1,up=1.8,low=.35,high=.35)
 def kbrow(t):
     """Split stance, the left hand leans on the front thigh; back long and still, the right elbow travels towards the hip."""
-    s=S(); R=upright(57); hip=A(.02,-.235,.800); s.torso(hip,R); toe=unit(A(.05,1,0)); s.leg(-1,A(-.09,.150,.09),unit(A(-.08,1,0)),A(-.10,1,0)); p=np.radians(24); s.leg(1,A(.13,-.520,.128),A(.10,np.cos(p),-np.sin(p)),A(.12,1,0),up=A(0,np.sin(p),np.cos(p)))
-    h0,k=s.fr['leg0'][:2]; u=unit(k-h0); up=unit(Z-u*(Z@u)); s.arm(-1,mix(h0,k,.74)+up*.094,A(-1,-.5,.1),-up,flat=unit(u-X*.10)); sr=s.sho(1); h=mix(sr+A(.010,.0,-ARM_),hip+R@A(.258,.070,.175),t)+Y*.025*np.sin(np.pi*t)
-    s.arm(1,h,R@A(.16,-1,-.25),-X,bar=Y); kettlebell(s,h,-Z,Y); s.head(.30); s.folds(); return s,None
+    s=S(); R=upright(57); hip=A(.02,-.235,.800); s.torso(hip,R); toe=unit(A(.05,1,0)); s.leg(-1,A(-.09,.150,.09),unit(A(-.08,1,0)),A(-.10,1,0)); p=np.radians(24); s.leg(1,A(.19,-.520,.138),A(.10,np.cos(p),-np.sin(p)),A(.12,1,0),up=A(0,np.sin(p),np.cos(p)))
+    h0,k=s.fr['leg0'][:2]; u=unit(k-h0); up=unit(Z-u*(Z@u)); s.arm(-1,mix(h0,k,.74)+up*.126,A(-1,-.5,.1),-up,flat=unit(u+X*.26)); sr=s.sho(1); h=mix(sr+A(.010,.0,-ARM_),hip+R@A(.245,.150,.175),t)+Y*.025*np.sin(np.pi*t)
+    s.arm(1,h,R@A(-.30,-1,-.25),-X,bar=Y); kettlebell(s,h,-Z,Y); s.head(.30); s.folds(); return s,None
 
-RACK=A(-.055,.195,.030); UPP=A(.035,.030,.622)
-@add('kbpress','kettlebell-press','Lento avanti con kettlebell a un braccio',{'deltoid-ant:R':1,'deltoid-lat:R':1,'triceps:R':.5,'trapezius:R':.5,'serratus:R':.5,'obliques:L':.5},(-20,7,(0,0,1.1),2.4),(-158,9,(0,0,1.1),2.4),down=1.3,low=.4,up=2.0,high=.4)
+RACK=A(-.035,.190,.030); UPP=A(.035,.030,.622)
+@add('kbpress','kettlebell-press','Lento avanti con kettlebell a un braccio',{'deltoid-ant:R':1,'deltoid-lat:R':1,'triceps:R':.5,'trapezius:R':.5,'serratus:R':.5,'obliques:L':.5},(24,7,(0,0,1.1),2.4),(-158,9,(0,0,1.1),2.4),down=1.3,low=.4,up=2.0,high=.4)
 def kbpress(t):
     """From the rack, elbow against the ribs, straight up; the ball stays on the back of the forearm and the trunk does not lean away."""
     s=S(); stand(s,.14,12,.0,1); sh=s.sho(1); h=sh+mix(RACK,UPP,t)+A(.075,.015,0)*np.sin(np.pi*t); pole=slerp(A(.10,.25,-1),A(1,.35,-.2),t); el=ik(sh,h,UPPER,FORE,unit(pole)); f=unit(h-el); f=unit(mix(f,f*A(.3,.3,1),.5))
     rolled(s,1,h,pole,slerp(unit(A(-1,.10,0)),unit(A(-.45,1,0)),t),f); hangs(s,-1); s.head(.02,back=.012*np.sin(np.pi*t)); s.folds(); return s,None
 
-_cl=curve([0,.2,.45,.62,1],[50,42,12,0,0]); _ch=curve([0,.2,.45,.62,1],[-.280,-.235,-.075,-.010,.0]); _cc=curve([0,.2,.45,.62,1],[.740,.775,.835,.855,.852])
+_cl=curve([0,.2,.45,.68,1],[60,50,28,7,0]); _ch=curve([0,.2,.45,.68,1],[-.305,-.262,-.140,-.036,.0]); _cc=curve([0,.2,.45,.68,1],[.740,.770,.822,.850,.852])
 def _body(s,t,w=.240,o=22):
     hy=float(_ch(t)); hz=.09+np.sqrt(float(_cc(t))**2-(hy+.055)**2-(w-.088)**2); s.torso(A(0,hy,hz),upright(float(_cl(t)))); o=np.radians(o)
     for m in(-1,1): toe=A(m*np.sin(o),np.cos(o),0); s.leg(m,A(m*w,-.055,.09),toe,toe+X*m*.24)
     l=float(_cl(t)); w=unit(A(-.38,mix(.10,-.45,soft(np.clip(l/50,0,1))),-1)); s.arm(-1,s.sho(-1)+w*.590,A(-.4,-1,0),unit(A(1,.15,-.2)),flat=w); return l
-_cx=curve([0,.35,.55,.75,1],[-.190,-.172,-.080,-.030,RACK[0]]); _cy=curve([0,.12,.25,.5,.72,.88,1],[-.440,-.300,-.080,.175,.235,.215,RACK[1]]); _cz=curve([0,.12,.25,.5,.72,.88,1],[-.385,-.515,-.585,-.430,-.180,-.030,RACK[2]])
-@add('kbclean','kettlebell-clean','Girata con kettlebell',{**M([GL,HAM],[QUAD,ES]),'trapezius:R':.5,'deltoid-ant:R':.5,'biceps:R':.5,'forearm-flexors:R':.5,'brachioradialis:R':.5},(-46,7,(0,.05,.95),2.1),(-132,9,(0,.05,.95),2.1),timeline=[[0,0],[1.05,1],[1.55,1],[2.75,0]])
+_cx=curve([0,.35,.55,.75,1],[-.190,-.172,-.080,-.030,RACK[0]]); _cy=curve([0,.12,.25,.5,.72,.88,1],[-.274,-.176,-.020,.175,.200,.200,RACK[1]]); _cz=curve([0,.12,.25,.5,.72,.88,1],[-.512,-.553,-.578,-.440,-.180,-.030,RACK[2]])
+@add('kbclean','kettlebell-clean','Girata con kettlebell',{**M([GL,HAM],[QUAD,ES]),'trapezius:R':.5,'deltoid-ant:R':.5,'biceps:R':.5,'forearm-flexors:R':.5,'brachioradialis:R':.5,'obliques:L':.5},(-46,7,(0,.05,.95),2.1),(-132,9,(0,.05,.95),2.1),timeline=[[0,0],[1.05,1],[1.55,1],[2.75,0]])
 def kbclean(t):
     """The hips throw the kettlebell up close to the body; the hand goes round it, and it lands softly on the forearm, elbow at the ribs."""
-    s=S(); l=_body(s,t); sh=s.sho(1); h=sh+A(float(_cx(t)),float(_cy(t)),float(_cz(t))); q=soft(np.clip((t-.42)/.58,0,1)); pole=slerp(unit(A(1,-.35,-.2)),unit(A(.12,.10,-1)),q); el=ik(sh,h,UPPER,FORE,pole); d=unit(h-el)
-    n=slerp(unit(A(0,-1,-.05)),unit(A(-1,.10,0)),soft(np.clip((t-.40)/.5,0,1))); ar=unit(h-sh); f=unit(mix(ar,d,soft(np.clip(t/.5,0,1)))); rolled(s,1,h,pole,n,f,lie=soft(np.clip((t-.56)/.44,0,1))); s.head(np.radians(max(l,0))*.4); s.folds(crunch=(1-t)*.4); return s,None
+    s=S(); l=_body(s,t); sh=s.sho(1); h=sh+A(float(_cx(t)),float(_cy(t)),float(_cz(t))); q=soft(np.clip((t-.42)/.58,0,1)); pole=slerp(unit(A(.45,-.9,-.3)),unit(A(.12,.0,-1)),q); el=ik(sh,h,UPPER,FORE,pole); d=unit(h-el)
+    n=slerp(unit(A(0,-1,-.05)),unit(A(-1,.10,0)),soft(np.clip((t-.40)/.5,0,1))); ar=unit(h-sh); f=unit(mix(ar,d,soft(np.clip(t/.5,0,1)))); n=unit(n-f*(n@f)); ax=unit(np.cross(n,f)); e=np.radians(112); u=slerp(slerp(ar,unit(A(.45,.35,-1)),soft(np.clip((t-.3)/.35,0,1))),unit(f*np.cos(e)-n*np.sin(e)),soft(np.clip((t-.60)/.36,0,1))); u=unit(u-ax*(u@ax)); s.arm(1,h,pole,n,bar=ax); kettlebell(s,h,u,ax,r=.092,neck=.056);   # the ball hangs, then goes round the outside of the hand onto the forearm
+    s.head(np.radians(max(l,0))*.4); s.folds(crunch=(1-t)*.4); return s,None
 
-_nx=curve([0,.35,.55,.75,1],[-.193,-.186,-.080,-.010,UPP[0]]); _ny=curve([0,.12,.25,.45,.62,.80,.92,1],[-.440,-.300,-.080,.200,.300,.235,.110,UPP[1]]); _nz=curve([0,.12,.25,.45,.62,.80,.92,1],[-.385,-.515,-.585,-.400,-.030,.390,.590,.650])
-@add('kbsnatch','kettlebell-snatch','Strappo con kettlebell',{**M([GL,HAM],[QUAD,ES]),'deltoid-ant:R':.5,'deltoid-lat:R':.5,'trapezius:R':.5,'triceps:R':.5,'forearm-flexors:R':.5,'brachioradialis:R':.5},(-52,7,(0,.05,1.1),2.6),(-128,9,(0,.05,1.1),2.6),timeline=[[0,0],[1.2,1],[1.75,1],[3.1,0]])
+_nx=curve([0,.35,.55,.75,1],[-.193,-.186,-.080,-.010,UPP[0]]); _ny=curve([0,.12,.25,.45,.62,.80,.92,1],[-.274,-.176,-.010,.230,.300,.235,.110,UPP[1]]); _nz=curve([0,.12,.25,.45,.62,.80,.92,1],[-.512,-.553,-.578,-.400,-.030,.390,.590,.650])
+@add('kbsnatch','kettlebell-snatch','Strappo con kettlebell',{**M([GL,HAM],[QUAD,ES]),'deltoid-ant:R':.5,'deltoid-lat:R':.5,'trapezius:R':.5,'triceps:R':.5,'forearm-flexors:R':.5,'brachioradialis:R':.5,'obliques:L':.5},(-52,7,(0,.05,1.1),2.6),(-128,9,(0,.05,1.1),2.6),timeline=[[0,0],[1.2,1],[1.75,1],[3.1,0]])
 def kbsnatch(t):
     """One pull from between the legs to overhead: the hips do the work, the hand slips through at the top so that the ball rolls over it and lands softly."""
     s=S(); l=_body(s,t); sh=s.sho(1); h=sh+A(float(_nx(t)),float(_ny(t)),float(_nz(t))); q=soft(np.clip((t-.35)/.6,0,1)); pole=slerp(unit(A(1,-.45,.0)),unit(A(1,.40,-.1)),q); el=ik(sh,h,UPPER,FORE,pole); d=unit(h-el); a=np.arctan2(d[1],-d[2])%TAU_
@@ -64,8 +65,8 @@ def tilt(a,to,tw):
 @add('kbwindmill','kettlebell-windmill','Windmill con kettlebell',{'obliques':1,'gluteus-maximus':.5,'biceps-femoris':.5,'semitendinosus':.5,'gluteus-medius:R':.5,'deltoid-lat:R':.5,'deltoid-ant:R':.5,'triceps:R':.5,'serratus:R':.5},(-14,7,(0,0,1.0),2.5),(172,9,(0,0,1.0),2.5),down=2.2,low=.4,up=1.7,high=.5)
 def kbwindmill(t):
     """Feet turned away from the raised arm; the hip slides out under the kettlebell while the free hand goes down inside the front leg. The raised arm stays vertical, the eyes stay on the ball."""
-    s=S(); to=A(-.86,.51,0); q=t; Rp=tilt(66*q,to,4*q); Rc=tilt(74*q,to,-34*q); hip=A(mix(.0,.150,q),mix(-.01,-.115,q),mix(.905,.800,q)); s.torso(hip,Rp,Rc); toe=unit(A(-.60,.80,0))
-    s.leg(-1,A(-.33,.02,.09),toe,unit(toe+A(0,0,.1))); s.leg(1,A(.27,-.09,.09),toe,toe); sh=s.sho(1); h=sh+A(.0,.0,mix(.650,.614,t)); n=unit(A(-.35,1,0)); rolled(s,1,h,A(.6,.5,-.1),n,Z)
+    s=S(); to=A(-.86,.51,0); q=t; Rp=tilt(66*q,to,4*q); Rc=tilt(74*q,to,-34*q); hip=A(mix(.0,.155,q),mix(-.01,-.125,q),mix(.908,.870,q)); s.torso(hip,Rp,Rc); toe=unit(A(-.60,.80,0))
+    s.leg(-1,A(-.33,.02,.09),toe,unit(toe+A(0,0,.1))); s.leg(1,A(.27,-.09,.09),toe,toe); sh=s.sho(1); h=sh+A(.0,.0,mix(.650,.628,t)); n=unit(A(-.35,1,0)); rolled(s,1,h,A(.6,.5,-.1),n,Z)
     sl=s.sho(-1); w=slerp(unit(A(-.25,.10,-1)),unit(A(-.02,.03,-1)),q); s.arm(-1,sl+w*.60,A(-.5,-.6,.2),slerp(unit(A(1,.1,0)),unit(A(.2,-1,0)),q),flat=w); o,R=s.fr['torso']; s.fr['torso']=(o,R@turn(-62*q)); s.head(mix(.45,.15,q)); s.fr['torso']=(o,R); s.folds(crunch=.3*t); return s,None
 
 SWR=.628
