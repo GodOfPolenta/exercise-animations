@@ -26,7 +26,7 @@ def revcrunch(t):
         q=s.sho(m); s.arm(m,A(m*.33,q[1]+.555,.026),A(m*1,-.1,.2),-Z,flat=unit(A(m*.05,1,0)))
     mat(s,-1.0,.70,.42); s.head(.0,back=.0); s.folds(crunch=t); return s,None
 
-@add('bicycle','bicycle-crunch','Crunch bicicletta',M(['rectus-abdominis','obliques'],['rectus-femoris','tensor-fasciae']),(58,16,(0,0,.35),2.2),(120,32,(0,0,.35),2.2),cyclic=True,timeline=[[0,0],[3.0,1]])
+@add('bicycle','bicycle-crunch','Crunch bicicletta',M(['rectus-abdominis','obliques'],['rectus-femoris','tensor-fasciae']),(58,16,(0,0,.35),2.2),(120,32,(0,0,.35),2.2),cyclic=True,timeline=[[0,0],[3.4,1]])
 def bicycle(t):
     """One elbow goes towards the opposite knee while the other leg stretches: the trunk turns, the elbows stay open."""
     s=S(); c=np.sin(np.pi/2*np.cos(TAU_*t)); s.torso(A(0,0,.108),lie(0)@turn(4*c),lie(30)@turn(32*c)); hip,Rp=s.fr['pelvis']
@@ -42,7 +42,7 @@ def rustwist(t):
     for m in(-1,1): s.leg(m,A(m*.10,.60,.09),unit(A(m*.10,1,0)),A(m*.05,.4,1)); s.arm(m,o+R@A(m*.016,.46,.27),R@A(m*.8,-.2,-1),R@A(-m*1,0,0),flat=R@unit(A(-m*.06,1,-.05)))
     mat(s,-.55,.80,.42); s.head(-.18); s.folds(crunch=.4); return s,None
 
-@add('climber','mountain-climber','Mountain climber',M(['rectus-abdominis','obliques'],['rectus-femoris','tensor-fasciae','deltoid-ant','serratus','triceps']),(62,10,(0,-.5,.4),2.1),(118,24,(0,-.5,.4),2.1),cyclic=True,timeline=[[0,0],[1.9,1]])
+@add('climber','mountain-climber','Mountain climber',M(['rectus-abdominis','obliques'],['rectus-femoris','tensor-fasciae','deltoid-ant','serratus','triceps']),(62,10,(0,-.5,.4),2.1),(118,24,(0,-.5,.4),2.1),cyclic=True,timeline=[[0,0],[2.4,1]])
 def climber(t):
     """Push-up position with still shoulders over the hands: one knee at a time comes under the chest, the hips stay low."""
     s=S(); shz=.590; hz=.465; a=np.arcsin((shz-hz)/.462); zc=A(0,np.cos(a),np.sin(a)); R=np.stack([X,A(0,np.sin(a),-np.cos(a)),zc],1); sh=A(0,.0,shz); hip=sh-zc*.462; s.torso(hip,R)
@@ -55,7 +55,7 @@ def climber(t):
 @add('bwsquat','bodyweight-squat','Squat a corpo libero',M([QUAD,GL],['adductors',HAM,ES]),(-42,8,(0,0,.85),2.0),(-138,8,(0,0,.85),2.0))
 def bwsquat(t):
     """The hips go back and down between the feet, knees in line with the toes; the arms come forward to keep the balance."""
-    s=S(); lean=mix(2,36,t); s.torso(A(0,mix(-.005,-.262,t),mix(.935,.435,t)),upright(lean)); o=np.radians(22); a=np.radians(mix(6,84,t))
+    s=S(); lean=mix(2,36,t); s.torso(A(0,mix(-.005,-.262,t),mix(.926,.435,t)),upright(lean)); o=np.radians(22); a=np.radians(mix(6,84,t))
     for m in(-1,1):
         toe=A(m*np.sin(o),np.cos(o),0); s.leg(m,A(m*.17,-.055,.09),toe,toe+Z*.02); d=unit(A(m*mix(.16,.03,t),np.sin(a),-np.cos(a))); s.arm(m,s.sho(m)+d*.585,A(m*.8,-.6,-.4),unit(A(-m*1,0,-.25*t)),flat=d)
     s.head(np.radians(lean)*.55); s.folds(crunch=t); return s,None
@@ -63,7 +63,7 @@ def bwsquat(t):
 @add('benchdip','bench-dip','Dip su panca',M(['triceps'],['deltoid-ant','pectoralis']),(62,8,(0,.25,.6),1.8),(132,12,(0,.25,.6),1.8),down=1.9,low=.3,up=1.2,high=.4)
 def benchdip(t):
     """The hips pass close to the bench; the elbows point straight back and stop when the upper arms are almost level with the floor."""
-    s=S(); top=.45; shy=mix(.045,.150,t); shz=top+mix(.606,.352,t); lean=mix(-4,3,t); R=upright(lean); hip=A(0,shy,shz)-R@A(0,0,.462); hip[1]+=mix(.045,.0,t); lean=np.degrees(np.arctan2(shy-hip[1],shz-hip[2])); R=upright(lean); s.torso(A(0,shy,shz)-R@A(0,0,.462),R)
+    s=S(); top=.45; shy=mix(.045,.150,t); shz=top+mix(.566,.352,t); lean=mix(-4,3,t); R=upright(lean); hip=A(0,shy,shz)-R@A(0,0,.462); hip[1]+=mix(.045,.0,t); lean=np.degrees(np.arctan2(shy-hip[1],shz-hip[2])); R=upright(lean); s.torso(A(0,shy,shz)-R@A(0,0,.462),R)
     for m in(-1,1): s.leg(m,A(m*.11,.63,.09),unit(A(m*.10,1,0)),A(m*.06,.4,1)); s.arm(m,A(m*.215,-.028,top+.022),A(m*.06,-1,.05),-Z,flat=unit(A(m*.06,1,-.10)))
     y=-.135; s.box(40,A(0,y,top-.035),np.eye(3),A(.55,.150,.035),.012); s.tube(41,A(-.45,y,top-.10),A(.45,y,top-.10),.026)
     for i,m in enumerate((-1,1)): s.tube(42+i,A(m*.40,y,top-.10),A(m*.40,y,.03),.028); s.tube(44+i,A(m*.40,y-.21,.03),A(m*.40,y+.21,.03),.03,Z)
@@ -90,10 +90,11 @@ _bhy=curve(_bt,[-.005,-.200,-.215,-.150,-.150,-.215,-.110,.0,-.030,-.005]); _bhz
 _bw=curve([0,.24,.34,.62,.72,1],[0,0,1,1,0,0]); _bs=curve([0,.34,.36,.47,.50,.61,1],[.576,.576,.570,.215,.215,.576,.576])
 _bj=curve([0,.855,.895,.925,1],[0,0,.150,.0,0]); _bp=curve([0,.09,.19,.24,.72,.77,.83,.862,.895,.925,.95,1],[0,0,12,30,30,12,8,36,34,22,0,0])
 _ba=curve([0,.09,.19,.77,.84,.895,.94,1],[8,32,40,40,95,172,120,8])
-@add('burpee','burpee','Burpee',M([QUAD,'pectoralis'],[GL,'deltoid-ant','triceps','rectus-abdominis',CALF,HAM]),(62,8,(0,-.2,.9),2.7),(122,10,(0,-.2,.9),2.7),cyclic=True,timeline=[[0,0],[4.2,1]])
+_bq=curve([0,.40,.80,1],[0,.43,.86,1])   # after the landing there is time to stand up again
+@add('burpee','burpee','Burpee',M([QUAD,'pectoralis'],[GL,'deltoid-ant','triceps','rectus-abdominis',CALF,HAM]),(62,8,(0,-.2,.9),2.7),(122,10,(0,-.2,.9),2.7),cyclic=True,timeline=[[0,0],[5.0,1]])
 def burpee(t):
     """Squat, hands on the floor, feet back into a push-up, feet in again, jump with the arms up, land softly."""
-    s=S(); t=t%1; w=float(_bw(t)); hp,lp,an=plank_(float(_bs(t))); hp=hp+Y*BY; an=an+Y*BY; hip=mix(A(0,float(_bhy(t)),float(_bhz(t))),hp,w); lean=mix(float(_bl(t)),lp,w); hip[2]+=.10*np.sin(np.pi*w)*.5; s.torso(hip,upright(lean))
+    s=S(); t=float(_bq(t%1)); w=float(_bw(t)); hp,lp,an=plank_(float(_bs(t))); hp=hp+Y*BY; an=an+Y*BY; hip=mix(A(0,float(_bhy(t)),float(_bhz(t))),hp,w); lean=mix(float(_bl(t)),lp,w); hip[2]+=.10*np.sin(np.pi*w)*.5; s.torso(hip,upright(lean))
     p=mix(-float(_bp(t)),-66,w); toe,up,a0=ground(p,-.055,float(_bj(t))); y=mix(a0[1],an[1],w); z=mix(a0[2],an[2],w)+.07*np.sin(np.pi*w)**2; on=soft(np.clip((t-.125)/.075,0,1))*(1-soft(np.clip((t-.752)/.07,0,1)))
     for m in(-1,1):
         o=np.radians(16*(1-w)); r=turn(-m*np.degrees(o)); s.deck=float(_bj(t))+.07*np.sin(np.pi*w)**2; s.leg(m,A(m*mix(.165,.10,w),y,z),r@toe,r@toe+Z*.3,up=r@up); s.deck=0.
@@ -111,10 +112,11 @@ def _jfoot(t,m):
     d=.0 if m<0 else .17; e=t-d; Y1=Y0_-.055
     if e<.52: return float(y(min(t,.5))),float(z(min(t,.5))),float(p(min(t,.5)))
     q=curve([.52,.56,.60,.65,.70,.72,1],[-.045,-.10,-.29,-.56,Y1-.005,Y1,Y1]); r=curve([.52,.56,.60,.65,.70,.735,1],[BH,BH+.055,BH+.065,.23,.022,0,0]); u=curve([.52,.56,.62,.69,.735,1],[0,-20,-16,-26,0,0]); return float(q(e)),float(r(e)),float(u(e))
-@add('boxjump','box-jump','Salto sul box',M([QUAD,GL],[HAM,CALF,'adductors']),(56,8,(0,-.3,1.1),3.0),(124,10,(0,-.3,1.1),3.0),cyclic=True,timeline=[[0,0],[4.6,1]])
+_jq=curve([0,.10,.40,1],[0,.075,.33,1])
+@add('boxjump','box-jump','Salto sul box',M([QUAD,GL],[HAM,CALF,'adductors']),(56,8,(0,-.3,1.1),3.0),(124,10,(0,-.3,1.1),3.0),cyclic=True,timeline=[[0,0],[5.2,1]])
 def boxjump(t):
     """The arms swing back and forward, he lands softly on the whole foot with bent knees, stands up and steps down one foot at a time."""
-    s=S(); t=t%1; s.torso(A(0,float(_jy(t)),float(_jz(t))),upright(float(_jl(t))))
+    s=S(); t=float(_jq(t%1)); s.torso(A(0,float(_jy(t)),float(_jz(t))),upright(float(_jl(t))))
     for m in(-1,1):
         y,z,p=_jfoot(t,m); toe,up,an=ground(p,y,z); r=turn(-m*10); s.deck=z; s.leg(m,an+X*m*.125,r@toe,r@toe+Z*.3,up=r@up); s.deck=0.; a=np.radians(float(_ja(t))); d=unit(A(m*.16,np.sin(a),-np.cos(a))); b=.5*np.sin(np.pi*np.clip((t-.13)/.28,0,1)); s.arm(m,s.sho(m)+d*mix(.590,.52,b),A(m*.5,-1,-.3),unit(A(-m*1,.1,-.1)),flat=d)
     I=np.eye(3); yb=.03; s.box(42,A(0,yb,BH-.02),I,A(.33,.255,.020),.006); s.box(41,A(0,yb,(BH-.04)/2),I,A(.30,.225,(BH-.04)/2),.004); s.head(np.radians(max(float(_jl(t)),0))*.45); s.folds(); return s,None
