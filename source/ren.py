@@ -32,19 +32,19 @@ VW['bench']=(VW['bench'][0],(-52,26,(.02,-.27,.60),2.05),VW['bench'][2])
 for _n,_a,_b in(('jchest',((-.285,-.092,1.047),2.62),((.158,-.544,.937),2.75)),('jshoulder',((-.149,.86,.993),2.73),((.298,.43,1.042),2.45)),('jrow',((-.051,.759,1.034),2.57),((.249,.526,1.09),2.45)),('jleg',((.002,.127,1.026),2.56),((-.023,.209,.931),2.66)),('legext',((.032,.085,.704),1.71),((-.055,-.014,.62),1.93)),('legcurl',((-.017,.013,.484),1.80),((-.038,-.068,.508),1.84))): VW[_n]=(VW[_n][0],VW[_n][1][:2]+_a,VW[_n][2][:2]+_b)   # whole rack and bench in the picture (fit.py)
 VW['hipthrust']=(VW['hipthrust'][0],VW['hipthrust'][1],(60,-8,(-.02,.245,.40),1.8))   # from low on the side: the glutes are the point of this exercise
 import fixes2; fixes2.install(); import fixes3; fixes3.install()
-import common, rings, assisted, machines, cardio, cables   # popular exercises, rings, rower and floor, assisted versions, machines of a gym, cardio
-import fixes4; fixes4.install(); cardio.install()
+import common, rings, assisted, machines, cardio, cables, free, bodyweight, kettle   # popular exercises, rings, rower and floor, assisted versions, machines of a gym, cardio, cables, more free weights
+import fixes4; fixes4.install(); import fixes5; fixes5.install(); cardio.install()
 _c=HERE+'cams'+SFX+'.json'   # windows measured by fit.py: man and gear always inside the picture
 if __import__('os').path.exists(_c):
     for _k,_v in __import__('json').load(open(_c)).items():
         _n,_i=_k.rsplit('-',1)
         if _n in VW: _t=list(VW[_n]); _t[1+int(_i)]=_t[1+int(_i)][:2]+(tuple(_v[:3]),_v[3]); VW[_n]=tuple(_t)
-PRESS=('bench','ohp','jchest','jshoulder','dip','squat','dbpress')   # the bar low on the palm, over the forearm; everything that pulls hangs nearer the fingers
-BEND={**{k:(-17,-5) for k in ('pulldown','closepulldown','pullup','pullupbar')},'legraise':(-14,-14),'bench':(-6,-15),'squat':(-14,-10),'ohp':(-14,-8),'dip':(-10,-14),'dbpress':(-10,-6),'jchest':(-14,-6),'jshoulder':(-14,-8)}   # wrist at the start and at the end: under a bar it is slightly open, never rigid
+PRESS=('bench','ohp','jchest','jshoulder','dip','squat','dbpress','seatbb','chestdip')   # the bar low on the palm, over the forearm; everything that pulls hangs nearer the fingers
+BEND={**{k:(-17,-5) for k in ('pulldown','closepulldown','pullup','pullupbar')},'legraise':(-14,-14),'bench':(-6,-15),'squat':(-14,-10),'ohp':(-14,-8),'seatbb':(-14,-8),'chestdip':(-10,-14),'dip':(-10,-14),'dbpress':(-10,-6),'jchest':(-14,-6),'jshoulder':(-14,-8)}   # wrist at the start and at the end: under a bar it is slightly open, never rigid
 _j=HERE+'joints'+SFX+'.json'; TAB={k:{int(i):v for i,v in q.items()} for k,q in __import__('json').load(open(_j)).items()} if __import__('os').path.exists(_j) else {}
 _w=HERE+'warp'+SFX+'.json'; WARP=__import__('json').load(open(_w)) if __import__('os').path.exists(_w) else {}   # warp.py: even speed of the body along the movement
 OUT=dict.fromkeys(('lunge','calf','dbsquat','split','shrug','bulgarian','fwdlunge'),.022) if WOMAN else {}
-if WOMAN: OUT['fwdlunge']=.032; OUT['dbcurl']=.024
+if WOMAN: OUT['fwdlunge']=.032; OUT['lunge']=.032; OUT['dbcurl']=.024
 _g=HERE+'pads'+SFX+'.json'; PADS=__import__('json').load(open(_g)) if WOMAN and __import__('os').path.exists(_g) else {}   # contact.py: how much thicker each pad is for her, so she touches it as he does
 def pads(s,n):
     """Thicker or thinner upholstery: only the face the body touches moves."""

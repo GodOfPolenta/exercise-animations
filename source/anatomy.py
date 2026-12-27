@@ -31,9 +31,12 @@ class Anat(Scene):
         return g
     def pad_(s,name,c,R,rad,ax,box=False):
         g=s.n; s.n+=1; s.box(g,c,R,rad,min(rad)*.92) if box else s.ell(g,c,R,rad); s.mus[g]=dict(name=name,m=s.limb,poly=[(np.linspace(c-ax*.06,c+ax*.06,5),np.full(5,rad[0]))],n=5,c=1.)
+    def up(s,x,y,z):
+        """Where a muscle starts on the trunk: with raised shoulders the outer end of collarbone and shoulder blade goes up too."""
+        return A(x,y,z+s.lift*np.clip((abs(x)-.03)/.12,0,1)*np.clip((z-.36)/.10,0,1))
     def torso(s,hip,R,Rc=None):
         s.limb=0
-        Rc=R if Rc is None else Rc; piv=hip+R@A(0,0,.16); ch=piv-Rc@A(0,0,.16); P=lambda *p:hip+R@A(*p); C=lambda *p:ch+Rc@A(*p); s.fr['pelvis']=(hip,R); s.fr['torso']=(ch,Rc)
+        Rc=R if Rc is None else Rc; piv=hip+R@A(0,0,.16); ch=piv-Rc@A(0,0,.16); P=lambda *p:hip+R@A(*p); C=lambda *p:ch+Rc@s.up(*p); s.fr['pelvis']=(hip,R); s.fr['torso']=(ch,Rc)
         M=frame(R[:,2]+Rc[:,2],R[:,1]+Rc[:,1]); g=s.BASE
         s.ell(g,C(0,-.005,.325),Rc,(.134,.094,.185)); s.ell(g,piv,M,(.099,.078,.13),.05); s.ell(g,P(0,-.004,.040),R,(.118,.078,.078),.05); s.ell(g,P(0,.006,-.026),R,(.046,.054,.034),.05)
         s.cone(g,C(0,-.02,.47),C(0,-.018,.55),.050,.046,.05); [s.cone(g,C(.03*m,.03,.482),C(.165*m,-.005,.505),.013,.013,.02) for m in(-1,1)]
@@ -51,7 +54,7 @@ class Anat(Scene):
             s.muscle('infraspinatus',[[C(.045*m,-.098,.42),C(.10*m,-.094,.43),C(.165*m,-.040,.455)],[C(.055*m,-.100,.375),C(.105*m,-.098,.39),C(.165*m,-.045,.440)]],.019,.13,k=.02,tip=.65,sub=2)
     def arm_body(s,m,i,g,sh,el,wr,u,f,n,pk,pole):
         s.limb=m
-        o,Rc=s.fr['torso']; hip,Rp=s.fr['pelvis']; C=lambda *p:o+Rc@A(p[0]*m,p[1],p[2]); P=lambda *p:hip+Rp@A(p[0]*m,p[1],p[2]); X_,Y_,Z_=Rc.T
+        o,Rc=s.fr['torso']; hip,Rp=s.fr['pelvis']; C=lambda *p:o+Rc@s.up(p[0]*m,p[1],p[2]); P=lambda *p:hip+Rp@A(p[0]*m,p[1],p[2]); X_,Y_,Z_=Rc.T
         hint=-unit(pole) if pole is not None else Y_
         a=perp(f+hint*.22,u); a=unit(a) if np.linalg.norm(a)>.05 else unit(perp(Y_+Z_*.3,u)); b=np.cross(u,a); b=b if b@(X_*m)>0 or abs(b@X_)<.05 else -b
         lat=unit(perp(X_*m+Z_*.55,u)); med=-pk

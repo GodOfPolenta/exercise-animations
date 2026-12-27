@@ -2,7 +2,7 @@
 
 *[Italiano](README.it.md)*
 
-Looping animations of 113 gym exercises, front and back, with the working muscles in
+Looping animations of 145 gym exercises, front and back, with the working muscles in
 colour. Two styles share the same movements: a figure rendered in 3D, man or woman, and a drawing in
 the manner of an anatomy book. The scripts that make them are here too, so you can change
 an exercise or draw your own equipment.
@@ -33,6 +33,7 @@ issue.
 | `figure/woman/` | The same with the woman |
 | `figure/drawn/` | The same in the drawn style, as SVG with one path per muscle |
 | `docs/quality.md` | The style, the limits and the reviews every animation has to pass |
+| `docs/reviewers.md`, `docs/checks.md` | What each reviewer asks, and what every exercise has passed |
 | `source/` | The scripts that make all of it ([how to use them](source/README.md)) |
 
 An entry of `index.json`:

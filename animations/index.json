@@ -978,10 +978,10 @@
       "pectoralis"
     ],
     "helper": [
-      "triceps",
       "deltoid-ant",
       "rectus-abdominis",
-      "serratus"
+      "serratus",
+      "triceps"
     ],
     "free_exercise_db": [
       "Pushups"
@@ -2622,6 +2622,871 @@
       "crunch alla macchina",
       "ab crunch machine",
       "machine crunch"
+    ]
+  },
+  "sumo-deadlift": {
+    "name_en": "Sumo deadlift",
+    "name_it": "Stacco sumo",
+    "main": "front",
+    "equipment": [
+      "barbell"
+    ],
+    "prime": [
+      "adductors",
+      "gluteus-maximus",
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "helper": [
+      "biceps-femoris",
+      "brachioradialis",
+      "erector-spinae",
+      "forearm-flexors",
+      "semitendinosus",
+      "trapezius"
+    ],
+    "free_exercise_db": [
+      "Sumo_Deadlift"
+    ],
+    "names": [
+      "stacco sumo",
+      "sumo deadlift"
+    ]
+  },
+  "dumbbell-fly": {
+    "name_en": "Dumbbell fly",
+    "name_it": "Croci con manubri",
+    "main": "front",
+    "equipment": [
+      "dumbbells",
+      "bench"
+    ],
+    "prime": [
+      "pectoralis"
+    ],
+    "helper": [
+      "deltoid-ant"
+    ],
+    "free_exercise_db": [
+      "Dumbbell_Flyes"
+    ],
+    "names": [
+      "croci con manubri",
+      "croci su panca",
+      "dumbbell fly",
+      "dumbbell flyes"
+    ]
+  },
+  "dumbbell-front-raise": {
+    "name_en": "Dumbbell front raise",
+    "name_it": "Alzate frontali con manubri",
+    "main": "front",
+    "equipment": [
+      "dumbbells"
+    ],
+    "prime": [
+      "deltoid-ant"
+    ],
+    "helper": [
+      "deltoid-lat",
+      "pectoralis",
+      "serratus",
+      "trapezius"
+    ],
+    "free_exercise_db": [
+      "Front_Dumbbell_Raise",
+      "Front_Two-Dumbbell_Raise"
+    ],
+    "names": [
+      "alzate frontali",
+      "alzate frontali con manubri",
+      "front raise",
+      "dumbbell front raise"
+    ]
+  },
+  "arnold-press": {
+    "name_en": "Arnold press",
+    "name_it": "Arnold press",
+    "main": "front",
+    "equipment": [
+      "dumbbells",
+      "bench"
+    ],
+    "prime": [
+      "deltoid-ant",
+      "deltoid-lat"
+    ],
+    "helper": [
+      "serratus",
+      "trapezius",
+      "triceps"
+    ],
+    "free_exercise_db": [
+      "Arnold_Dumbbell_Press"
+    ],
+    "names": [
+      "arnold press"
+    ]
+  },
+  "incline-dumbbell-curl": {
+    "name_en": "Incline dumbbell curl",
+    "name_it": "Curl con manubri su panca inclinata",
+    "main": "front",
+    "equipment": [
+      "dumbbells",
+      "bench"
+    ],
+    "prime": [
+      "biceps"
+    ],
+    "helper": [
+      "brachialis",
+      "brachioradialis",
+      "forearm-flexors"
+    ],
+    "free_exercise_db": [
+      "Incline_Dumbbell_Curl"
+    ],
+    "names": [
+      "curl su panca inclinata",
+      "curl con manubri su panca inclinata",
+      "incline dumbbell curl",
+      "incline curl"
+    ]
+  },
+  "concentration-curl": {
+    "name_en": "Concentration curl",
+    "name_it": "Curl concentrato",
+    "main": "front",
+    "equipment": [
+      "dumbbells",
+      "bench"
+    ],
+    "prime": [
+      "biceps"
+    ],
+    "helper": [
+      "brachialis",
+      "brachioradialis",
+      "forearm-flexors"
+    ],
+    "free_exercise_db": [
+      "Concentration_Curls"
+    ],
+    "names": [
+      "curl concentrato",
+      "curl di concentrazione",
+      "concentration curl"
+    ]
+  },
+  "upright-row": {
+    "name_en": "Upright row",
+    "name_it": "Tirate al mento con bilanciere",
+    "main": "front",
+    "equipment": [
+      "barbell"
+    ],
+    "prime": [
+      "deltoid-lat",
+      "trapezius"
+    ],
+    "helper": [
+      "biceps",
+      "brachialis",
+      "deltoid-ant",
+      "deltoid-post"
+    ],
+    "free_exercise_db": [
+      "Upright_Barbell_Row"
+    ],
+    "names": [
+      "tirate al mento",
+      "tirate al mento con bilanciere",
+      "upright row"
+    ]
+  },
+  "decline-bench-press": {
+    "name_en": "Decline bench press",
+    "name_it": "Panca declinata con bilanciere",
+    "main": "front",
+    "equipment": [
+      "barbell",
+      "bench"
+    ],
+    "prime": [
+      "pectoralis"
+    ],
+    "helper": [
+      "deltoid-ant",
+      "triceps"
+    ],
+    "free_exercise_db": [
+      "Decline_Barbell_Bench_Press"
+    ],
+    "names": [
+      "panca declinata",
+      "panca declinata con bilanciere",
+      "decline bench press"
+    ]
+  },
+  "single-leg-romanian-deadlift": {
+    "name_en": "Single-leg Romanian deadlift",
+    "name_it": "Stacco rumeno a una gamba",
+    "main": "back",
+    "equipment": [
+      "dumbbells"
+    ],
+    "prime": [
+      "biceps-femoris",
+      "gluteus-maximus",
+      "semitendinosus"
+    ],
+    "helper": [
+      "adductors",
+      "erector-spinae",
+      "gluteus-medius"
+    ],
+    "free_exercise_db": [],
+    "names": [
+      "stacco rumeno a una gamba",
+      "stacco a una gamba",
+      "single leg romanian deadlift",
+      "single leg deadlift"
+    ]
+  },
+  "dumbbell-step-up": {
+    "name_en": "Dumbbell step-up",
+    "name_it": "Step-up con manubri",
+    "main": "front",
+    "equipment": [
+      "dumbbells",
+      "box"
+    ],
+    "prime": [
+      "gluteus-maximus",
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "helper": [
+      "adductors",
+      "biceps-femoris",
+      "gluteus-medius",
+      "semitendinosus",
+      "soleus"
+    ],
+    "free_exercise_db": [
+      "Dumbbell_Step_Ups"
+    ],
+    "names": [
+      "step up con manubri",
+      "step-up con manubri",
+      "salita sul gradino con manubri",
+      "dumbbell step up"
+    ]
+  },
+  "kettlebell-swing": {
+    "name_en": "Kettlebell swing",
+    "name_it": "Swing con kettlebell",
+    "main": "front",
+    "equipment": [
+      "kettlebell"
+    ],
+    "prime": [
+      "biceps-femoris",
+      "gluteus-maximus",
+      "semitendinosus"
+    ],
+    "helper": [
+      "brachioradialis",
+      "deltoid-ant",
+      "erector-spinae",
+      "forearm-flexors",
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "free_exercise_db": [],
+    "names": [
+      "swing con kettlebell",
+      "kettlebell swing",
+      "swing kettlebell"
+    ]
+  },
+  "farmers-walk": {
+    "name_en": "Farmer's walk",
+    "name_it": "Farmer's walk",
+    "main": "back",
+    "equipment": [
+      "dumbbells"
+    ],
+    "prime": [
+      "brachioradialis",
+      "forearm-flexors",
+      "trapezius"
+    ],
+    "helper": [
+      "erector-spinae",
+      "gastrocnemius",
+      "gluteus-medius",
+      "obliques",
+      "rectus-femoris",
+      "soleus",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "free_exercise_db": [
+      "Farmers_Walk"
+    ],
+    "names": [
+      "farmer's walk",
+      "farmers walk",
+      "camminata del contadino",
+      "farmer carry"
+    ]
+  },
+  "chest-dip": {
+    "name_en": "Chest dip",
+    "name_it": "Dip per il petto",
+    "main": "front",
+    "equipment": [
+      "dip-station"
+    ],
+    "prime": [
+      "pectoralis"
+    ],
+    "helper": [
+      "deltoid-ant",
+      "triceps"
+    ],
+    "free_exercise_db": [
+      "Dips_-_Chest_Version"
+    ],
+    "names": [
+      "dip per il petto",
+      "dips per il petto",
+      "chest dip",
+      "chest dips"
+    ]
+  },
+  "seated-barbell-press": {
+    "name_en": "Seated barbell press",
+    "name_it": "Lento avanti da seduto con bilanciere",
+    "main": "front",
+    "equipment": [
+      "barbell",
+      "bench"
+    ],
+    "prime": [
+      "deltoid-ant",
+      "deltoid-lat"
+    ],
+    "helper": [
+      "serratus",
+      "trapezius",
+      "triceps"
+    ],
+    "free_exercise_db": [
+      "Barbell_Shoulder_Press",
+      "Seated_Barbell_Military_Press"
+    ],
+    "names": [
+      "lento avanti da seduto",
+      "lento avanti da seduto con bilanciere",
+      "military press da seduto",
+      "seated barbell press",
+      "seated overhead press"
+    ]
+  },
+  "crunch": {
+    "name_en": "Crunch",
+    "name_it": "Crunch",
+    "main": "front",
+    "equipment": [
+      "mat"
+    ],
+    "prime": [
+      "rectus-abdominis"
+    ],
+    "helper": [
+      "obliques"
+    ],
+    "free_exercise_db": [
+      "Crunches"
+    ],
+    "names": [
+      "crunch",
+      "crunch a terra",
+      "crunches",
+      "addominali crunch"
+    ]
+  },
+  "reverse-crunch": {
+    "name_en": "Reverse crunch",
+    "name_it": "Crunch inverso",
+    "main": "front",
+    "equipment": [
+      "mat"
+    ],
+    "prime": [
+      "rectus-abdominis"
+    ],
+    "helper": [
+      "obliques",
+      "rectus-femoris",
+      "tensor-fasciae"
+    ],
+    "free_exercise_db": [
+      "Reverse_Crunch"
+    ],
+    "names": [
+      "crunch inverso",
+      "reverse crunch"
+    ]
+  },
+  "bicycle-crunch": {
+    "name_en": "Bicycle crunch",
+    "name_it": "Crunch bicicletta",
+    "main": "front",
+    "equipment": [
+      "mat"
+    ],
+    "prime": [
+      "obliques",
+      "rectus-abdominis"
+    ],
+    "helper": [
+      "rectus-femoris",
+      "tensor-fasciae"
+    ],
+    "free_exercise_db": [
+      "Air_Bike"
+    ],
+    "names": [
+      "crunch bicicletta",
+      "bicycle crunch",
+      "air bike crunch"
+    ]
+  },
+  "russian-twist": {
+    "name_en": "Russian twist",
+    "name_it": "Russian twist",
+    "main": "front",
+    "equipment": [
+      "mat"
+    ],
+    "prime": [
+      "obliques"
+    ],
+    "helper": [
+      "erector-spinae",
+      "rectus-abdominis",
+      "rectus-femoris"
+    ],
+    "free_exercise_db": [
+      "Russian_Twist"
+    ],
+    "names": [
+      "russian twist"
+    ]
+  },
+  "mountain-climber": {
+    "name_en": "Mountain climber",
+    "name_it": "Mountain climber",
+    "main": "front",
+    "equipment": [
+      "mat"
+    ],
+    "prime": [
+      "obliques",
+      "rectus-abdominis"
+    ],
+    "helper": [
+      "deltoid-ant",
+      "rectus-femoris",
+      "serratus",
+      "tensor-fasciae",
+      "triceps"
+    ],
+    "free_exercise_db": [
+      "Mountain_Climbers"
+    ],
+    "names": [
+      "mountain climber",
+      "mountain climbers"
+    ]
+  },
+  "bodyweight-squat": {
+    "name_en": "Bodyweight squat",
+    "name_it": "Squat a corpo libero",
+    "main": "front",
+    "equipment": [],
+    "prime": [
+      "gluteus-maximus",
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "helper": [
+      "adductors",
+      "biceps-femoris",
+      "erector-spinae",
+      "semitendinosus"
+    ],
+    "free_exercise_db": [
+      "Bodyweight_Squat"
+    ],
+    "names": [
+      "squat a corpo libero",
+      "bodyweight squat",
+      "air squat"
+    ]
+  },
+  "bench-dip": {
+    "name_en": "Bench dip",
+    "name_it": "Dip su panca",
+    "main": "front",
+    "equipment": [
+      "bench"
+    ],
+    "prime": [
+      "triceps"
+    ],
+    "helper": [
+      "deltoid-ant",
+      "pectoralis"
+    ],
+    "free_exercise_db": [
+      "Bench_Dips"
+    ],
+    "names": [
+      "dip su panca",
+      "dips su panca",
+      "bench dip",
+      "bench dips"
+    ]
+  },
+  "ab-wheel-rollout": {
+    "name_en": "Ab wheel rollout",
+    "name_it": "Ab wheel",
+    "main": "front",
+    "equipment": [
+      "ab-wheel",
+      "mat"
+    ],
+    "prime": [
+      "obliques",
+      "rectus-abdominis"
+    ],
+    "helper": [
+      "deltoid-post",
+      "latissimus",
+      "serratus",
+      "triceps"
+    ],
+    "free_exercise_db": [
+      "Ab_Roller"
+    ],
+    "names": [
+      "ab wheel",
+      "ab wheel rollout",
+      "ruota per addominali",
+      "rollout con ruota",
+      "ab roller"
+    ]
+  },
+  "burpee": {
+    "name_en": "Burpee",
+    "name_it": "Burpee",
+    "main": "front",
+    "equipment": [],
+    "prime": [
+      "pectoralis",
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "helper": [
+      "biceps-femoris",
+      "deltoid-ant",
+      "gastrocnemius",
+      "gluteus-maximus",
+      "rectus-abdominis",
+      "semitendinosus",
+      "soleus",
+      "triceps"
+    ],
+    "free_exercise_db": [
+      "Burpees"
+    ],
+    "names": [
+      "burpee",
+      "burpees"
+    ]
+  },
+  "box-jump": {
+    "name_en": "Box jump",
+    "name_it": "Box jump",
+    "main": "front",
+    "equipment": [
+      "box"
+    ],
+    "prime": [
+      "gluteus-maximus",
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "helper": [
+      "adductors",
+      "biceps-femoris",
+      "gastrocnemius",
+      "semitendinosus",
+      "soleus"
+    ],
+    "free_exercise_db": [
+      "Front_Box_Jump"
+    ],
+    "names": [
+      "box jump",
+      "box jumps",
+      "salto sul box"
+    ]
+  },
+  "kettlebell-deadlift": {
+    "name_en": "Kettlebell deadlift",
+    "name_it": "Stacco con kettlebell",
+    "main": "back",
+    "equipment": [
+      "kettlebell"
+    ],
+    "prime": [
+      "biceps-femoris",
+      "gluteus-maximus",
+      "semitendinosus"
+    ],
+    "helper": [
+      "adductors",
+      "brachioradialis",
+      "erector-spinae",
+      "forearm-flexors",
+      "rectus-femoris",
+      "trapezius",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "free_exercise_db": [],
+    "names": [
+      "stacco con kettlebell",
+      "kettlebell deadlift"
+    ]
+  },
+  "kettlebell-goblet-squat": {
+    "name_en": "Kettlebell goblet squat",
+    "name_it": "Goblet squat con kettlebell",
+    "main": "front",
+    "equipment": [
+      "kettlebell"
+    ],
+    "prime": [
+      "gluteus-maximus",
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "helper": [
+      "adductors",
+      "biceps-femoris",
+      "deltoid-ant",
+      "erector-spinae",
+      "semitendinosus"
+    ],
+    "free_exercise_db": [],
+    "names": [
+      "goblet squat con kettlebell",
+      "kettlebell goblet squat",
+      "squat con kettlebell"
+    ]
+  },
+  "kettlebell-row": {
+    "name_en": "Single-arm kettlebell row",
+    "name_it": "Rematore a un braccio con kettlebell",
+    "main": "back",
+    "equipment": [
+      "kettlebell"
+    ],
+    "prime": [
+      "latissimus",
+      "trapezius"
+    ],
+    "helper": [
+      "biceps",
+      "brachialis",
+      "deltoid-post",
+      "infraspinatus",
+      "teres-major"
+    ],
+    "free_exercise_db": [
+      "One-Arm_Kettlebell_Row"
+    ],
+    "names": [
+      "rematore a un braccio con kettlebell",
+      "rematore con kettlebell",
+      "kettlebell row",
+      "single arm kettlebell row"
+    ]
+  },
+  "kettlebell-press": {
+    "name_en": "Single-arm kettlebell press",
+    "name_it": "Lento avanti a un braccio con kettlebell",
+    "main": "front",
+    "equipment": [
+      "kettlebell"
+    ],
+    "prime": [
+      "deltoid-ant",
+      "deltoid-lat"
+    ],
+    "helper": [
+      "obliques",
+      "serratus",
+      "trapezius",
+      "triceps"
+    ],
+    "free_exercise_db": [],
+    "names": [
+      "lento avanti a un braccio con kettlebell",
+      "lento avanti con kettlebell",
+      "kettlebell press",
+      "single arm kettlebell press",
+      "kettlebell shoulder press"
+    ]
+  },
+  "kettlebell-clean": {
+    "name_en": "Single-arm kettlebell clean",
+    "name_it": "Girata a un braccio con kettlebell",
+    "main": "front",
+    "equipment": [
+      "kettlebell"
+    ],
+    "prime": [
+      "biceps-femoris",
+      "gluteus-maximus",
+      "semitendinosus"
+    ],
+    "helper": [
+      "biceps",
+      "brachioradialis",
+      "deltoid-ant",
+      "erector-spinae",
+      "forearm-flexors",
+      "obliques",
+      "rectus-femoris",
+      "trapezius",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "free_exercise_db": [
+      "One-Arm_Kettlebell_Clean"
+    ],
+    "names": [
+      "girata a un braccio con kettlebell",
+      "girata con kettlebell",
+      "kettlebell clean"
+    ]
+  },
+  "kettlebell-snatch": {
+    "name_en": "Single-arm kettlebell snatch",
+    "name_it": "Strappo a un braccio con kettlebell",
+    "main": "front",
+    "equipment": [
+      "kettlebell"
+    ],
+    "prime": [
+      "biceps-femoris",
+      "gluteus-maximus",
+      "semitendinosus"
+    ],
+    "helper": [
+      "brachioradialis",
+      "deltoid-ant",
+      "deltoid-lat",
+      "erector-spinae",
+      "forearm-flexors",
+      "obliques",
+      "rectus-femoris",
+      "trapezius",
+      "triceps",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "free_exercise_db": [
+      "One-Arm_Kettlebell_Snatch"
+    ],
+    "names": [
+      "strappo a un braccio con kettlebell",
+      "strappo con kettlebell",
+      "kettlebell snatch"
+    ]
+  },
+  "one-arm-kettlebell-swing": {
+    "name_en": "One-arm kettlebell swing",
+    "name_it": "Swing a un braccio con kettlebell",
+    "main": "front",
+    "equipment": [
+      "kettlebell"
+    ],
+    "prime": [
+      "biceps-femoris",
+      "gluteus-maximus",
+      "semitendinosus"
+    ],
+    "helper": [
+      "brachioradialis",
+      "deltoid-ant",
+      "erector-spinae",
+      "forearm-flexors",
+      "obliques",
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "free_exercise_db": [
+      "One-Arm_Kettlebell_Swings"
+    ],
+    "names": [
+      "swing a un braccio con kettlebell",
+      "one arm kettlebell swing",
+      "single arm kettlebell swing"
+    ]
+  },
+  "kettlebell-windmill": {
+    "name_en": "Kettlebell windmill",
+    "name_it": "Windmill con kettlebell",
+    "main": "front",
+    "equipment": [
+      "kettlebell"
+    ],
+    "prime": [
+      "obliques"
+    ],
+    "helper": [
+      "biceps-femoris",
+      "deltoid-ant",
+      "deltoid-lat",
+      "gluteus-maximus",
+      "gluteus-medius",
+      "semitendinosus",
+      "serratus",
+      "triceps"
+    ],
+    "free_exercise_db": [
+      "Kettlebell_Windmill"
+    ],
+    "names": [
+      "windmill con kettlebell",
+      "kettlebell windmill"
     ]
   }
 }
