@@ -8,7 +8,7 @@ def rolled(s,m,h,pole,n,f,ax=None,lie=1.,g=90,el=None):
     n=unit(n-f*(n@f)); ax=unit(np.cross(n,f)) if ax is None else ax; a=np.radians(112*lie); u=f*np.cos(a)-n*np.sin(a); s.arm(m,h,pole,n,bar=ax,el=el); kettlebell(s,h,unit(u),ax,g); return u
 def hangs(s,m,out=.12,fwd=.06): s.relaxed=True; w=unit(A(m*out,fwd,-1)); s.arm(m,s.sho(m)+w*.595,A(m*.4,-1,0),unit(A(-m*1,.15,-.1)),flat=w)
 
-_dl=curve([0,.25,.5,.75,1],[66,60,43,19,-1]); _dd=curve([0,.4,1],[.030,.010,-.150]); _db=curve([0,.45,1],[.005,.040,.158]); _dr=curve([0,.25,.5,1],[0,.36,.68,1])
+_dl=curve([0,.25,.5,.75,1],[66,60,43,19,-1]); _dd=curve([0,.4,1],[.030,.010,-.150]); _db=curve([0,.45,1],[.005,.040,.170]); _dr=curve([0,.25,.5,1],[0,.36,.68,1])
 def _kbz(t,q): R=upright(float(_dl(t))); c=R@A(0,0,.462); hy=float(_db(t)+_dd(t))-c[1]; hz=.09+np.sqrt(q*q-(hy+.055)**2-(.18-.088)**2); return A(0,hy,hz),R,hz+c[2]-np.sqrt(ARM_**2-float(_dd(t))**2-.150**2)
 _dlow=brentq(lambda q:_kbz(0,q)[2]-.244,.45,.82)
 @add('kbdeadlift','kettlebell-deadlift','Stacco con kettlebell',M([GL,HAM],[QUAD,'adductors',ES,'trapezius',FA]),(-50,8,(0,0,.86),2.1),(-130,10,(0,0,.86),2.1),**UPW)
@@ -40,18 +40,18 @@ def kbpress(t):
     rolled(s,1,h,pole,slerp(unit(A(-1,.10,0)),unit(A(-.45,1,0)),t),f); hangs(s,-1); s.head(.02,back=.012*np.sin(np.pi*t)); s.folds(); return s,None
 
 _cl=curve([0,.2,.45,.62,1],[50,42,12,0,0]); _ch=curve([0,.2,.45,.62,1],[-.280,-.235,-.075,-.010,.0]); _cc=curve([0,.2,.45,.62,1],[.740,.775,.835,.855,.852])
-def _body(s,t,w=.205,o=18):
+def _body(s,t,w=.240,o=22):
     hy=float(_ch(t)); hz=.09+np.sqrt(float(_cc(t))**2-(hy+.055)**2-(w-.088)**2); s.torso(A(0,hy,hz),upright(float(_cl(t)))); o=np.radians(o)
-    for m in(-1,1): toe=A(m*np.sin(o),np.cos(o),0); s.leg(m,A(m*w,-.055,.09),toe,toe+X*m*.10)
+    for m in(-1,1): toe=A(m*np.sin(o),np.cos(o),0); s.leg(m,A(m*w,-.055,.09),toe,toe+X*m*.24)
     l=float(_cl(t)); w=unit(A(-.38,mix(.10,-.45,soft(np.clip(l/50,0,1))),-1)); s.arm(-1,s.sho(-1)+w*.590,A(-.4,-1,0),unit(A(1,.15,-.2)),flat=w); return l
-_cx=curve([0,.25,.5,.75,1],[-.185,-.165,-.085,-.030,RACK[0]]); _cy=curve([0,.12,.25,.5,.72,.88,1],[-.440,-.300,-.080,.175,.235,.215,RACK[1]]); _cz=curve([0,.12,.25,.5,.72,.88,1],[-.385,-.515,-.585,-.430,-.180,-.030,RACK[2]])
+_cx=curve([0,.35,.55,.75,1],[-.190,-.172,-.080,-.030,RACK[0]]); _cy=curve([0,.12,.25,.5,.72,.88,1],[-.440,-.300,-.080,.175,.235,.215,RACK[1]]); _cz=curve([0,.12,.25,.5,.72,.88,1],[-.385,-.515,-.585,-.430,-.180,-.030,RACK[2]])
 @add('kbclean','kettlebell-clean','Girata con kettlebell',{**M([GL,HAM],[QUAD,ES]),'trapezius:R':.5,'deltoid-ant:R':.5,'biceps:R':.5,'forearm-flexors:R':.5,'brachioradialis:R':.5},(-46,7,(0,.05,.95),2.1),(-132,9,(0,.05,.95),2.1),timeline=[[0,0],[1.05,1],[1.55,1],[2.75,0]])
 def kbclean(t):
     """The hips throw the kettlebell up close to the body; the hand goes round it, and it lands softly on the forearm, elbow at the ribs."""
     s=S(); l=_body(s,t); sh=s.sho(1); h=sh+A(float(_cx(t)),float(_cy(t)),float(_cz(t))); q=soft(np.clip((t-.42)/.58,0,1)); pole=slerp(unit(A(1,-.35,-.2)),unit(A(.12,.10,-1)),q); el=ik(sh,h,UPPER,FORE,pole); d=unit(h-el)
-    n=slerp(unit(A(0,-1,-.05)),unit(A(-1,.10,0)),soft(np.clip((t-.25)/.6,0,1))); ar=unit(h-sh); f=unit(mix(ar,d,soft(np.clip(t/.5,0,1)))); rolled(s,1,h,pole,n,f,lie=soft(np.clip((t-.56)/.44,0,1))); s.head(np.radians(max(l,0))*.4); s.folds(crunch=(1-t)*.4); return s,None
+    n=slerp(unit(A(0,-1,-.05)),unit(A(-1,.10,0)),soft(np.clip((t-.40)/.5,0,1))); ar=unit(h-sh); f=unit(mix(ar,d,soft(np.clip(t/.5,0,1)))); rolled(s,1,h,pole,n,f,lie=soft(np.clip((t-.56)/.44,0,1))); s.head(np.radians(max(l,0))*.4); s.folds(crunch=(1-t)*.4); return s,None
 
-_nx=curve([0,.25,.5,.75,1],[-.185,-.165,-.080,-.010,UPP[0]]); _ny=curve([0,.12,.25,.45,.62,.80,.92,1],[-.440,-.300,-.080,.200,.300,.235,.110,UPP[1]]); _nz=curve([0,.12,.25,.45,.62,.80,.92,1],[-.385,-.515,-.585,-.400,-.030,.390,.590,.650])
+_nx=curve([0,.35,.55,.75,1],[-.193,-.186,-.080,-.010,UPP[0]]); _ny=curve([0,.12,.25,.45,.62,.80,.92,1],[-.440,-.300,-.080,.200,.300,.235,.110,UPP[1]]); _nz=curve([0,.12,.25,.45,.62,.80,.92,1],[-.385,-.515,-.585,-.400,-.030,.390,.590,.650])
 @add('kbsnatch','kettlebell-snatch','Strappo con kettlebell',{**M([GL,HAM],[QUAD,ES]),'deltoid-ant:R':.5,'deltoid-lat:R':.5,'trapezius:R':.5,'triceps:R':.5,'forearm-flexors:R':.5,'brachioradialis:R':.5},(-52,7,(0,.05,1.1),2.6),(-128,9,(0,.05,1.1),2.6),timeline=[[0,0],[1.2,1],[1.75,1],[3.1,0]])
 def kbsnatch(t):
     """One pull from between the legs to overhead: the hips do the work, the hand slips through at the top so that the ball rolls over it and lands softly."""
@@ -68,8 +68,9 @@ def kbwindmill(t):
     s.leg(-1,A(-.33,.02,.09),toe,unit(toe+A(0,0,.1))); s.leg(1,A(.27,-.09,.09),toe,toe); sh=s.sho(1); h=sh+A(.0,.0,mix(.650,.614,t)); n=unit(A(-.35,1,0)); rolled(s,1,h,A(.6,.5,-.1),n,Z)
     sl=s.sho(-1); w=slerp(unit(A(-.25,.10,-1)),unit(A(-.02,.03,-1)),q); s.arm(-1,sl+w*.60,A(-.5,-.6,.2),slerp(unit(A(1,.1,0)),unit(A(.2,-1,0)),q),flat=w); o,R=s.fr['torso']; s.fr['torso']=(o,R@turn(-62*q)); s.head(mix(.45,.15,q)); s.fr['torso']=(o,R); s.folds(crunch=.3*t); return s,None
 
+SWR=.628
 @add('kbswing1','one-arm-kettlebell-swing','Swing a un braccio con kettlebell',{**M([GL,HAM],[ES,QUAD]),'deltoid-ant:R':.5,'obliques:L':.5,'forearm-flexors:R':.5,'brachioradialis:R':.5},(-60,7,(0,.1,.95),2.4),(-128,9,(0,.1,.95),2.4),timeline=[[0,0],[.90,1],[1.85,0]])
 def kbswing1(t):
     """Like the swing with two hands, but one arm holds the weight and the trunk must not turn with it."""
-    s=S(); l=_body(s,t); a=np.radians(float(_ka(t))); x=float(curve([0,.3,.6,1],[-.165,-.150,-.120,-.110])(t)); sh=s.sho(1); r=np.sqrt(.605**2-x*x); d=A(0,np.sin(a),-np.cos(a)); n=A(0,-np.cos(a),-np.sin(a)); h=sh+d*r+X*x; lag=np.radians(float(curve([0,.45,1],[-10,-6,6])(t))); s.arm(1,h,A(1,0,0)-n*.4,n)
+    s=S(); l=_body(s,t); a=np.radians(float(_ka(t))); x=float(curve([0,.48,.7,1],[-.190,-.184,-.150,-.120])(t)); sh=s.sho(1); r=np.sqrt(SWR**2-x*x); d=A(0,np.sin(a),-np.cos(a)); n=A(0,-np.cos(a),-np.sin(a)); h=sh+d*r+X*x; lag=np.radians(float(curve([0,.45,1],[-10,-6,6])(t))); s.arm(1,h,A(1,0,0)-n*.4,n)
     kettlebell(s,h,A(0,np.sin(a+lag),-np.cos(a+lag)),X); s.head(np.radians(max(l,0))*.40); s.folds(crunch=(1-t)*.4); return s,None
