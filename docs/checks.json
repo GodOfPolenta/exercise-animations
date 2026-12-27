@@ -1,4 +1,44 @@
 {
+ "back-squat": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
  "bench-press": {
   "files": "79e57a629a29",
   "checks": {
@@ -36,6 +76,126 @@
     "date": "2026-12-26",
     "result": "ok",
     "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "overhead-press": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "romanian-deadlift": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "hip-thrust": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
    }
   }
  },
@@ -79,6 +239,46 @@
    }
   }
  },
+ "hammer-curl": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
  "lateral-raise": {
   "files": "6e894242d695",
   "checks": {
@@ -116,6 +316,126 @@
     "date": "2026-12-26",
     "result": "ok",
     "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "chest-supported-reverse-fly": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "dumbbell-reverse-lunge": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "dumbbell-calf-raise": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
    }
   }
  },
@@ -239,6 +559,46 @@
    }
   }
  },
+ "jammer-leg-press": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
  "lat-pulldown": {
   "files": "88033881de60",
   "checks": {
@@ -276,6 +636,126 @@
     "date": "2026-12-26",
     "result": "ok",
     "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "seated-cable-row": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "overhead-cable-triceps": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "cable-lateral-raise": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
    }
   }
  },
@@ -358,6 +838,46 @@
     "date": "2026-12-26",
     "result": "ok",
     "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "hanging-leg-raise": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
    }
   }
  },
@@ -481,6 +1001,167 @@
    }
   }
  },
+ "lying-leg-curl": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "minor",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons",
+    "note": "the hands lie flat against the sides of the bench, they do not close round its edge"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "leg-extension": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "weighted-back-extension": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "side-plank": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
  "bird-dog": {
   "files": "97d7274f1427",
   "checks": {
@@ -519,6 +1200,126 @@
     "date": "2026-12-26",
     "result": "ok",
     "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "incline-treadmill-walk": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "split-squat": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "pull-up-bar": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
    }
   }
  },
@@ -563,6 +1364,126 @@
    }
   }
  },
+ "seated-dumbbell-press": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "chest-supported-row": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "preacher-curl": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
  "rope-pushdown": {
   "files": "e9637e0c7bfc",
   "checks": {
@@ -603,6 +1524,46 @@
    }
   }
  },
+ "close-grip-pulldown": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
  "front-plank": {
   "files": "dc1f424a3033",
   "checks": {
@@ -640,6 +1601,236 @@
     "date": "2026-12-26",
     "result": "ok",
     "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "deadlift": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "barbell-row": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "one-arm-dumbbell-row": {
+  "files": "",
+  "checks": {
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "push-up": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "incline-dumbbell-press": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "goblet-squat": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
    }
   }
  },
@@ -763,6 +1954,86 @@
    }
   }
  },
+ "dumbbell-shrug": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "incline-barbell-press": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
  "close-grip-bench-press": {
   "files": "3bfda96a63c8",
   "checks": {
@@ -803,6 +2074,166 @@
    }
   }
  },
+ "cable-fly": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "face-pull": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "bulgarian-split-squat": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "front-squat": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
  "skull-crusher": {
   "files": "70751a80582c",
   "checks": {
@@ -840,6 +2271,86 @@
     "date": "2026-12-26",
     "result": "ok",
     "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "chin-up": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "straight-arm-pulldown": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
    }
   }
  },
@@ -923,6 +2434,86 @@
    }
   }
  },
+ "ring-push-up": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "ring-dip": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
  "triceps-pushdown": {
   "files": "55a479ca9a8a",
   "checks": {
@@ -1003,6 +2594,126 @@
    }
   }
  },
+ "dumbbell-lunge": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "dumbbell-squat": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "dumbbell-romanian-deadlift": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
  "ez-bar-curl": {
   "files": "d646db8507ac",
   "checks": {
@@ -1040,6 +2751,86 @@
     "date": "2026-12-26",
     "result": "ok",
     "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "superman": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "diamond-push-up": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
    }
   }
  },
@@ -1123,6 +2914,126 @@
    }
   }
  },
+ "assisted-pull-up": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "assisted-dip": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "ring-pull-up": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
  "parallel-bar-knee-raise": {
   "files": "c6fb85deb2dd",
   "checks": {
@@ -1160,6 +3071,46 @@
     "date": "2026-12-26",
     "result": "ok",
     "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "jammer-incline-press": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
    }
   }
  },
@@ -1243,6 +3194,86 @@
    }
   }
  },
+ "glute-bridge": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "leg-press-45": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
  "machine-chest-press": {
   "files": "13aadb657236",
   "checks": {
@@ -1323,6 +3354,46 @@
    }
   }
  },
+ "cable-row-bench": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
  "machine-row": {
   "files": "d268137b929b",
   "checks": {
@@ -1363,43 +3434,243 @@
    }
   }
  },
- "hip-abduction-machine": {
-  "files": "0f45b4e55a0e",
+ "machine-leg-extension": {
+  "files": "",
   "checks": {
    "technique": {
-    "date": "2026-12-26",
-    "result": "ok",
-    "how": "23.png, audit; angle of the hips not measured"
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
    },
    "biomechanics": {
-    "date": "2026-12-26",
-    "result": "ok",
-    "how": "published picture 23.png (all 3 rows, both views), audit lines man+woman, solved joint angles and own body-only centre of gravity at t 0/.5/1"
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
    },
    "picture": {
-    "date": "2026-12-26",
-    "result": "ok",
-    "how": "published webp front+back at start/middle/end, man+woman+drawn, enlarged; audit lines man+woman"
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
    },
    "measured": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "result": "ok",
     "how": "audit.py and smooth.py, man and woman"
    },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
    "text": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "result": "ok",
     "how": "written points and instructions read by a reviewer of the technique"
    },
    "translation": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "seated-leg-curl": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "machine-lying-leg-curl": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "hip-abduction-machine": {
+  "files": "0f45b4e55a0e",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
     "result": "ok",
     "how": "one reviewer for English, one for Italian"
    },
    "second look": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "result": "ok",
-    "how": "not needed: the movement was not changed after this review"
+    "how": "new reviewers on the finished files after the last correction"
+   }
+  }
+ },
+ "hip-adduction-machine": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "pec-deck-fly": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
    }
   }
  },
@@ -1440,6 +3711,366 @@
     "date": "2026-12-26",
     "result": "ok",
     "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "hack-squat": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "standing-calf-machine": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "seated-calf-raise": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "treadmill-run": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "treadmill-walk": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "stationary-bike": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "elliptical-trainer": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "stair-climber": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "smith-machine-squat": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
    }
   }
  },
@@ -1683,13 +4314,133 @@
    }
   }
  },
+ "cable-pull-through": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "pallof-press": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "cable-wood-chop": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
  "single-arm-pulldown": {
   "files": "50fb695e359e",
   "checks": {
    "technique": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "result": "ok",
-    "how": "48.png, audit, joint measures"
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
    },
    "biomechanics": {
     "date": "2026-12-26",
@@ -1697,29 +4448,29 @@
     "how": "picture 48.png, both views, man, woman, drawn; audit lines (angles, load, balance, tempo); muscles in index.json"
    },
    "picture": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "result": "ok",
-    "how": "published files, both views, three figures, 4 moments enlarged, close-ups of hands/contacts of some figures; 48.png; audit lines man and woman"
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
    },
    "measured": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "result": "ok",
     "how": "audit.py and smooth.py, man and woman"
    },
    "text": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "result": "ok",
     "how": "written points and instructions read by a reviewer of the technique"
    },
    "translation": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "result": "ok",
     "how": "one reviewer for English, one for Italian"
    },
    "second look": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "result": "ok",
-    "how": "not needed: the movement was not changed after this review"
+    "how": "new reviewers on the finished files after the last correction"
    }
   }
  },
@@ -1760,6 +4511,1287 @@
     "date": "2026-12-26",
     "result": "ok",
     "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "sumo-deadlift": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "dumbbell-fly": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "dumbbell-front-raise": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "arnold-press": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "incline-dumbbell-curl": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "concentration-curl": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "upright-row": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "decline-bench-press": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "single-leg-romanian-deadlift": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "dumbbell-step-up": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "kettlebell-swing": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "farmers-walk": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "fixed",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "chest-dip": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "seated-barbell-press": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "crunch": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "reverse-crunch": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "bicycle-crunch": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "russian-twist": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "mountain-climber": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "bodyweight-squat": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "bench-dip": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "ab-wheel-rollout": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "burpee": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "box-jump": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "kettlebell-deadlift": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "kettlebell-goblet-squat": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "kettlebell-row": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "minor",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons",
+    "note": "drawn style, back view: the fingertips of the free hand stand out slightly past the thigh"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "kettlebell-press": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "kettlebell-clean": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "kettlebell-snatch": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "one-arm-kettlebell-swing": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   }
+  }
+ },
+ "kettlebell-windmill": {
+  "files": "",
+  "checks": {
+   "technique": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "biomechanics": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; audit lines"
+   },
+   "picture": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "finished files, both views, enlarged where doubtful; man, woman and drawn man, icons"
+   },
+   "measured": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "second look": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "new reviewers on the finished files after the last correction"
+   },
+   "text": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-27",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
    }
   }
  }
