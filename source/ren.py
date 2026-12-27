@@ -39,8 +39,8 @@ if __import__('os').path.exists(_c):
     for _k,_v in __import__('json').load(open(_c)).items():
         _n,_i=_k.rsplit('-',1)
         if _n in VW: _t=list(VW[_n]); _t[1+int(_i)]=_t[1+int(_i)][:2]+(tuple(_v[:3]),_v[3]); VW[_n]=tuple(_t)
-PRESS=('bench','ohp','jchest','jshoulder','dip','squat','dbpress')   # the bar low on the palm, over the forearm; everything that pulls hangs nearer the fingers
-BEND={**{k:(-17,-5) for k in ('pulldown','closepulldown','pullup','pullupbar')},'legraise':(-14,-14),'bench':(-6,-15),'squat':(-14,-10),'ohp':(-14,-8),'dip':(-10,-14),'dbpress':(-10,-6),'jchest':(-14,-6),'jshoulder':(-14,-8)}   # wrist at the start and at the end: under a bar it is slightly open, never rigid
+PRESS=('bench','ohp','jchest','jshoulder','dip','squat','dbpress','seatbb','chestdip')   # the bar low on the palm, over the forearm; everything that pulls hangs nearer the fingers
+BEND={**{k:(-17,-5) for k in ('pulldown','closepulldown','pullup','pullupbar')},'legraise':(-14,-14),'bench':(-6,-15),'squat':(-14,-10),'ohp':(-14,-8),'seatbb':(-14,-8),'chestdip':(-10,-14),'dip':(-10,-14),'dbpress':(-10,-6),'jchest':(-14,-6),'jshoulder':(-14,-8)}   # wrist at the start and at the end: under a bar it is slightly open, never rigid
 _j=HERE+'joints'+SFX+'.json'; TAB={k:{int(i):v for i,v in q.items()} for k,q in __import__('json').load(open(_j)).items()} if __import__('os').path.exists(_j) else {}
 _w=HERE+'warp'+SFX+'.json'; WARP=__import__('json').load(open(_w)) if __import__('os').path.exists(_w) else {}   # warp.py: even speed of the body along the movement
 OUT=dict.fromkeys(('lunge','calf','dbsquat','split','shrug','bulgarian','fwdlunge'),.022) if WOMAN else {}

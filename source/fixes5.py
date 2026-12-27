@@ -14,7 +14,7 @@ def install():
     patch('squat',('.485,-.118',f'.485,{W(-.099,-.097)}')); patch('smithsquat',('.485,-.118','.485,-.098'))
     patch('bbrow',('A(0,-.335,.09+np.sqrt(.795**2-.28**2))','A(0,-.300,.09+np.sqrt(.795**2-.245**2))'),('A(0,.172,.205)',f'A(0,{W(.137,.135)},.205)'))
     q=np.linspace(0,1,9); track=lambda n,man,woman: setattr(moves,n,curve(q,W(man,woman)))   # how far forward the load is, measured on the skin of each figure: it slides along the legs
-    track('dl_by',[.012,.024,.032,.032,.027,.026,.050,.085,.122],[.012,.025,.035,.037,.031,.019,.028,.062,.104]); moves.dl_dy=curve([0,.4,1],[.045,.03,-.150]); moves.dl_lean=curve([0,.22,.45,.75,1],[63,60,49,20,-1])
+    track('dl_by',[.012,.034,.042,.037,.027,.026,.050,.085,.122],[.012,.031,.040,.039,.031,.019,.028,.062,.104]); moves.dl_dy=curve([0,.4,1],[.045,.03,-.150]); moves.dl_lean=curve([0,.22,.45,.75,1],[63,60,49,20,-1])
     moves.dl_low=brentq(lambda q:common.hinge(moves.dl_by(0),moves.dl_dy(0),moves.dl_lean(0),q,common.G)[2]-.225,.40,.80)
     patch('deadlift',('_by(t)','dl_by(t)'),('_lean(t)','dl_lean(t)'),('_dy(t)','dl_dy(t)'),('_low+(.853-_low)','dl_low+(.853-dl_low)'))
     patch('goblet',('A(0,.260,.335)',f'A(0,{W(.212,.199)},.335)'))
@@ -52,7 +52,7 @@ def install():
     patch('banddip',('A(-m*.02,-1,-.05)','A(m*.06,-1,-.05)')); VW['banddip']=(VW['banddip'][0],(-48,6)+VW['banddip'][1][2:],VW['banddip'][2])
     patch('dbpress',('mix(.235,.035,q**1.2)','mix(.165,.035,q**1.2)'))
     patch('bulgarian',('top+.052','top+.031'),('A(-.10,.30,.09)','A(-.10,.21,.09)'),('mix(6,15,t)','mix(6,23,t)'))
-    patch('dbsquat',('mix(.105,.27,','mix(.138,.290,')); patch('hammer',('h=h+X*m*.0','h=h+X*m*'+W('.032','.038')+'*(1-t)'))
+    patch('dbsquat',('mix(.105,.27,','mix(.138,.290,')); patch('hammer',('h=h+X*m*.0','h=h+X*m*'+W('.048','.054')+'*(1-t)'))
     if not WOMAN: patch('woodchop',('ax*.041*m','ax*.047*m'))
     patch('ohtri',('A(0,.0,.915)','A(0,.0,.905)'))
     patch('facepull',('stand(s,.14,12,.0,-3)','stand(s,.14,12,.02,-9)'),('A(0,1.25,0)','A(0,1.36,0)'))

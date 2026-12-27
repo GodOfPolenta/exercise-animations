@@ -131,3 +131,18 @@ def farmer(t):
     s.head(-.02); s.folds(); return s,None
 from scipy.interpolate import CubicHermiteSpline
 TAU_=2*np.pi; PIT=curve([a+n for n in(-1,0,1) for a in _fp+[.74,.90]],(_fv+[-22,12])*3); SWY=CubicHermiteSpline([FT,1.],[F1,F0],[-STEP,-STEP])
+
+@add('chestdip','chest-dip','Dip per il petto',M(['pectoralis'],['deltoid-ant','triceps']),(-62,6,(0,.05,1.1),2.5),(-132,8,(0,.05,1.1),2.5),down=1.9,low=.35,up=1.2,high=.45)
+def chestdip(t):
+    """The trunk leans well forward from the first moment and the elbows go a little out to the sides: that is what makes it a dip for the chest and not for the triceps."""
+    s=S(); zb=1.30; g=.285; dz=mix(.610,.345,t); lean=mix(16,38,t); R=upright(lean); sh=A(0,mix(.050,.235,t),zb+dz); s.torso(sh-R@A(0,0,.462),R); hip=s.fr['pelvis'][0]
+    for m in(-1,1): s.leg(m,hip+A(m*.055,mix(-.24,-.30,t),mix(-.75,-.72,t)),A(0,.6,-.8),Y,up=A(0,.8,.6)); s.arm(m,A(m*g,.02,zb),A(m*mix(.30,.55,t),-1,-.05),-X*m,bar=Y)
+    station(s,.66,-1,out=.31,gd=g); s.head(np.radians(lean)*.55); s.folds(); return s,None
+
+_sy=curve([0,.10,.24,.42,.62,.82,1],[.077 if WOMAN else .091,.112,.132,.132,.100,.050,.014])
+@add('seatbb','seated-barbell-press','Lento avanti da seduto con bilanciere',M(['deltoid-ant','deltoid-lat'],['triceps','trapezius','serratus']),(-34,8,(0,.1,1.),2.4),(-128,10,(0,.1,1.),2.4),down=1.3,low=.45,up=2.0,high=.4)
+def seatbb(t):
+    """Seated with a steep backrest: the bar starts on the front of the shoulders, goes round the chin and ends above the shoulders."""
+    s=S(); lean=-10; Rt=upright(lean); hip=A(0,0,.600); s.torso(hip,Rt); sh=s.sho(1); bar=A(0,sh[1]+float(_sy(t)),sh[2]+mix(.045,.612 if WOMAN else .621,t)); s.barbell(bar); s.arm(1,bar+X*.29,A(mix(.20,.42,t),mix(.60,.42,t),-1+.5*t),Y); s.arm(-1,bar-X*.29,A(-mix(.20,.42,t),mix(.60,.42,t),-1+.5*t),Y)
+    for m in(-1,1): s.leg(m,A(m*.20,.46,.09),unit(A(m*.25,1,0)),A(m*.35,1,.4))
+    b=Rt[:,2]; moves.adjustable_bench(s,hip-Rt[:,1]*.110+b*((.110*Rt[2,1]-.104)/b[2]),b,.36,.80); s.head(.06,back=.024*np.sin(np.pi*min(1,t/.8))); s.folds(crunch=.2); return s,None
