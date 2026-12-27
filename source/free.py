@@ -8,7 +8,8 @@ def floor_leg(by,dy,lean,legs,w,ay):
     """Hips and bar height of a pull with straight arms and a wide stance: like hinge(), but the ankles are w from the middle."""
     R=upright(lean); c=R@A(0,0,.462); hy=by+dy-c[1]; hz=.09+np.sqrt(legs**2-(hy-ay)**2-(w-.088)**2); return A(0,hy,hz),R,hz+c[2]-np.sqrt(ARM_**2-dy**2-(SG-.193)**2)
 SG,SW_,SY=.225,.37,-.045   # half grip, half stance, depth of the ankles
-_sl=curve([0,.25,.5,.75,1],[55,51,39,18,-2]); _sd=curve([0,.4,1],[.030,.015,-.145]); _sb=curve([0,.45,1],[.050,.048,.070]); _sr=curve([0,.25,.5,1],[0,.33,.68,1])
+_sq=np.linspace(0,1,9); _sbar=np.array([.015,.032,.040,.0505,.065,.065,.065,.069,.082] if WOMAN else [.018,.030,.037,.043,.057,.060,.070,.076,.092])   # the bar starts over the middle of the foot and slides along shins and thighs
+_sl=curve([0,.25,.5,.75,1],[50,48,38.5,18,-2]); _sb=curve(_sq,_sbar); _sd=curve(_sq,curve([0,.4,1],[.074,.063,-.075])(_sq)-_sbar); _sr=curve([0,.25,.5,1],[0,.33,.68,1])
 _slow=brentq(lambda q:floor_leg(_sb(0),_sd(0),_sl(0),q,SW_,SY)[2]-.225,.45,.82)
 @add('sumo','sumo-deadlift','Stacco sumo',M([GL,QUAD,'adductors'],[HAM,ES,'trapezius',FA]),(-24,8,(0,0,.86),2.2),(-150,10,(0,0,.86),2.2),**UPW)
 def sumo(t):
@@ -123,7 +124,7 @@ def farmer(t):
         if p<FT: y=mix(F0,F1,p/FT); pit=float(PIT(p)); lift=0
         else: v=(p-FT)/(1-FT); y=float(SWY(p)); pit=float(PIT(p)); lift=.040*np.sin(np.pi*v)**1.5
         toe,up,an=ground(pit,y,lift+.014*bump(p,.50,FT,.74)); s.leg(m,an+X*m*.085,toe,Y,up=up)
-    for i,m in enumerate((-1,1)): h=s.sho(m)+A(m*.085,.012+.012*m*np.cos(TAU_*t),-.614); s.arm(m,h,A(0,-1,0),-X*m,bar=Y); s.dumbbell(110+5*i,h,Y,r=.110)
+    for i,m in enumerate((-1,1)): h=s.sho(m)+A(m*(.085+.013*WOMAN),.012+.012*m*np.cos(TAU_*t),-.614); s.arm(m,h,A(0,-1,0),-X*m,bar=Y); s.dumbbell(110+5*i,h,Y,r=.110)
     s.box(60,A(0,0,-.012),np.eye(3),A(.36,.72,.010),.004); k=0
     for j in range(-3,4):
         y=j*STEP/3-STEP*t+0.; y=(y+STEP*7/6)%(STEP*7/3)-STEP*7/6; a,b=max(y-.020,-.70),min(y+.020,.70)

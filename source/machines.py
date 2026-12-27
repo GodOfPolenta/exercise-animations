@@ -130,7 +130,7 @@ def thighs(s,hip,q,side,g=80):
 def abdadd(t,q0,q1,side):
     s=S(); hip=A(0,0,.640); lean=-14; s.torso(hip,upright(lean)); chair(s,hip,lean,deep=.30,front=.06,wide=.15); thighs(s,hip,mix(q0,q1,t),side)
     for m in(-1,1): rest(s,m,grips(s,hip,m,x=.235,y=.0,z=-.075))
-    s.tube(98,A(0,.06,hip[2]-.24),A(0,.06,hip[2]-.18),.03); s.tube(99,A(-.09,0,hip[2]-.24),A(.09,0,hip[2]-.24),.028,Z); tower(s,A(0,-.86,0),Y,.02+.24*t); s.head(.10); s.folds(crunch=.3); return s,None
+    s.tube(98,A(0,.06,hip[2]-.24),A(0,.06,hip[2]-.18),.03); s.tube(99,A(-.09,0,hip[2]-.24),A(.09,0,hip[2]-.24),.028,Z); tower(s,A(0,-.86,0),Y,.02+.24*t); s.head(-.10); s.folds(crunch=.3); return s,None
 @add('abductor','hip-abduction-machine','Abductor',M(['gluteus-medius','tensor-fasciae'],['gluteus-maximus']),(64,14,(0,.1,.8),2.1),(8,14,(0,.1,.8),2.1),down=1.2,low=.45,up=1.9,high=.35)
 def abductor(t):
     """The knees push the pads outwards; the trunk stays on the back rest."""
