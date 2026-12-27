@@ -2,7 +2,7 @@
 
 *[English](README.md)*
 
-Animazioni in ciclo di 113 esercizi da palestra, davanti e dietro, con i muscoli al lavoro
+Animazioni in ciclo di 127 esercizi da palestra, davanti e dietro, con i muscoli al lavoro
 colorati. Due stili con gli stessi movimenti: una figura in 3D e un disegno da libro di
 anatomia. Ci sono anche gli script che le producono, quindi puoi cambiare un esercizio o
 disegnare la tua attrezzatura.
