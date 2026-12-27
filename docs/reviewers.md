@@ -58,7 +58,7 @@ A strength coach. For every exercise, with the pictures and the numbers next to 
 ## Picture
 
 1. **Hands:** on the handle, thumb round it, palm the right way, both the same, at the start, half way and the end.
-2. **Contacts:** what should touch touches, for the man **and** the woman; `through` and `load` of `audit.py`.
+2. **Contacts:** what should touch touches, for the man **and** the woman; `through`, `load` and `arms` of `audit.py`.
 3. **Clipping:** nothing passes through anything, half way too.
 4. **Gear:** complete, plausible, moves as it would.
 5. **Colours:** the working muscles can be seen; one-sided ones on the right side in every style.

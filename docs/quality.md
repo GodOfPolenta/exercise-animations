@@ -40,7 +40,9 @@ A picture of the whole figure hides mistakes. Before any review, look at `review
 - **Contact**: hips, back, chest, thighs, shins and heels on the pads and plates they should rest on; feet flat
   where the exercise wants them flat, balls of the feet on the step where it does not.
 - **Clipping**: no limb through the body, no lever, cable or frame through a limb, over the whole movement. A
-  lever that is clear at both ends can still pass through a post half way.
+  lever that is clear at both ends can still pass through a post half way. `arms` of `audit.py` tells how deep elbow
+  and forearm go into the trunk: up to about 55 mm on the man and 45 mm on the woman is an arm that rests against the
+  ribs, more has to be looked at close up; a correction of an elbow can push it in (it happened with a row).
 - **Gear**: levers turn about the joint or pivot they should, nothing floats, nothing ends in the air.
 - **Muscles**: the coloured ones can be seen in at least one view, better in `main`. If not, turn the camera.
 - **Face and neck**: head in line with the trunk, eyes open, nothing in front of them that looks broken.

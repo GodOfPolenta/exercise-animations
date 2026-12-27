@@ -29,7 +29,7 @@ def kbgoblet(t):
 def kbrow(t):
     """Split stance, the left hand leans on the front thigh; back long and still, the right elbow travels towards the hip."""
     s=S(); R=upright(57); hip=A(.02,-.235,.800); s.torso(hip,R); toe=unit(A(.05,1,0)); s.leg(-1,A(-.09,.150,.09),unit(A(-.08,1,0)),A(-.10,1,0)); p=np.radians(24); s.leg(1,A(.19,-.520,.138),A(.10,np.cos(p),-np.sin(p)),A(.12,1,0),up=A(0,np.sin(p),np.cos(p)))
-    h0,k=s.fr['leg0'][:2]; u=unit(k-h0); up=unit(Z-u*(Z@u)); s.arm(-1,mix(h0,k,.60)+up*.120+X*.012,A(-1,-.5,.1),-up,flat=unit(u+X*.55)); sr=s.sho(1); h=mix(sr+A(.010,.0,-ARM_),hip+R@A(.245,.150,.175),t)+Y*.025*np.sin(np.pi*t)
+    h0,k=s.fr['leg0'][:2]; u=unit(k-h0); up=unit(Z-u*(Z@u)); s.arm(-1,mix(h0,k,.60)+up*W(.117,.103),A(-1,-.5,.1),-up,flat=unit(u+X*.18)); sr=s.sho(1); h=mix(sr+A(.010,.0,-ARM_),hip+R@A(.245,.150,.175),t)+Y*.025*np.sin(np.pi*t)
     P=R@A(.16,-1,-.25); s.arm(1,h,P,-X,bar=Y,el=ik(sr,h,UPPER,FORE,P)); kettlebell(s,h,-Z,Y); s.head(.30); s.folds(); return s,None
 
 RACK=A(-.035,.190,.030); UPP=A(.035,.030,.622)
