@@ -1,0 +1,1766 @@
+{
+ "bench-press": {
+  "files": "79e57a629a29",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "picture 03, both views, three figures; audit lines man and woman; gap and path at 7 moments"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published picture 03.png (all 3 rows, both views), audit lines man+woman, solved joint angles and own body-only centre of gravity at t 0/.5/1"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "start, middle and end of both published views enlarged, all three figures; audit lines of man and woman"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "curl-21": {
+  "files": "e2bd1c1d27a7",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "picture 11, both views, three figures; audit lines man and woman; timeline and path"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published picture 11.png (all 3 rows, both views), audit lines man+woman, solved joint angles and own body-only centre of gravity at t 0/.5/1"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "start, middle and end of both published views enlarged, all three figures; audit lines of man and woman"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "lateral-raise": {
+  "files": "6e894242d695",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "30.png; audit; hand positions"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "picture 30.png, both views, man, woman, drawn; audit lines (angles, load, balance, tempo); muscles in index.json"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published webp front+back at start/middle/end, man+woman+drawn, enlarged; audit lines man+woman"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "jammer-chest-press": {
+  "files": "71c5e70005f7",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "26.png enlarged, audit, hand against chest front"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published picture 26.png (all 3 rows, both views), audit lines man+woman, solved joint angles and own body-only centre of gravity at t 0/.5/1"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published webp front+back at start/middle/end, man+woman+drawn, enlarged; audit lines man+woman"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "jammer-shoulder-press": {
+  "files": "0e84f5d00da1",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "28.png enlarged, audit, hand position"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published picture 28.png (all 3 rows, both views), audit lines man+woman, solved joint angles and own body-only centre of gravity at t 0/.5/1"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published webp front+back at start/middle/end, man+woman+drawn, enlarged; audit lines man+woman"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "jammer-row": {
+  "files": "9bae156ce82a",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "27.png enlarged, audit, hand against trunk front"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published picture 27.png (all 3 rows, both views), audit lines man+woman, solved joint angles and own body-only centre of gravity at t 0/.5/1"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published webp front+back at start/middle/end, man+woman+drawn, enlarged; audit lines man+woman; the 143/161 mm of the audit is sideways: the hands end beside the trunk, 29 mm from its front (man), so complete"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "lat-pulldown": {
+  "files": "88033881de60",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "29.png; side close-up at the end (man); bar-to-chest distance measured for both. 'load -21' in the audit is the thigh pad, not the bar"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "picture 29.png, both views, man, woman, drawn; audit lines (angles, load, balance, tempo); muscles in index.json"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published webp front+back at start/middle/end, man+woman+drawn, enlarged; audit lines man+woman; bar reaches the upper chest: -2 mm man, +7 mm woman; thigh pad pressed 22 mm on the man, acceptable"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "cable-crunch": {
+  "files": "920bcdfacc6b",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "picture 05, both views, three figures; audit lines man and woman; trunk angles"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published picture 05.png (all 3 rows, both views), audit lines man+woman, solved joint angles and own body-only centre of gravity at t 0/.5/1"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "start, middle and end of both published views enlarged, all three figures; audit lines of man and woman"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "pull-up": {
+  "files": "2b183045d4f0",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "minor",
+    "how": "40.png; audit elbow 27>144; head and bar height measured",
+    "note": "The hang is not complete: elbow 27 deg for the man (woman 20; pull-up-bar 18 / 14). Start about 1-2 cm lower: in pullup of more.py raise .619 in mix(.619,.060,t) by .012-.015, then read the drawn elbow in review.py angles, wanted under about 18. Not tried. The top is right: chin about 8 cm above the bar."
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "minor",
+    "how": "picture 40.png, both views, man, woman, drawn; audit lines (angles, load, balance, tempo); muscles in index.json",
+    "note": "Bottom: elbows still bent 27 deg (woman 20, pull-up-bar 18): not a full hang. Lower the start by 1-2 cm to reach about 15 deg."
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published files, both views, three figures, 4 moments enlarged, close-ups of hands/contacts of some figures; 40.png; audit lines man and woman"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "landmine-row": {
+  "files": "12d0c09ebd96",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "29.png all rows; audit; hand-to-trunk measured"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "picture 29.png, both views, man, woman, drawn; audit lines (angles, load, balance, tempo); muscles in index.json"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published webp front+back at start/middle/end, man+woman+drawn, enlarged; audit lines man+woman; plates stop 29/42 mm from the chest, limited by the plate"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "triceps-dip": {
+  "files": "d1cc438898c6",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "55.png, audit"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "picture 55.png, both views, man, woman, drawn; audit lines (angles, load, balance, tempo); muscles in index.json"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published files, both views, three figures, 4 moments enlarged, close-ups of hands/contacts of some figures; 55.png; audit lines man and woman"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "landmine-180": {
+  "files": "d95237efaff5",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "28.png enlarged, audit; hands not judged close up"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published picture 28.png (all 3 rows, both views), audit lines man+woman, solved joint angles and own body-only centre of gravity at t 0/.5/1"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published webp front+back at start/middle/end, man+woman+drawn, enlarged; audit lines man+woman"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "bird-dog": {
+  "files": "97d7274f1427",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "picture 04, both views, three figures; audit lines man and woman; joint coordinates"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published picture 04.png (all 3 rows, both views), audit lines man+woman, solved joint angles and own body-only centre of gravity at t 0/.5/1"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "minor",
+    "how": "start, middle and end of both published views enlarged, all three figures; audit lines of man and woman",
+    "note": "Scene still warns \"arm1 short by\" up to 40 mm. It is the free raised arm, so nothing is visibly wrong, but the limit in quality.md is no warning: shorten its target by 4 cm."
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "dead-bug": {
+  "files": "67df307103bb",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "picture 12, both views, three figures; audit lines man and woman; joint coordinates"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published picture 12.png (all 3 rows, both views), audit lines man+woman, solved joint angles and own body-only centre of gravity at t 0/.5/1"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "minor",
+    "how": "start, middle and end of both published views enlarged, all three figures; audit lines of man and woman",
+    "note": "Scene still warns \"arm1 short by\" up to 40 mm on the free arm; nothing visible. Shorten its target by 4 cm."
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "rope-pushdown": {
+  "files": "e9637e0c7bfc",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "44.png, audit, joint measures"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "picture 44.png, both views, man, woman, drawn; audit lines (angles, load, balance, tempo); muscles in index.json"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published files, both views, three figures, 4 moments enlarged, close-ups of hands/contacts of some figures; 44.png; audit lines man and woman"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "front-plank": {
+  "files": "dc1f424a3033",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "19.png, audit"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published picture 19.png (all 3 rows, both views), audit lines man+woman, solved joint angles and own body-only centre of gravity at t 0/.5/1"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published webp front+back at start/middle/end, man+woman+drawn, enlarged; audit lines man+woman"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "barbell-curl": {
+  "files": "40e20aca9fe0",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "picture 02, both views, three figures; audit lines man and woman; path at 7 moments"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published picture 02.png (all 3 rows, both views), audit lines man+woman, solved joint angles and own body-only centre of gravity at t 0/.5/1"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "start, middle and end of both published views enlarged, all three figures; audit lines of man and woman"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "dumbbell-curl": {
+  "files": "676cb43a7823",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "picture 14, both views, three figures; audit lines man and woman; path at 7 moments"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published picture 14.png (all 3 rows, both views), audit lines man+woman, solved joint angles and own body-only centre of gravity at t 0/.5/1"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "start, middle and end of both published views enlarged, all three figures; audit lines of man and woman"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "dumbbell-bench-press": {
+  "files": "4969b4c57884",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "picture 13, both views, three figures; audit lines man and woman; path at 7 moments"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published picture 13.png (all 3 rows, both views), audit lines man+woman, solved joint angles and own body-only centre of gravity at t 0/.5/1"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "start, middle and end of both published views enlarged, all three figures; audit lines of man and woman"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "close-grip-bench-press": {
+  "files": "3bfda96a63c8",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "picture 10, both views, three figures; audit lines man and woman; gap and path at 7 moments"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published picture 10.png (all 3 rows, both views), audit lines man+woman, solved joint angles and own body-only centre of gravity at t 0/.5/1"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "start, middle and end of both published views enlarged, all three figures; audit lines of man and woman"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "skull-crusher": {
+  "files": "70751a80582c",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "49.png, side close-up of the end (man), audit, upper-arm angles"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "picture 49.png, both views, man, woman, drawn; audit lines (angles, load, balance, tempo); muscles in index.json"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published files, both views, three figures, 4 moments enlarged, close-ups of hands/contacts of some figures; 49.png; audit lines man and woman"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "single-leg-glute-bridge": {
+  "files": "5d502b7e695b",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "48.png, audit, hip angles"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "picture 48.png, both views, man, woman, drawn; audit lines (angles, load, balance, tempo); muscles in index.json"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published files, both views, three figures, 4 moments enlarged, close-ups of hands/contacts of some figures; 48.png; audit lines man and woman"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "ring-row": {
+  "files": "12940fc27cca",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "43.png enlarged, side close-up of the end (man), audit"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "picture 43.png, both views, man, woman, drawn; audit lines (angles, load, balance, tempo); muscles in index.json"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published files, both views, three figures, 4 moments enlarged, close-ups of hands/contacts of some figures; 43.png; audit lines man and woman"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "triceps-pushdown": {
+  "files": "55a479ca9a8a",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "55.png, audit, joint measures"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "picture 55.png, both views, man, woman, drawn; audit lines (angles, load, balance, tempo); muscles in index.json"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published files, both views, three figures, 4 moments enlarged, close-ups of hands/contacts of some figures; 55.png; audit lines man and woman"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "one-arm-triceps-extension": {
+  "files": "75bbd3d360f0",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "35.png; audit; elbow positions"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "picture 35.png, both views, man, woman, drawn; audit lines (angles, load, balance, tempo); muscles in index.json"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published webp front+back at start/middle/end, man+woman+drawn, enlarged; audit lines man+woman"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "ez-bar-curl": {
+  "files": "d646db8507ac",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "18.png enlarged, audit, source"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published picture 18.png (all 3 rows, both views), audit lines man+woman, solved joint angles and own body-only centre of gravity at t 0/.5/1"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "start, middle and end of both published views enlarged, all three figures; audit lines of man and woman"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "plank-to-push-up": {
+  "files": "f6bd025ca60e",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "39.png; side close-up half way (man); audit"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "picture 39.png, both views, man, woman, drawn; audit lines (angles, load, balance, tempo); muscles in index.json"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published files, both views, three figures, 4 moments enlarged, close-ups of hands/contacts of some figures; 39.png; audit lines man and woman"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "rowing-machine": {
+  "files": "e90e2b389922",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "45.png, audit, own gear-to-trunk distance"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "picture 45.png, both views, man, woman, drawn; audit lines (angles, load, balance, tempo); muscles in index.json"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published files, both views, three figures, 4 moments enlarged, close-ups of hands/contacts of some figures; 45.png; audit lines man and woman"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "parallel-bar-knee-raise": {
+  "files": "c6fb85deb2dd",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "38.png; audit; source angles (thigh 117 deg, pelvis 30)"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "picture 38.png, both views, man, woman, drawn; audit lines (angles, load, balance, tempo); muscles in index.json"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published files, both views, three figures, 4 moments enlarged, close-ups of hands/contacts of some figures; 38.png; audit lines man and woman"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "overhead-dumbbell-extension": {
+  "files": "6aa36c42b739",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "36.png; audit; hand positions"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "picture 36.png, both views, man, woman, drawn; audit lines (angles, load, balance, tempo); muscles in index.json"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published webp front+back at start/middle/end, man+woman+drawn, enlarged; audit lines man+woman"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "dumbbell-floor-press": {
+  "files": "9e61d69feabc",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "15.png, audit, arm height measured on the mesh of both"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published picture 15.png (all 3 rows, both views), audit lines man+woman, solved joint angles and own body-only centre of gravity at t 0/.5/1"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "start, middle and end of both published views enlarged, all three figures; audit lines of man and woman"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "machine-chest-press": {
+  "files": "13aadb657236",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "32.png; side close-up of the start (man); hand positions; pads (man)"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "picture 32.png, both views, man, woman, drawn; audit lines (angles, load, balance, tempo); muscles in index.json"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published webp front+back at start/middle/end, man+woman+drawn, enlarged; audit lines man+woman"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "machine-shoulder-press": {
+  "files": "373777821d6b",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "34.png; audit; hand positions; pads (man)"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "picture 34.png, both views, man, woman, drawn; audit lines (angles, load, balance, tempo); muscles in index.json"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published webp front+back at start/middle/end, man+woman+drawn, enlarged; audit lines man+woman"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "machine-row": {
+  "files": "d268137b929b",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "34.png; audit; pads; hand positions"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "picture 34.png, both views, man, woman, drawn; audit lines (angles, load, balance, tempo); muscles in index.json"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published webp front+back at start/middle/end, man+woman+drawn, enlarged; audit lines man+woman; chest on the pad, -4/-5 mm"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "hip-abduction-machine": {
+  "files": "0f45b4e55a0e",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "23.png, audit; angle of the hips not measured"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published picture 23.png (all 3 rows, both views), audit lines man+woman, solved joint angles and own body-only centre of gravity at t 0/.5/1"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published webp front+back at start/middle/end, man+woman+drawn, enlarged; audit lines man+woman"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "reverse-pec-deck": {
+  "files": "a9fa38101ce2",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "41.png; audit; pads; hand positions"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "picture 41.png, both views, man, woman, drawn; audit lines (angles, load, balance, tempo); muscles in index.json"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published files, both views, three figures, 4 moments enlarged, close-ups of hands/contacts of some figures; 41.png; audit lines man and woman"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "smith-machine-bench-press": {
+  "files": "e5b433e8f177",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "49.png, audit, forearm angles"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "picture 49.png, both views, man, woman, drawn; audit lines (angles, load, balance, tempo); muscles in index.json"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published files, both views, three figures, 4 moments enlarged, close-ups of hands/contacts of some figures; 49.png; audit lines man and woman"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "smith-machine-incline-press": {
+  "files": "3a2bc44e1361",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "50.png, side close-up of the end (man), audit, own bar distances"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "picture 50.png, both views, man, woman, drawn; audit lines (angles, load, balance, tempo); muscles in index.json"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published files, both views, three figures, 4 moments enlarged, close-ups of hands/contacts of some figures; 50.png; audit lines man and woman"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "assisted-pull-up-machine": {
+  "files": "459c76caad8e",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "picture 01, both views, three figures; audit lines man and woman; chin height measured (man)"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published picture 01.png (all 3 rows, both views), audit lines man+woman, solved joint angles and own body-only centre of gravity at t 0/.5/1"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "start, middle and end of both published views enlarged, all three figures; audit lines of man and woman"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "cable-curl": {
+  "files": "7d2d98f628c3",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "picture 05, both views, three figures; audit lines man and woman; path at 7 moments"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published picture 05.png (all 3 rows, both views), audit lines man+woman, solved joint angles and own body-only centre of gravity at t 0/.5/1"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "start, middle and end of both published views enlarged, all three figures; audit lines of man and woman"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "low-to-high-cable-fly": {
+  "files": "d14f2773e5fd",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "31.png; audit; hand gap measured"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "picture 31.png, both views, man, woman, drawn; audit lines (angles, load, balance, tempo); muscles in index.json"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published webp front+back at start/middle/end, man+woman+drawn, enlarged; audit lines man+woman; cable 12 mm clear of the forearms"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "cable-glute-kickback": {
+  "files": "0ea1232ecbe3",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "picture 06, both views, three figures; audit lines man and woman; joint coordinates"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published picture 06.png (all 3 rows, both views), audit lines man+woman, solved joint angles and own body-only centre of gravity at t 0/.5/1"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "start, middle and end of both published views enlarged, all three figures; audit lines of man and woman"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "single-arm-pulldown": {
+  "files": "50fb695e359e",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "48.png, audit, joint measures"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "picture 48.png, both views, man, woman, drawn; audit lines (angles, load, balance, tempo); muscles in index.json"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published files, both views, three figures, 4 moments enlarged, close-ups of hands/contacts of some figures; 48.png; audit lines man and woman"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ },
+ "ab-crunch-machine": {
+  "files": "b5d1fd84b833",
+  "checks": {
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "picture 00, both views, three figures; audit lines man and woman; trunk angles measured"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published picture 00.png (all 3 rows, both views), audit lines man+woman, solved joint angles and own body-only centre of gravity at t 0/.5/1"
+   },
+   "picture": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "start, middle and end of both published views enlarged, all three figures; audit lines of man and woman"
+   },
+   "measured": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "audit.py and smooth.py, man and woman"
+   },
+   "text": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique"
+   },
+   "translation": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "one reviewer for English, one for Italian"
+   },
+   "second look": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "not needed: the movement was not changed after this review"
+   }
+  }
+ }
+}
