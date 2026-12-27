@@ -33,7 +33,7 @@ def install():
     patch('jchest',('rack(s,py-1.1,py)','rack(s,py-.92,py)')); patch('jshoulder',('rack(s,py+1.1,py)','rack(s,py+.92,py)')); patch('jrow',('rack(s,py+1.1,py)','rack(s,py+.92,py)'))
     patch('walk',('A(.36,.03,.13)','A(.376,.034,.13)'),('b1=A(m*.33,.86,1.30)','b1=A(m*.33,.866,1.275)'),('b1-Z*.10','b1-Z*.075'))
     patch('landmine',('s=Scene(); q=2*t-1','s=Scene(); s.grip_r=.0215; q=2*t-1'),('B(L+.05),.025','B(L+.075),.0215'),('m*.8,-.1,-1),R@A(-m,.10,.25)','m*.8,-.1,-1),R@A(-m,.10,.25)'))
-    patch('legcurl',('A(m*.156,.70,top-.050),A(m*1,.1,-.75),A(-m*.4,0,1),bar=Y','A(m*.166,.62,top-.040),A(m*1,-.2,-.35),A(-m,0,.05),flat=A(0,1,-.30)'))
+    patch('legcurl',('A(m*.156,.70,top-.050),A(m*1,.1,-.75),A(-m*.4,0,1),bar=Y','A(m*.174,.62,top-.040),A(m*1,-.2,-.35),A(-m,0,.05),flat=A(0,1,-.30)'))
     patch('backext',('s=Scene(); q=','s=Scene(); s.grip_r=.018; q='),('s.arm(m,c+R@A(-m*.075,.042+.040*i,.035-.05*i),R@A(m*.8,.25,-.9),-R[:,1],flat=R@A(-m*.95,0,.25))','s.arm(m,c+R@A(m*.150,0,-.03),R@A(m*.8,-.15,-.9),R@A(-m,0,0),bar=R@A(m*.15,0,1))'))
     # gear: neutral 80 cm handle on the lat machine, big plates on the landmine, back extension without a plate
     patch('pulldown',('rod3(s,(90,90,90),[bar-X*.52-Z*.07,bar-X*.36,bar+X*.36,bar+X*.52-Z*.07],.0145)',"rod3(s,(90,90,90,90),[bar-X*.355-Z*.055,bar-X*.19-Z*.05,bar,bar+X*.19-Z*.05,bar+X*.355-Z*.055],.0135); [(s.cyl(97+j,bar+X*u*.385-Y*.075,bar+X*u*.385+Y*.075,.0155,.004),s.cone(100+j,bar+X*u*.350-Z*.055,bar+X*u*.385-Y*.066,.012,.012)) for j,u in enumerate((-1,1))]"),

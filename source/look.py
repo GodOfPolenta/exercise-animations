@@ -34,7 +34,7 @@ def fields(act):
     p,h,o=f(nm==1),f((nm>0)&(nm<1)),f(nm==0); lim=lambda q:(.085-q)*.6-.03*(head+hand+foot); g=.1*ss(.10-z,0,.02)*(ss(.016-abs(x),0,.010)*ss(y,-.010,.015)*ss(z,-.012,.006) if WOMAN else ss(.013-abs(x),0,.010)*ss(y,-.030,.0)*ss(z,.004,.026))   # the groin stays grey, less of it on her: the whole inner thigh takes colour
     g=np.maximum(g,.035*ss(-z,.600,.720)*np.isin(name,['soleus','gastrocnemius','peroneus']))   # the calf fades out over its tendon, the same on both legs
     g=np.maximum(g,.1*ss(-z,.660,.740)*(name=='tibialis-anterior'))   # and the shin above the ankle: no patch of colour on the instep
-    if WOMAN and act.get('adductors',0)==.5 and not any(k.startswith(('vastus','rectus-f')) for k in act): g=np.maximum(g,.1*ss(R['P'][:,1],-.005,.025)*(name=='adductors'))   # hip extension: only their back part helps, the front one bends the hip
+    if act.get('adductors',0)==.5 and not any(k.startswith(('vastus','rectus-f')) for k in act): g=np.maximum(g,.1*ss(R['P'][:,1],-.005,.025)*(name=='adductors'))   # hip extension: only their back part helps, the front one bends the hip
     return np.minimum(np.minimum(o,h)-p,lim(p))-g,np.minimum(np.minimum(o,p)-h,lim(h))-g
 groove=np.exp(-(gap/.0045)**2)*pres
 along=R['along']; name=np.array([NM[int(g)] for g in lab]); Nr=R['N']
