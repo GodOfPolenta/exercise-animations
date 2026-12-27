@@ -1711,6 +1711,16 @@
     "date": "2026-12-27",
     "result": "ok",
     "how": "one reviewer for English, one for Italian"
+   },
+   "technique": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published pictures, both views; audit lines; the movement has not changed since"
+   },
+   "biomechanics": {
+    "date": "2026-12-26",
+    "result": "ok",
+    "how": "published pictures, audit lines, joint angles; the movement has not changed since"
    }
   }
  },
