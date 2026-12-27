@@ -1,11 +1,12 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
-"""Check that the index and the files agree, and that every animation opens. Needs Pillow."""
+"""Check that the index and the files agree, and that every animation opens and has passed its checks. Needs Pillow."""
 
 import json
 import re
 import sys
 from pathlib import Path
 
+from checks import JSON, load, missing
 from PIL import Image
 
 REPO = Path(__file__).resolve().parent.parent
@@ -38,7 +39,7 @@ def problems() -> list[str]:
             with Image.open(path) as im:
                 if im.size != (560, 560) or getattr(im, "n_frames", 1) < 2 or im.mode != "RGBA":
                     found.append(f"{path.name}: expected an animated, transparent, 560 px WebP")
-    return found
+    return found + missing(load(JSON))
 
 
 if __name__ == "__main__":

@@ -47,26 +47,14 @@ A picture of the whole figure hides mistakes. Before any review, look at `review
 
 ## The independent reviews
 
-The author does not see their own mistakes, so **whoever made an animation never approves it**. For every new
-set, and for every movement that changes, at least:
-
-1. **Technique**, one or two reviewers in the role of a strength coach (split a large set into upper and lower
-   body): start, end, range, grip, stance, path of the load, contact with the gear.
-2. **Biomechanics**, one reviewer: prime movers and helpers, joint angles, direction of the resistance, range,
-   tempo and which phase is the lift.
-3. After the corrections a **second look** by someone who has not seen the first version, over the whole set:
-   corrections break things too.
-
-Give each of them: the sheets, close-ups, angles and times, the path of the source, the list of fixed style
-choices above, and the known limits. Do not give them your own opinion. Ask for one line per exercise, `OK`,
-`minor` or `fix`, and for a `fix` what is seen, in which picture, and the exact change. Ask them to be sceptical
-and not to invent problems; disputed points of technique need a source. An agent works well as a reviewer.
-
-Every `fix` is corrected or answered with a reason. `minor` is corrected when it is cheap.
+The author does not see their own mistakes, so **whoever made an animation never approves it**. The checks, the
+questions of each reviewer, what to give them and what to do with the answers are in [reviewers.md](reviewers.md);
+what every exercise has passed is in [checks.md](checks.md). All of them, every time a movement changes.
 
 Common points of technique they have caught here: hands reversed at the start of a press, a shoulder press that
 ends behind the head, a chest press that drifts upwards, elbows inside the ribs at the end of a row, a leg press
-so deep that the pelvis would lift, too much ankle bend with a straight knee, lifting and lowering swapped.
+so deep that the pelvis would lift, bars that turn round some centimetres before they touch the chest, the back or the
+legs, a dumbbell held in the air in front of the chest, lunges that stop halfway, too much ankle bend with a straight knee, lifting and lowering swapped.
 
 ## Lessons learned
 

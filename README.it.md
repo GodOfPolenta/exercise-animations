@@ -21,6 +21,7 @@ serve un altro esercizio o un'altra macchina, apri una issue.
 - `icons/`: un'immagine ferma per esercizio, 384 px; in `icons-woman/` con la donna.
 - `figure/`: la figura in piedi per una mappa dei muscoli, uomo e donna in 3D e uomo disegnato.
 - `docs/quality.md`: stile, limiti e revisioni che ogni animazione deve superare (in inglese).
+- `docs/reviewers.md` e `docs/checks.md`: le domande di ogni revisore e le verifiche superate da ogni esercizio (in inglese).
 - `source/`: gli script ([come si usano](source/README.md), in inglese).
 
 Per cambiare un esercizio: modifica il movimento in `source/`, lancia

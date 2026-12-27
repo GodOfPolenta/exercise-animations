@@ -33,6 +33,7 @@ issue.
 | `figure/woman/` | The same with the woman |
 | `figure/drawn/` | The same in the drawn style, as SVG with one path per muscle |
 | `docs/quality.md` | The style, the limits and the reviews every animation has to pass |
+| `docs/reviewers.md`, `docs/checks.md` | What each reviewer asks, and what every exercise has passed |
 | `source/` | The scripts that make all of it ([how to use them](source/README.md)) |
 
 An entry of `index.json`:
