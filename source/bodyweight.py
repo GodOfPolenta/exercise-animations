@@ -24,7 +24,7 @@ def revcrunch(t):
     s=S(); a=38*t; Rp=lie(-a); ch=A(0,0,W(.108,.099)); piv=ch+lie(0)@A(0,0,.16); hip=piv-Rp@A(0,0,.16); s.torso(hip,Rp,lie(0))
     for m in(-1,1):
         h=hip+Rp@A(m*.075,0,0); th=np.radians(mix(4,-58,t)); ph=th+np.radians(mix(88,100,t)); u=A(0,np.sin(th),np.cos(th)); f=A(0,np.sin(ph),np.cos(ph)); fr=A(0,-np.cos(ph),np.sin(ph)); k=h+u*.43; s.leg(m,k+f*.43,unit(fr*.6+f*.5),None,up=unit(-f*.6+fr*.5),kn=k)
-        q=s.sho(m); s.arm(m,A(m*.33,q[1]+.555,.026),A(m*1,-.1,.2),-Z,flat=unit(A(m*.05,1,0)))
+        q=s.sho(m); s.arm(m,A(m*.33,q[1]+.555,W(.034,.026)),A(m*1,-.1,.2),-Z,flat=unit(A(m*.05,1,0)))
     mat(s,-1.0,.70,.42); s.head(.0,back=W(.026,.030)); s.folds(crunch=t); return s,None
 
 @add('bicycle','bicycle-crunch','Crunch bicicletta',M(['rectus-abdominis','obliques'],['rectus-femoris','tensor-fasciae']),(58,16,(0,0,.35),2.2),(120,32,(0,0,.35),2.2),cyclic=True,timeline=[[0,0],[3.4,1]])
@@ -49,7 +49,7 @@ def climber(t):
     s=S(); hu=W(.010,0); shz=.590+hu; hz=.500; a=np.arcsin((shz-hz)/.462); zc=A(0,np.cos(a),np.sin(a)); R=np.stack([X,A(0,np.sin(a),-np.cos(a)),zc],1); sh=A(0,.0,shz); hip=sh-zc*.462; s.torso(hip,R)
     p=np.radians(66); toe=A(0,np.cos(p),-np.sin(p)); up=A(0,np.sin(p),np.cos(p)); az=W(.030,.015)+.13*np.sin(p)+.09*np.cos(p); back=A(0,hip[1]-np.sqrt(.853**2-(hz-az)**2),az)
     for m in(-1,1):
-        v=(t+(0 if m>0 else .5))%1; q=np.sin(np.pi*np.clip(v/.5,0,1))**2 if v<.5 else 0.; d0=back-hip; r0=np.linalg.norm(d0); g0=np.arctan2(d0[1],-d0[2]); r=mix(r0,.42,q**.75); g=mix(g0,np.radians(-12),soft(q)); an=hip+A(m*(.088+.015*np.sin(np.pi*q)),np.sin(g)*r,-np.cos(g)*r); an[2]=max(an[2],az+.035*soft(min(1,q*4)))
+        v=(t+(0 if m>0 else .5))%1; q=np.sin(np.pi*np.clip(v/.5,0,1))**2 if v<.5 else 0.; d0=back-hip; r0=np.linalg.norm(d0); g0=np.arctan2(d0[1],-d0[2]); r=mix(r0,.42,q**.75); g=mix(g0,np.radians(-12),soft(q)); an=hip+A(m*(.088+.015*np.sin(np.pi*q)),np.sin(g)*r,-np.cos(g)*r); an[2]=max(an[2],az+.060*soft(min(1,q*4)))
         s.leg(m,an,toe,A(m*.10,1,-.1),up=up); s.arm(m,A(m*.215,.03,.026+hu),A(m*.75,-1,.25),-Z,flat=unit(A(m*.05,1,0)))
     mat(s,-1.45,.30); s.head(.16); s.folds(); return s,None
 
@@ -88,7 +88,7 @@ def plank_(z,ax=0.):
     an=A(0,-np.sqrt(L*L-(.576-q[2])**2),q[2]); i_=np.arcsin((z-an[2])/L); zc=A(0,np.cos(i_),np.sin(i_)); return an+zc*.8595,90-np.degrees(i_),an
 BY=.37   # the hands on the floor, in front of the feet
 _bt=[0,.09,.19,.24,.72,.77,.84,.895,.94,1]
-_bhy=curve(_bt,[-.005,-.200,-.215,-.150,-.150,-.215,-.110,.0,-.030,-.005]); _bhz=curve(_bt[:7]+[.862]+_bt[7:],[.930,.560,.435,.480,.480,.435,.800,.985,1.150,.900,.930]); _bl=curve(_bt,[2,42,73,78,78,73,24,-2,12,2])
+_bhy=curve(_bt,[-.005,-.200,-.215,-.150,-.150,-.215,-.110,.0,-.030,-.005]); _bhz=curve(_bt[:7]+[.862]+_bt[7:],[.930,.580,.475,.510,.510,.475,.800,.985,1.150,.900,.930]); _bl=curve(_bt,[2,42,73,78,78,73,24,-2,12,2])
 _bw=curve([0,.24,.34,.62,.72,1],[0,0,1,1,0,0]); _bs=curve([0,.34,.36,.47,.50,.61,1],[.576,.576,.570,.215,.215,.576,.576])
 _bj=curve([0,.855,.895,.925,1],[0,0,.150,.0,0]); _bp=curve([0,.09,.19,.24,.72,.77,.83,.862,.895,.925,.95,1],[0,0,12,30,30,12,8,36,34,22,0,0])
 _ba=curve([0,.09,.19,.77,.80,.84,.87,.895,.915,.95,1],[8,32,40,40,50,86,132,164,160,104,8])
@@ -108,10 +108,10 @@ _jt=[0,.075,.115,.165,.215,.265,.33,.42,.52,1]
 _jy=curve([0,.075,.115,.165,.215,.265,.33,.42,.50,.60,.68,.76,.84,.92,1],[Y0_+.05,Y0_-.14,Y0_-.13,Y0_+.12,-.36,-.20,-.150,-.02,-.02,-.13,-.33,-.50,Y0_+.06,Y0_+.05,Y0_+.05])
 _jz=curve([0,.075,.115,.165,.215,.265,.33,.42,.50,.60,.68,.76,.84,.92,1],[.930,.700,.700,1.020,1.235,1.225,.985,BH+.930,BH+.930,BH+.740,.985,.890,.925,.930,.930])
 _jl=curve([0,.075,.115,.165,.215,.265,.33,.42,.50,.60,.68,.76,.84,1],[2,46,44,10,16,30,38,3,3,20,20,8,3,2]); _ja=curve([0,.08,.115,.165,.225,.28,.34,.43,.55,1],[6,-48,-46,60,118,100,78,6,6,6])
-_jx=curve([0,.46,.53,.67,.75,.865,.93,1],[0,0,.075,.075,-.075,-.075,0,0])   # on the step down the weight goes over the foot that stands
+_jx=curve([0,.46,.53,.67,.75,.865,.93,1],[0,0,.105,.105,-.105,-.105,0,0])   # on the step down the weight goes over the foot that stands
 def _jfoot(t,m):
     """Ankle track of one foot: both jump together, then the left one steps down first."""
-    y=curve([0,.155,.20,.25,.285,1],[Y0_-.055,Y0_-.055,-.46,-.14,-.045,-.045]); z=curve([0,.158,.19,.225,.262,.285,1],[0,0,.29,.62,.54,BH,BH]); p=curve([0,.12,.162,.20,.25,.285,1],[0,0,-42,-34,2,0,0])
+    y=curve([0,.155,.20,.25,.285,1],[Y0_-.055,Y0_-.055,-.46,-.14,-.045,-.045]); z=curve([0,.158,.19,.225,.262,.285,1],[0,0,.29,.65,.57,BH,BH]); p=curve([0,.12,.162,.20,.25,.285,1],[0,0,-42,-34,2,0,0])
     d=.0 if m<0 else .17; e=t-d; Y1=Y0_-.055
     if e<.52: return float(y(min(t,.5))),float(z(min(t,.5))),float(p(min(t,.5)))
     q=curve([.52,.56,.60,.65,.70,.72,1],[-.045,-.10,-.29,-.56,Y1-.005,Y1,Y1]); r=curve([.52,.56,.60,.65,.70,.735,1],[BH,BH+.080,BH+.090,.34,.022,0,0]); u=curve([.52,.56,.62,.69,.735,1],[0,-20,-16,-26,0,0]); return float(q(e)),float(r(e)),float(u(e))

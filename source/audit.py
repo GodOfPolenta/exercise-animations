@@ -11,6 +11,7 @@ For each exercise, over eleven moments of the movement:
     joints     elbow and knee at both ends, 0 is straight (drawn body, right/left)
     load       distance in mm from the bar, dumbbells or kettlebell to the nearest skin at the start and the end
     through    gear that goes into the body: mm, part, moment. Hands are left out, pads count from 25 mm
+    arms       elbow and forearm that go into the trunk, the head or a leg: mm, part, moment, from 15 mm (some mm are soft tissue)
     floor      lowest skin in mm (0 is the floor) and how far a foot slides while it stands
     balance    how far the common centre of gravity (body and 20 kg of load) is from the ankles, forward and sideways,
                only for exercises that stand free on both feet or on one
@@ -37,6 +38,7 @@ import clock  # noqa: E402
 import moves  # noqa: E402
 import numpy as np  # noqa: E402
 from ren import Body, scene_at, unit  # noqa: E402
+from scipy.spatial import cKDTree  # noqa: E402
 
 MOMENTS = np.linspace(0, 1, 11)
 SKIN = 13380  # the first vertices of the mesh are the body, the rest are invisible helpers
@@ -48,6 +50,12 @@ part = np.array([body.bones[j] for j in body.W.argmax(1)])[:SKIN]
 seen = np.isin(np.arange(SKIN), np.unique(body.F))
 hand = np.array([any(k in p for k in HAND) for p in part])
 fore = np.array(["lowerarm" in p for p in part])
+
+quads = body.F[(body.F < SKIN).all(1)]
+FACES = np.concatenate([quads[:, [0, 1, 2]], quads[:, [0, 2, 3]]]) if quads.shape[1] == 4 else quads
+LIMB = ("lowerarm", "upperarm", "wrist", "finger", "metacarpal", "shoulder", "clavicle")
+ARM = {s: np.array([p.endswith(s) and p.startswith(LIMB) for p in part]) for s in (".R", ".L")}
+ELBOW = {s: np.array([p.endswith(s) and p.startswith(("lowerarm", "upperarm02")) for p in part]) & seen for s in (".R", ".L")}
 
 
 def ids() -> dict[str, str]:
@@ -74,8 +82,29 @@ def depth(skin, kind, v):
     return np.linalg.norm(np.clip(q, 0, None), axis=1) + np.minimum(q.max(1), 0)
 
 
+def sunk(skin, side):
+    """How deep the elbow and forearm of one side go into the rest of the body: metres, part."""
+    rest = np.flatnonzero(seen & ~ARM[side])
+    faces = FACES[~ARM[side][FACES].any(1)]
+    a, b, c = skin[faces[:, 0]], skin[faces[:, 1]], skin[faces[:, 2]]
+    normal = np.zeros_like(skin)
+    for k in range(3):
+        np.add.at(normal, faces[:, k], np.cross(b - a, c - a))
+    points = skin[ELBOW[side]]
+    gap, near = cKDTree(skin[rest]).query(points)
+    inside = np.einsum("ij,ij->i", points - skin[rest][near], normal[rest][near]) < 0
+    worst = (0.0, "")
+    for i in np.flatnonzero(inside)[np.argsort(-gap[inside])][:12]:  # sure only when the skin wraps the point all around
+        u, v, w = a - points[i], b - points[i], c - points[i]
+        lu, lv, lw = (np.linalg.norm(q, axis=1) for q in (u, v, w))
+        solid = 2 * np.arctan2((u * np.cross(v, w)).sum(1), lu * lv * lw + (u * v).sum(1) * lw + (v * w).sum(1) * lu + (w * u).sum(1) * lv)
+        if abs(solid.sum()) / (4 * np.pi) > 0.5:
+            return float(gap[i]), str(part[rest][near[i]])
+    return worst
+
+
 def measure(name: str) -> dict:
-    out = {"load": {}, "through": {}, "warnings": [], "joints": {}, "balance": [], "floor": []}
+    out = {"load": {}, "through": {}, "warnings": [], "joints": {}, "arms": {}, "balance": [], "floor": []}
     feet, rests = [], False
     for t in MOMENTS:
         scene = scene_at(name, t)
@@ -101,6 +130,10 @@ def measure(name: str) -> dict:
                 worst = out["through"].get(group)
                 if worst is None or d[i] * 1000 < worst[0]:
                     out["through"][group] = [round(float(d[i]) * 1000), where, round(float(t), 1)]
+        for side in ARM:
+            deep, where = sunk(skin, side)
+            if deep > 0.015 and deep * 1000 > out["arms"].get(side[1], [0])[0]:
+                out["arms"][side[1]] = [round(deep * 1000), where, round(float(t), 1)]
         if t in (0, 1) and load:
             mm, where = min(load)
             out["load"][str(int(t))] = [round(mm), where]
@@ -144,6 +177,7 @@ def line(k, r):
             f"elbow {j['0']['elbow']}>{j['1']['elbow']} knee {j['0']['knee']}>{j['1']['knee']}",
             "load " + " > ".join(f"{a} {b}" for a, b in r["load"].values()) if r["load"] else "no load",
             "through " + ", ".join(f"{g}: {a} {b} t{t}" for g, (a, b, t) in r["through"].items()) if r["through"] else "clear",
+            "arms " + ", ".join(f"{s} {a} {b} t{t}" for s, (a, b, t) in r["arms"].items()) if r["arms"] else "arms free",
             f"floor {r['floor'][0]}..{r['floor'][1]} slide {r['slide']}",
             f"balance {r['balance']['forward']} side {r['balance']['side']}" if r["balance"] else "supported",
             "; ".join(r["warnings"]) or "no warnings",
