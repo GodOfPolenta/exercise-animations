@@ -14,7 +14,7 @@ def install():
     patch('squat',('.485,-.118',f'.485,{W(-.099,-.097)}')); patch('smithsquat',('.485,-.118','.485,-.098'))
     patch('bbrow',('A(0,-.335,.09+np.sqrt(.795**2-.28**2))','A(0,-.300,.09+np.sqrt(.795**2-.245**2))'),('A(0,.172,.205)',f'A(0,{W(.137,.135)},.205)'))
     q=np.linspace(0,1,9); track=lambda n,man,woman: setattr(moves,n,curve(q,W(man,woman)))   # how far forward the load is, measured on the skin of each figure: it slides along the legs
-    track('dl_by',[.012,.024,.032,.032,.027,.021,.044,.088,.124],[.012,.025,.035,.037,.031,.019,.028,.062,.104]); moves.dl_dy=curve([0,.4,1],[.045,.03,-.150]); moves.dl_lean=curve([0,.22,.45,.75,1],[63,60,49,20,-1])
+    track('dl_by',[.012,.024,.032,.032,.027,.026,.050,.085,.122],[.012,.025,.035,.037,.031,.019,.028,.062,.104]); moves.dl_dy=curve([0,.4,1],[.045,.03,-.150]); moves.dl_lean=curve([0,.22,.45,.75,1],[63,60,49,20,-1])
     moves.dl_low=brentq(lambda q:common.hinge(moves.dl_by(0),moves.dl_dy(0),moves.dl_lean(0),q,common.G)[2]-.225,.40,.80)
     patch('deadlift',('_by(t)','dl_by(t)'),('_lean(t)','dl_lean(t)'),('_dy(t)','dl_dy(t)'),('_low+(.853-_low)','dl_low+(.853-dl_low)'))
     patch('goblet',('A(0,.260,.335)',f'A(0,{W(.212,.199)},.335)'))
@@ -32,6 +32,7 @@ def install():
     patch('lunge',('mix(.94,.545,t**1.1)','mix(.94,.485,t**1.1)'),('A(m*.05,.02,-.6205)','A(m*(.060+.020*np.sin(np.pi*t)),.02,-.6205)'))
     patch('shrug',('.052*t','.077*t')); tempo('shrug',1.1,1.7,.5,.35)
     patch('ringpull',('mix(.606,.105,t)',f'mix({W(.620,.638)},.105,t)'))
+    if WOMAN: patch('sledpress',('x=.255','x=.266'))
     patch('sledpress',('mix(.838,.595,t)','mix(.853,.595,t)')); patch('hack',('.838**2','.853**2'))
     patch('ringdip',('mix(.620,.385,t)','mix(.620,.335,t)')); patch('pushup',('mix(.560,.215,t)','mix(.560,.180,t)')); patch('diamond',('.235,t)','.205,t)'),('A(m*.078,-.150','A(m*.083,-.150'))
     tempo('pushup',1.8,1.3,.35,.4); tempo('ringpush',1.8,1.3,.35,.4); tempo('diamond',1.8,1.3,.35,.4)
@@ -40,12 +41,10 @@ def install():
     patch('mlegext',('mix(-4,85,t)','mix(-4,83,t)'))
     patch('incdb',('A(m*.68,.42,-.52)','A(m*.68,.40,-.66)'))
     patch('calf',('hs+.002+.007*max(0,np.sin(p))','hs+.002+.009*max(0,np.sin(p))')); tempo('calf',1.1,1.7,.5,.45)
-    patch('deadbug',('.050*t','.010*t')); patch('birddog',('ARM+.040,S_','ARM-.002,S_'))
     # --- hanging: the body stays under the bar ---
     legs=('hip+A(m*.07,-.16,-.80)','hip+A(m*.07,mix(-.12,.10,t),-.81)'); toes=('A(0,.55,-1),Y,up=A(0,.6,.8)','A(0,.62,-.9),Y,up=A(0,.75,.62)')
     fixes.SRC['pullupbar']=fixes.SRC['pullup'].replace('def pullup(','def pullupbar(',1); fixes.SRC.pop('pullup')   # the source kept under that name is the one of the bar; pull-up is the neutral grip of more.py
     patch('pullupbar',('s=Scene()','s=moves.Scene()'),legs,toes,('mix(.6165,.050,t)','mix(.621,.045,t)'),('mix(-.01,-.165,t)','mix(-.01,-.146,t)-.022*np.sin(np.pi*t)'),('mix(-2,-13,t)','mix(-2,-11,t)'))
-    patch('pullup',('mix(.619,.060,t)','mix(.636,.060,t)'))
     patch('chinup',legs,toes,('mix(-.01,-.170,t)','mix(-.01,-.135,t)'),('mix(-2,-15,t)','mix(-2,-12,t)'))
     patch('bandpull',('mix(-.110,-.195,t)','mix(-.110,-.150,t)'),('mix(-3,-13,t)','mix(-3,-9,t)'))
     patch('legraise',('sh=A(0,mix(-.0,-.05,k),zb-.619)','yb=-.17*k*k*(3-2*k); sh=A(0,yb,zb-np.sqrt(.619**2-yb*yb))'))
@@ -67,7 +66,7 @@ def install():
     patch('backext',('ld*.20+fr*.135,np.stack([X,fr,-ld],1),A(.20,.035,.13)','ld*.222+fr*.150,np.stack([X,fr,-ld],1),A(.20,.035,.115)'),('ld*.20+fr*.17','ld*.20+fr*.18'))
     patch('seatcalf',('s=S(); hip','s=S(); s.deck=.13; hip'))
     patch('csrow',('A(m*.55,.6,-.7)','A(m*.95,.6,-.7)'),('A(m*.30,-.62,.131)','A(m*.325,-.62,.131)'),('zc,.15,.70','zc,.12,.70')); patch('revfly',('A(m*.55,.6,-.7)','A(m*.95,.6,-.7)'),('A(m*.30,-.62,.131)','A(m*.325,-.62,.131)'),('zc,.15,.70','zc,.12,.70'))
-    patch('closepulldown',('A(0,.166,.415)','A(0,.184,.415)'),('.665),A(.24,y,.665)','.685),A(.24,y,.685)'))
+    patch('closepulldown',('A(0,.166,.415)','A(0,'+W('.184','.174')+',.415)'),('.665),A(.24,y,.665)','.685),A(.24,y,.685)'))
     patch('adductor',('45,12,-1','45,7,-1'))
     # the side towards the floor holds the body up
     VW['sideplank']=({**{k:v for k,v in VW['sideplank'][0].items() if k!='obliques'},'obliques:R':1,'obliques:L':.5},)+VW['sideplank'][1:]
