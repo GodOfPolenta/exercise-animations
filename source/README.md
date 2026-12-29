@@ -8,7 +8,7 @@ over time, Blender renders the 3D style and a small ray tracer draws the other o
 ```powershell
 winget install --id Git.Git
 winget install --id astral-sh.uv
-git clone https://github.com/GodOfPolenta/exercise-animations
+git clone https://github.com/PolentaLabs/exercise-animations
 cd exercise-animations
 uv venv --python 3.13
 .venv\Scripts\activate
