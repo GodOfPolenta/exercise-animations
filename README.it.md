@@ -10,7 +10,7 @@ disegnare la tua attrezzatura.
 Il gruppo mostra l'attrezzatura di una palestra in casa: rack, panca regolabile, bilanciere,
 manubri, lat machine con puleggia bassa, jammer arms, landmine, stazione per dip, anelli, vogatore, tapis
 roulant. Ci sono anche le macchine delle palestre: leg press, chest e shoulder press, rematori, leg
-extension e leg curl, abductor e adductor, pec deck, hack squat, calf, cyclette, ellittica e scala a gradini. È nato per [liftTracker](https://github.com/GodOfPolenta/liftTracker), un diario di
+extension e leg curl, abductor e adductor, pec deck, hack squat, calf, cyclette, ellittica e scala a gradini. È nato per [liftTracker](https://github.com/PolentaLabs/liftTracker), un diario di
 allenamento da installare sul proprio server, e funziona in qualsiasi altro progetto. Se ti
 serve un altro esercizio o un'altra macchina, apri una issue.
 

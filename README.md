@@ -12,7 +12,7 @@ lat machine with low pulley, jammer arms, landmine, dip station, rings, rower, t
 the machines of a commercial gym: leg press, chest and shoulder press, rows, leg extension and
 curls, abductor and adductor, pec deck, hack squat, calf machines, treadmill, bike, elliptical and
 stair climber. It was made for
-[liftTracker](https://github.com/GodOfPolenta/liftTracker), a self-hosted workout logger,
+[liftTracker](https://github.com/PolentaLabs/liftTracker), a self-hosted workout logger,
 and works in any other project. If you need another exercise or another machine, open an
 issue.
 
@@ -65,7 +65,7 @@ An entry of `index.json`:
 Copy the files you need, or download the repository at a fixed commit:
 
 ```
-https://codeload.github.com/GodOfPolenta/exercise-animations/tar.gz/<commit>
+https://codeload.github.com/PolentaLabs/exercise-animations/tar.gz/<commit>
 ```
 
 Name an exact commit rather than `main`, so that your app changes only when you decide.
