@@ -31,9 +31,9 @@ def mlatraise(t):
     s=S(); hip=A(0,0,.550); lean=-4; s.torso(hip,upright(lean)); chair(s,hip,lean); feet(s,.44,.19); a=np.radians(mix(13,86,t)); yp=-.300
     for i,m in enumerate((-1,1)):
         sh=s.sho(m); d=A(m*np.sin(a),0,-np.cos(a)); n=A(m*np.cos(a),0,np.sin(a)); e=sh+unit(d+Y*.10)*UPPER; h=e+unit(Y-d*.06)*FORE; s.arm(m,h,palm=-n,bar=d,el=e)
-        c=e+Y*.050+n*.082; pad(s,c,np.stack([n,Y,d],1),(.030,.085,.060)); pv=A(sh[0],yp,sh[2]); r=pv+d*((c-sh)@d); o=r+n*.140; s.tube(80+i,A(c[0],yp,c[2])+n*.058,c+n*.058+Y*.06,.020,d)
+        c=e+Y*.050+n*.082; pad(s,c,np.stack([n,Y,d],1),(.030,.085,.060)); pv=A(sh[0],yp,sh[2]); r=pv+d*((c-sh)@d); o=r+n*.140; s.tube(80+i,A(c[0],yp,c[2])+n*.048,c+n*.048+Y*.06,.020,d)
         s.tube(82+i,pv,pv+d*((c-sh)@d),.026,Y); s.tube(84+i,pv+d*((c-sh)@d),A(c[0],yp,c[2])+n*.075,.026,Y); s.cyl(86+i,pv-Y*.06,pv+Y*.05,.045)
-        s.cyl(88+i,h-d*.055,h+d*.055,.0155,.004); q=h+n*.140; s.tube(90+i,h+d*.05,q+d*.05,.012,Y); s.tube(92+i,q+d*.05,c+n*.058+d*.05+Y*.05,.014,d)
+        s.cyl(88+i,h-d*.055,h+d*.055,.0155,.004); q=h+n*.140; s.tube(90+i,h+d*.05,q+d*.05,.012,Y); s.tube(92+i,q+d*.05,c+n*.048+d*.022+Y*.05,.014,d)
         s.tube(94+i,pv-Y*.03,A(m*.10,yp-.03,sh[2]),.028,Z)
     zs=s.sho(1)[2]; s.tube(96,A(-.12,yp-.03,zs),A(.12,yp-.03,zs),.030); s.tube(97,A(0,yp-.03,zs),A(0,-.74,zs),.030,Z); tower(s,A(0,-.86,0),Y,.02+.30*t); s.head(.02); s.folds(crunch=.2); return s,None
 
@@ -46,10 +46,10 @@ def highrow(t):
     for i,m in enumerate((-1,1)):
         ax=unit(X*m+A(0,0,-.30)); c=h+X*m*g; s.arm(m,c,A(m*mix(.45,.40,t),-.55,-1),unit(mix(A(0,.80,-.60),A(0,.70,-.71),t)),bar=ax); s.cyl(80+i,c-ax*.075,c+ax*.105,.0165,.004); j=c+ax*.10; e=pv+X*m*.40; s.tube(82+i,j,A(j[0],h[1],h[2]),.018); s.tube(84+i,j,e,.024); s.cyl(86+i,pv+X*m*.34,pv+X*m*.46,.036)
         s.tube(88+i,A(m*.34,pv[1],.03),A(m*.34,pv[1],pv[2]+.04),.030); s.tube(90+i,A(m*.34,-.02,.03),A(m*.34,pv[1]+.03,.03),.030,Z)
-    s.tube(92,A(-.36,pv[1],pv[2]),A(.36,pv[1],pv[2]),.028); s.tube(93,A(-.34,pv[1],.03),A(.34,pv[1],.03),.030); zr=hip[2]+.118
+    s.tube(92,A(-.36,pv[1],pv[2]),A(.36,pv[1],pv[2]),.028); s.tube(93,A(-.34,pv[1],.03),A(.34,pv[1],.03),.030); zr=hip[2]+W(.115,.106)
     for i,y in enumerate((.245,.345)): s.cyl(94+i,A(-.24,y,zr),A(.24,y,zr),.045,.012)
     zt=zr+.135; s.tube(96,A(0,pv[1],zt),A(0,.295,zt),.022,Z); s.tube(97,A(0,.295,zt),A(0,.295,zr),.020); s.tube(98,A(0,pv[1],pv[2]-.02),A(0,pv[1],zt),.022)
-    pad(s,A(0,.0,hip[2]-.117),np.eye(3),(.17,.19,.034)); s.tube(41,A(0,.0,.04),A(0,.0,hip[2]-.16),.034); s.tube(42,A(0,-.12,.035),A(0,pv[1],.035),.032,Z); s.tube(43,A(-.30,-.12,.03),A(.30,-.12,.03),.03)
+    pad(s,A(0,.0,hip[2]-.117),np.eye(3),(.17,.19,.034)); s.tube(41,A(0,.0,.04),A(0,.0,hip[2]-.140),.034); s.tube(42,A(0,-.12,.035),A(0,pv[1],.035),.032,Z); s.tube(43,A(-.30,-.12,.03),A(.30,-.12,.03),.03)
     tower(s,A(0,pv[1]+.16,0),-Y,.02+.38*t); s.head(mix(.12,.04,t)); s.folds(); return s,None
 
 @add('tbarcs','chest-supported-t-bar-row','T-bar row con petto appoggiato',M(['latissimus','trapezius'],['deltoid-post','teres-major','infraspinatus',ARMF]),(56,10,(0,.1,.8),2.5),(128,14,(0,.1,.8),2.5),down=1.2,low=.35,up=1.9,high=.35)
@@ -71,13 +71,13 @@ def tbarcs(t):
 def dipm(t):
     """Seated, back on the pad: the hands push the handles down beside the hips until the arms are almost straight, shoulders kept low."""
     s=S(); hip=A(0,0,.550); lean=-4; s.torso(hip,upright(lean)); sh=s.sho(1)*A(0,1,1); chair(s,hip,lean,wide=.135); feet(s,.44,.16); g=.300
-    p0=sh+A(0,.140,-.366); p1=sh+A(0,.100,-.606); pv=pivot(p0,p1,.98,A(0,-3,.6)); h=swing(pv,p0,p1,t); u=unit(h-pv)
+    p0=sh+A(0,.0,-.385); p1=sh+A(0,.070,-.609); pv=pivot(p0,p1,.98,A(0,-3,.6)); h=swing(pv,p0,p1,t); u=unit(h-pv); ax=A(0,.951,.309)
     for i,m in enumerate((-1,1)):
-        c=h+X*m*g; s.arm(m,c,A(m*.15,-1,.05),-X*m,bar=Y,el=ik(s.sho(m),c,UPPER,FORE,A(m*.15,-1,.05))); s.cyl(80+i,c-Y*.070,c+Y*.075,.0165,.004); e=pv+X*m*.42; j=A(m*.42,h[1]-.075,(pv+u*(h[1]-.075-pv[1])/u[1])[2]); s.tube(82+i,c-Y*.062,j,.017,Z); s.tube(84+i,j+u*.02,e,.026,Z); s.cyl(86+i,pv+X*m*.36,pv+X*m*.48,.036)
+        c=h+X*m*g; s.arm(m,c,A(m*.15,-1,.05),-X*m,bar=ax,el=ik(s.sho(m),c,UPPER,FORE,A(m*.15,-1,.05))); s.cyl(80+i,c-ax*.070,c+ax*.075,.0165,.004); e=pv+X*m*.42; j=A(m*.42,h[1]-.075,(pv+u*(h[1]-.075-pv[1])/u[1])[2]); s.tube(82+i,c-ax*.062,j,.017,Z); s.tube(84+i,j+u*.02,e,.026,Z); s.cyl(86+i,pv+X*m*.36,pv+X*m*.48,.036)
         s.tube(88+i,A(m*.36,pv[1],0),A(m*.36,pv[1],pv[2]+.05),.030); s.tube(92+i,A(m*.36,pv[1],.03),A(m*.36,.02,.03),.030,Z)
     s.tube(90,A(-.38,pv[1],pv[2]),A(.38,pv[1],pv[2]),.028); s.tube(91,A(-.36,pv[1],.03),A(.36,pv[1],.03),.030); s.tube(98,A(-.36,.0,.03),A(.36,.0,.03),.028); tower(s,A(0,pv[1]-.14,0),Y,.02+.26*t); s.head(.02); s.folds(crunch=.2); return s,None
 
-@add('mtriext','machine-triceps-extension','Estensioni tricipiti alla macchina',M(['triceps']),(54,10,(0,.1,.9),2.3),(100,6,(0,.1,.9),2.3),down=1.2,low=.4,up=1.9,high=.35)
+@add('mtriext','machine-triceps-extension','Estensioni tricipiti alla macchina',M(['triceps']),(54,10,(0,.1,.9),2.3),(100,1,(0,.1,.9),2.3),down=1.2,low=.4,up=1.9,high=.35)
 def mtriext(t):
     """The upper arms lie on the pad with the elbows in line with the pivot: only the forearms move, down to almost straight arms."""
     s=S(); hip=A(0,0,.555); lean=-3; s.torso(hip,upright(lean)); chair(s,hip,lean,seat=.112); feet(s,.44,.24); qa=np.radians(56); ua=A(0,np.sin(qa),-np.cos(qa)); nu=A(0,np.cos(qa),np.sin(qa)); b=qa+np.radians(mix(112,10,t)); d=A(0,np.sin(b),-np.cos(b)); N=A(0,-np.cos(b),-np.sin(b)); sh=s.sho(1)*A(0,1,1); k=sh+ua*UPPER
@@ -91,7 +91,7 @@ def mtriext(t):
 def calfpress(t):
     """Balls of the feet on the lower edge of the plate, knees almost straight and still: only the ankles move the sled."""
     s=S(); hip=A(0,0,.44); R=upright(-60); s.torso(hip,R); f,b=R[:,1],R[:,2]; c_=np.sqrt(.5); s.floor=-A(0,c_,c_); u=A(0,c_,c_); n=A(0,-c_,c_); hj=s.fr['pelvis'][0]; p=np.radians(mix(-14,42,t)); toe=n*np.cos(p)+u*np.sin(p); up=n*np.sin(p)-u*np.cos(p); w=n*.055-toe*.13+up*.09; L=np.sqrt(.8555**2-.052**2); a=w@n; dd=np.sqrt(L*L-a*a); an=hj+u*dd+n*a; c=an+toe*.13-up*.09+u*(.014+W(.017,.003)*max(0,np.sin(p)))
-    for m in(-1,1): s.leg(m,an+X*m*.14,toe,A(m*.10,-c_,c_),up=up); s.arm(m,grips(s,hip,m,x=W(.255,.284),y=.10,z=-.02),A(m,-.3,.7) if WOMAN else A(m*.6,-1,.0),A(-m*.3,0,-1),bar=Y)
+    for m in(-1,1): s.leg(m,an+X*m*.14,toe,A(m*.10,-c_,c_),up=up); s.arm(m,grips(s,hip,m,x=W(.255,.284),y=.10,z=-.02),A(m,-.3,.7),A(-m,0,-.3),bar=Y)
     c=c*A(0,1,1)+n*.170; K=np.stack([X,n,u],1); s.box(80,c,K,A(.27,.20,.012),.004); s.box(81,c+u*.045-n*.05,K,A(.32,.035,.035),.004)
     for i,m in enumerate((-1,1)):
         q=c+u*.13+n*.27; g0=c+u*.03+X*m*.30; g1=g0-n*((g0-hj+n*.20)@n-.055); s.tube(82+i,g1-n*.015,g0+n*.30,.022); s.box(110+i,g1,K,A(.036,.030,.085),.006); s.tube(108+i,g0+n*.27,q+X*m*.30,.024); s.cyl(84+i,q+X*m*.27,q+X*m*.60,.024); s.disc(86+i,q+X*m*.42,X,.028,.21); s.disc(88+i,q+X*m*.482,X,.028,.21)
@@ -104,7 +104,7 @@ def calfpress(t):
 def standcurl(t):
     """One leg at a time: the thigh stays against the pad, the knee in line with the pivot, the heel pulls the roller towards the buttock."""
     s=S(); lean=16; hip=A(0,-.035,1.012); zf=.075; R=upright(lean); s.torso(hip,R); s.deck=zf; s.leg(-1,A(-.105,-.055,zf+.09),unit(A(-.12,1,0)),Y); s.deck=-1.; o=s.fr['pelvis'][0]+R@A(.088,0,0); q=np.radians(2); kn=o+A(.010,np.sin(q),-np.cos(q))*THIGH; b=np.radians(mix(-6,-104,t)); f=A(0,np.sin(b),-np.cos(b)); fr=A(0,np.cos(b),np.sin(b)); s.leg(1,kn+f*SHIN,unit(fr-f*.10),Y,up=-f,kn=kn); s.deck=0.
-    c=kn+f*.375-fr*.088; s.cyl(80,c-X*.085,c+X*.150,.045,.012); e=kn+X*.215; s.cyl(81,e-X*.03,e+X*.09,.045); s.tube(82,e,c+X*.215,.022,X); s.cyl(83,c+X*.13,c+X*.23,.015); x=e[0]+.075; s.tube(84,A(x,kn[1],.03),A(x,kn[1],kn[2]+.05),.030); s.tube(85,A(x,kn[1],.03),A(x,.72,.03),.03,Z)
+    c=kn+f*.375-fr*.083; s.cyl(80,c-X*.085,c+X*.150,.045,.012); e=kn+X*.215; s.cyl(81,e-X*.03,e+X*.09,.045); s.tube(82,e,c+X*.215,.022,X); s.cyl(83,c+X*.13,c+X*.23,.015); x=e[0]+.075; s.tube(84,A(x,kn[1],.03),A(x,kn[1],kn[2]+.05),.030); s.tube(85,A(x,kn[1],.03),A(x,.72,.03),.03,Z)
     pt=kn+Z*.105+Y*.118; pad(s,pt,np.eye(3),(.080,.032,.075)); s.tube(86,pt+Y*.03,A(pt[0],.62,pt[2]),.024,Z); s.box(87,A(-.105,-.0,zf-.014),np.eye(3),A(.115,.20,.014),.004); s.tube(88,A(-.105,-.0,.03),A(-.105,-.0,zf-.02),.035); s.tube(89,A(-.105,-.10,.03),A(-.105,.72,.03),.03,Z)
     zh=1.12; yh=.600
     for i,m in enumerate((-1,1)): s.arm(m,A(m*.200,yh,zh),A(m*.6,-.4,-1),unit(Y*.5-Z),bar=X); s.tube(90+i,A(m*.27,yh,zh),A(m*.17,.72,zh),.014,Z); s.tube(92+i,A(m*.17,.72,.03),A(m*.17,.72,zh+.02),.028)
