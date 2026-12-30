@@ -25,7 +25,7 @@ def onerow(t):
     """Seated, one handle: the elbow travels back close to the side, hips and shoulders keep facing the machine."""
     s=S(); s.torso(A(0,0,.118),upright(mix(6,-4,t)))
     for m in(-1,1): s.leg(m,A(m*.17,.775,.20),A(0,.30,1),Z,up=A(0,-1,.30))
-    z0=.440; f=lambda q:mix(A(.130,.645,z0),A(.215,.105,.370),q); h=f(t); p=cable(s,A(0,1.30,0),-Y,.40,h,f(0),h=1.45); s.arm(1,h,A(.12,-1,-.30),-X,bar=unit(A(0,.25,1)),el=ik(s.sho(1),h,UPPER,FORE,A(.12,-1,-.30))); stirrup(s,h,unit(A(0,.25,1)),p,90,.058,.15)
+    z0=.440; f=lambda q:mix(A(.130,.645,z0),A(.215,.105,.392),q); h=f(t); p=cable(s,A(0,1.30,0),-Y,.40,h,f(0),h=1.45); s.arm(1,h,A(.12,-1,-.30),-X,bar=unit(A(0,.25,1)),el=ik(s.sho(1),h,UPPER,FORE,A(.12,-1,-.30))); stirrup(s,h,unit(A(0,.25,1)),p,90,.058,.15)
     a,k=s.fr['leg0'][:2]; d=unit(k-a); n=unit(np.cross(X,d)); n=n if n[2]>0 else -n; s.arm(-1,a+d*.250+n*W(.100,.092)-X*.01,A(-1,-.6,.05),-n,flat=unit(d+X*.15))
     for i,m in enumerate((-1,1)): s.box(94+i,A(m*.17,.885,.2125),frame(A(0,.30,1),A(0,1,-.3)),A(.075,.010,.17),.006); s.tube(96+i,A(m*.17,.92,.03),A(m*.17,.92,.20),.018)
     s.tube(98,A(-.2,.92,.03),A(.2,.92,.03),.025); s.tube(99,A(0,.92,.03),A(0,1.20,.03),.025,Z); s.box(40,A(0,-.01,.0275),np.eye(3),A(.19,.19,.0275),.014); s.head(.03); s.folds(crunch=.4); return s,None
@@ -53,7 +53,7 @@ def _down(s,t,arms,n_,g,bend=6,a0=106,a1=8):
     out=[]
     for q in(t,0):
         a=np.radians(mix(a0,a1,q)); d=A(0,np.sin(a),-np.cos(a)); n=n_*A(0,np.cos(a),np.sin(a))
-        for m in arms: e=s.sho(m)+unit(A(m*g,.04,-1))*UPPER; out.append((m,e,e+d*FORE,n))
+        for m in arms: e=s.sho(m)+unit(A(m*g,.09,-1))*UPPER; out.append((m,e,e+d*FORE,n))
     k=len(arms)
     for m,e,h,n in out[:k]: s.arm(m,h,palm=n,bar=X,el=e)
     return [o[2] for o in out[:k]],[o[2] for o in out[k:]]
