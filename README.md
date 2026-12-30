@@ -57,7 +57,8 @@ An entry of `index.json`:
   [free-exercise-db](https://github.com/yuhonas/free-exercise-db), for apps that use that catalog.
 - `gear`: `"gym"` on an entry that shows on a gym machine an exercise that is also here on home
   equipment, with the same `free_exercise_db` id. Pick one of the two. The flat walk on the
-  treadmill carries it too: the walk at home is uphill.
+  treadmill carries it too: the walk at home is uphill. `"home"` marks home equipment whose machine is not here yet: do
+  not show it to someone who uses the machine.
 - `names`: other names, in lower case, to match exercises people typed in themselves.
 
 ## Use it in your app
