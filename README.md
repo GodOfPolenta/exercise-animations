@@ -2,7 +2,7 @@
 
 *[Italiano](README.it.md)*
 
-Looping animations of 145 gym exercises, front and back, with the working muscles in
+Looping animations of 171 gym exercises, front and back, with the working muscles in
 colour. Two styles share the same movements: a figure rendered in 3D, man or woman, and a drawing in
 the manner of an anatomy book. The scripts that make them are here too, so you can change
 an exercise or draw your own equipment.
@@ -11,7 +11,7 @@ The set shows the equipment of one home gym (rack, adjustable bench, barbell, du
 lat machine with low pulley, jammer arms, landmine, dip station, rings, rower, treadmill) and
 the machines of a commercial gym: leg press, chest and shoulder press, rows, leg extension and
 curls, abductor and adductor, pec deck, hack squat, calf machines, treadmill, bike, elliptical and
-stair climber. It was made for
+stair climber. Elastic bands and exercises without any equipment are there too. It was made for
 [liftTracker](https://github.com/PolentaLabs/liftTracker), a self-hosted workout logger,
 and works in any other project. If you need another exercise or another machine,
 [ask for it here](https://github.com/PolentaLabs/exercise-animations/issues/new/choose).

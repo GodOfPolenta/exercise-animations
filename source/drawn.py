@@ -9,8 +9,8 @@ def install():
     for c in Man.__mro__[:2]:
         for k,f in vars(c).items():
             if k not in ('__init__','__module__','__doc__','__dict__','__weakref__') and not hasattr(D,k): setattr(D,k,f)
-    _arm=D.arm; D.arm=lambda s,m,h,pole=None,*q,bend=None,**k:_arm(s,m,h-np.array([0,0,.018]) if Man.ex=='kbrow' and m<0 else h,A(m*1.1,-1,-.3) if Man.ex=='cablerow' else A(0,1,0) if Man.ex=='ohtri' else pole,*q,**k)   # drawn arms: elbow outside the ribs; triceps in front when the arm is overhead
-    _ez=D.ezbar
+    _arm=D.arm; D.arm=lambda s,m,h,pole=None,*q,bend=None,**k:_arm(s,m,h-np.array([0,0,.018]) if Man.ex=='kbrow' and m<0 else h,A(m*1.1,-1,-.3) if Man.ex=='cablerow' else A(0,1,0) if Man.ex in('ohtri','bandtri') else pole,*q,**k)   # drawn arms: elbow outside the ribs; triceps in front when the arm is overhead
+    D.thinnest=.0085; _ez=D.ezbar   # a drawn band keeps a white core between its two outlines
     def ezbar(s,*q,**k):
         _ez(s,*q,**k); [s.cone(figure.BAR,p,r,.0145,.0145,.002) for p,r in zip(s.ez,s.ez[1:])]
     D.ezbar=ezbar

@@ -153,6 +153,32 @@ someone new.
 | kettlebell-snatch | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | 2026-12-27 |
 | one-arm-kettlebell-swing | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | 2026-12-27 |
 | kettlebell-windmill | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | 2026-12-27 |
+| seated-band-row | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-30 |
+| band-pull-apart | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-30 |
+| band-chest-press | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ ¹ | ✓ | ✓ | 2026-12-30 |
+| band-shoulder-press | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-30 |
+| band-lateral-raise | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-30 |
+| band-biceps-curl | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-30 |
+| band-overhead-triceps | ✓ | ✓ | ✓ | ✓ ² | ✓ | ✓ | ✓ | 2026-12-30 |
+| band-squat | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-30 |
+| band-good-morning | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-30 |
+| band-lat-pulldown | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-30 |
+| band-external-rotation | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-30 |
+| lateral-band-walk | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ ¹ | ✓ | ✓ | 2026-12-30 |
+| incline-push-up | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-30 |
+| knee-push-up | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-30 |
+| decline-push-up | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-30 |
+| pike-push-up | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-30 |
+| sit-up | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-30 |
+| lying-leg-raise | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-30 |
+| wall-sit | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-30 |
+| bodyweight-reverse-lunge | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-30 |
+| inverted-row | ✓ | ✓ ² | ✓ ² | ✓ ¹ | ✓ | ✓ | ✓ | 2026-12-30 |
+| nordic-curl | ✓ | ✓ ¹ | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-30 |
+| glute-kickback | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-30 |
+| bodyweight-calf-raise | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-30 |
+| jumping-jack | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-30 |
+| jump-squat | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-30 |
 
 ## Notes
 
@@ -161,3 +187,7 @@ someone new.
 - **bird-dog** picture: Scene still warns "arm1 short by" up to 40 mm. It is the free raised arm, so nothing is visibly wrong, but the limit in quality.md is no warning: shorten its target by 4 cm.
 - **dead-bug** picture: Scene still warns "arm1 short by" up to 40 mm on the free arm; nothing visible. Shorten its target by 4 cm.
 - **kettlebell-row** picture: drawn style, back view: the fingertips of the free hand stand out slightly past the thigh.
+- **band-chest-press** second look: drawn style only: one small corner in the outline of the band.
+- **lateral-band-walk** second look: drawn style only: a few specks where the band meets the thighs.
+- **inverted-row** picture: in the front view one upright covers part of the head at the start, so the app opens on the back view.
+- **nordic-curl** technique: the lowering stops before the hands reach the floor, as somebody does who holds the whole way.

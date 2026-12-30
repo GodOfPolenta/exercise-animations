@@ -2,7 +2,7 @@
 
 *[English](README.md)*
 
-Animazioni in ciclo di 145 esercizi da palestra, davanti e dietro, con i muscoli al lavoro
+Animazioni in ciclo di 171 esercizi da palestra, davanti e dietro, con i muscoli al lavoro
 colorati. Due stili con gli stessi movimenti: una figura in 3D e un disegno da libro di
 anatomia. Ci sono anche gli script che le producono, quindi puoi cambiare un esercizio o
 disegnare la tua attrezzatura.
@@ -10,7 +10,7 @@ disegnare la tua attrezzatura.
 Il gruppo mostra l'attrezzatura di una palestra in casa: rack, panca regolabile, bilanciere,
 manubri, lat machine con puleggia bassa, jammer arms, landmine, stazione per dip, anelli, vogatore, tapis
 roulant. Ci sono anche le macchine delle palestre: leg press, chest e shoulder press, rematori, leg
-extension e leg curl, abductor e adductor, pec deck, hack squat, calf, cyclette, ellittica e scala a gradini. È nato per [liftTracker](https://github.com/PolentaLabs/liftTracker), un diario di
+extension e leg curl, abductor e adductor, pec deck, hack squat, calf, cyclette, ellittica e scala a gradini. Non mancano gli esercizi con elastico e a corpo libero. È nato per [liftTracker](https://github.com/PolentaLabs/liftTracker), un diario di
 allenamento da installare sul proprio server, e funziona in qualsiasi altro progetto. Se ti
 serve un altro esercizio o un'altra macchina, [chiedilo qui](https://github.com/PolentaLabs/exercise-animations/issues/new/choose).
 

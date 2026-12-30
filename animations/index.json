@@ -3505,5 +3505,659 @@
       "windmill con kettlebell",
       "kettlebell windmill"
     ]
+  },
+  "seated-band-row": {
+    "name_en": "Seated band row",
+    "name_it": "Rematore seduto con elastico",
+    "main": "back",
+    "equipment": [
+      "band",
+      "mat"
+    ],
+    "prime": [
+      "latissimus",
+      "trapezius"
+    ],
+    "helper": [
+      "biceps",
+      "brachialis",
+      "deltoid-post",
+      "erector-spinae",
+      "teres-major"
+    ],
+    "free_exercise_db": [],
+    "names": [
+      "rematore seduto con elastico",
+      "rematore con elastico",
+      "seated band row",
+      "band row",
+      "resistance band row"
+    ]
+  },
+  "band-pull-apart": {
+    "name_en": "Band pull-apart",
+    "name_it": "Aperture con elastico",
+    "main": "back",
+    "equipment": [
+      "band"
+    ],
+    "prime": [
+      "deltoid-post",
+      "trapezius"
+    ],
+    "helper": [
+      "deltoid-lat",
+      "infraspinatus",
+      "teres-major"
+    ],
+    "free_exercise_db": [
+      "Band_Pull_Apart"
+    ],
+    "names": [
+      "aperture con elastico",
+      "band pull-apart",
+      "band pull apart",
+      "band pull-aparts"
+    ]
+  },
+  "band-chest-press": {
+    "name_en": "Band chest press",
+    "name_it": "Chest press con elastico",
+    "main": "front",
+    "equipment": [
+      "band"
+    ],
+    "prime": [
+      "pectoralis"
+    ],
+    "helper": [
+      "deltoid-ant",
+      "serratus",
+      "triceps"
+    ],
+    "free_exercise_db": [],
+    "names": [
+      "chest press con elastico",
+      "spinte per il petto con elastico",
+      "band chest press",
+      "resistance band chest press"
+    ]
+  },
+  "band-shoulder-press": {
+    "name_en": "Band shoulder press",
+    "name_it": "Shoulder press con elastico",
+    "main": "front",
+    "equipment": [
+      "band"
+    ],
+    "prime": [
+      "deltoid-ant",
+      "deltoid-lat"
+    ],
+    "helper": [
+      "serratus",
+      "trapezius",
+      "triceps"
+    ],
+    "free_exercise_db": [
+      "Shoulder_Press_-_With_Bands"
+    ],
+    "names": [
+      "shoulder press con elastico",
+      "lento avanti con elastico",
+      "band shoulder press",
+      "band overhead press"
+    ]
+  },
+  "band-lateral-raise": {
+    "name_en": "Band lateral raise",
+    "name_it": "Alzate laterali con elastico",
+    "main": "front",
+    "equipment": [
+      "band"
+    ],
+    "prime": [
+      "deltoid-lat"
+    ],
+    "helper": [
+      "deltoid-ant",
+      "deltoid-post",
+      "trapezius"
+    ],
+    "free_exercise_db": [
+      "Lateral_Raise_-_With_Bands"
+    ],
+    "names": [
+      "alzate laterali con elastico",
+      "band lateral raise"
+    ]
+  },
+  "band-biceps-curl": {
+    "name_en": "Band biceps curl",
+    "name_it": "Curl con elastico",
+    "main": "front",
+    "equipment": [
+      "band"
+    ],
+    "prime": [
+      "biceps"
+    ],
+    "helper": [
+      "brachialis",
+      "brachioradialis",
+      "forearm-flexors"
+    ],
+    "free_exercise_db": [],
+    "names": [
+      "curl con elastico",
+      "curl bicipiti con elastico",
+      "band curl",
+      "band biceps curl",
+      "band bicep curl"
+    ]
+  },
+  "band-overhead-triceps": {
+    "name_en": "Band overhead triceps extension",
+    "name_it": "Estensioni tricipiti sopra la testa con elastico",
+    "main": "front",
+    "equipment": [
+      "band",
+      "post"
+    ],
+    "prime": [
+      "triceps"
+    ],
+    "helper": [],
+    "free_exercise_db": [
+      "Speed_Band_Overhead_Triceps"
+    ],
+    "names": [
+      "estensioni tricipiti sopra la testa con elastico",
+      "band overhead triceps extension",
+      "overhead band triceps extension"
+    ]
+  },
+  "band-squat": {
+    "name_en": "Band squat",
+    "name_it": "Squat con elastico",
+    "main": "front",
+    "equipment": [
+      "band"
+    ],
+    "prime": [
+      "gluteus-maximus",
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "helper": [
+      "adductors",
+      "biceps-femoris",
+      "erector-spinae",
+      "semitendinosus"
+    ],
+    "free_exercise_db": [
+      "Squats_-_With_Bands"
+    ],
+    "names": [
+      "squat con elastico",
+      "band squat",
+      "banded squat"
+    ]
+  },
+  "band-good-morning": {
+    "name_en": "Band good morning",
+    "name_it": "Good morning con elastico",
+    "main": "back",
+    "equipment": [
+      "band"
+    ],
+    "prime": [
+      "biceps-femoris",
+      "gluteus-maximus",
+      "semitendinosus"
+    ],
+    "helper": [
+      "adductors",
+      "erector-spinae"
+    ],
+    "free_exercise_db": [
+      "Band_Good_Morning"
+    ],
+    "names": [
+      "good morning con elastico",
+      "band good morning",
+      "banded good morning"
+    ]
+  },
+  "band-lat-pulldown": {
+    "name_en": "Kneeling band lat pulldown",
+    "name_it": "Lat pulldown in ginocchio con elastico",
+    "main": "back",
+    "equipment": [
+      "band",
+      "pull-up-bar",
+      "mat"
+    ],
+    "prime": [
+      "latissimus"
+    ],
+    "helper": [
+      "biceps",
+      "brachialis",
+      "deltoid-post",
+      "teres-major",
+      "trapezius"
+    ],
+    "free_exercise_db": [],
+    "names": [
+      "lat pulldown in ginocchio con elastico",
+      "lat pulldown con elastico",
+      "lat machine con elastico",
+      "band lat pulldown",
+      "kneeling band lat pulldown"
+    ]
+  },
+  "band-external-rotation": {
+    "name_en": "Band external rotation",
+    "name_it": "Rotazione esterna con elastico",
+    "main": "back",
+    "equipment": [
+      "band",
+      "post"
+    ],
+    "prime": [
+      "infraspinatus"
+    ],
+    "helper": [
+      "deltoid-post"
+    ],
+    "free_exercise_db": [
+      "External_Rotation_with_Band"
+    ],
+    "names": [
+      "rotazione esterna con elastico",
+      "extrarotazione con elastico",
+      "band external rotation"
+    ]
+  },
+  "lateral-band-walk": {
+    "name_en": "Lateral band walk",
+    "name_it": "Camminata laterale con elastico",
+    "main": "front",
+    "equipment": [
+      "band"
+    ],
+    "prime": [
+      "gluteus-medius"
+    ],
+    "helper": [
+      "gluteus-maximus",
+      "rectus-femoris",
+      "tensor-fasciae",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "free_exercise_db": [],
+    "names": [
+      "camminata laterale con elastico",
+      "lateral band walk",
+      "band lateral walk",
+      "monster walk laterale"
+    ]
+  },
+  "incline-push-up": {
+    "name_en": "Incline push-up",
+    "name_it": "Piegamenti con le mani rialzate",
+    "main": "front",
+    "equipment": [
+      "bench"
+    ],
+    "prime": [
+      "pectoralis"
+    ],
+    "helper": [
+      "deltoid-ant",
+      "rectus-abdominis",
+      "serratus",
+      "triceps"
+    ],
+    "free_exercise_db": [
+      "Incline_Push-Up",
+      "Incline_Push-Up_Medium"
+    ],
+    "names": [
+      "piegamenti con le mani rialzate",
+      "piegamenti inclinati",
+      "push-up inclinati",
+      "incline push-up",
+      "incline push up"
+    ]
+  },
+  "knee-push-up": {
+    "name_en": "Knee push-up",
+    "name_it": "Piegamenti sulle ginocchia",
+    "main": "front",
+    "equipment": [
+      "mat"
+    ],
+    "prime": [
+      "pectoralis"
+    ],
+    "helper": [
+      "deltoid-ant",
+      "rectus-abdominis",
+      "serratus",
+      "triceps"
+    ],
+    "free_exercise_db": [],
+    "names": [
+      "piegamenti sulle ginocchia",
+      "push-up sulle ginocchia",
+      "knee push-up",
+      "knee push up"
+    ]
+  },
+  "decline-push-up": {
+    "name_en": "Decline push-up",
+    "name_it": "Piegamenti con i piedi rialzati",
+    "main": "front",
+    "equipment": [
+      "bench",
+      "mat"
+    ],
+    "prime": [
+      "pectoralis"
+    ],
+    "helper": [
+      "deltoid-ant",
+      "rectus-abdominis",
+      "serratus",
+      "triceps"
+    ],
+    "free_exercise_db": [
+      "Decline_Push-Up",
+      "Push-Ups_With_Feet_Elevated"
+    ],
+    "names": [
+      "piegamenti con i piedi rialzati",
+      "piegamenti declinati",
+      "push-up declinati",
+      "decline push-up",
+      "decline push up"
+    ]
+  },
+  "pike-push-up": {
+    "name_en": "Pike push-up",
+    "name_it": "Piegamenti a V rovesciata (pike push-up)",
+    "main": "front",
+    "equipment": [
+      "mat"
+    ],
+    "prime": [
+      "deltoid-ant",
+      "deltoid-lat"
+    ],
+    "helper": [
+      "pectoralis",
+      "serratus",
+      "trapezius",
+      "triceps"
+    ],
+    "free_exercise_db": [],
+    "names": [
+      "piegamenti a v rovesciata",
+      "pike push-up",
+      "pike push up"
+    ]
+  },
+  "sit-up": {
+    "name_en": "Sit-up",
+    "name_it": "Sit-up",
+    "main": "front",
+    "equipment": [
+      "mat"
+    ],
+    "prime": [
+      "rectus-abdominis"
+    ],
+    "helper": [
+      "obliques",
+      "rectus-femoris",
+      "tensor-fasciae"
+    ],
+    "free_exercise_db": [
+      "Sit-Up"
+    ],
+    "names": [
+      "sit-up",
+      "sit up",
+      "sit-ups"
+    ]
+  },
+  "lying-leg-raise": {
+    "name_en": "Lying leg raise",
+    "name_it": "Leg raise da sdraiato",
+    "main": "front",
+    "equipment": [
+      "mat"
+    ],
+    "prime": [
+      "rectus-abdominis"
+    ],
+    "helper": [
+      "obliques",
+      "rectus-femoris",
+      "tensor-fasciae"
+    ],
+    "free_exercise_db": [],
+    "names": [
+      "leg raise da sdraiato",
+      "sollevamento gambe da sdraiato",
+      "lying leg raise",
+      "leg raise"
+    ]
+  },
+  "wall-sit": {
+    "name_en": "Wall sit",
+    "name_it": "Sedia al muro (wall sit)",
+    "main": "front",
+    "equipment": [
+      "wall"
+    ],
+    "prime": [
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "helper": [
+      "adductors",
+      "gluteus-maximus"
+    ],
+    "free_exercise_db": [],
+    "names": [
+      "sedia al muro",
+      "wall sit"
+    ]
+  },
+  "bodyweight-reverse-lunge": {
+    "name_en": "Bodyweight reverse lunge",
+    "name_it": "Affondo inverso a corpo libero",
+    "main": "front",
+    "equipment": [],
+    "prime": [
+      "gluteus-maximus",
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "helper": [
+      "adductors",
+      "biceps-femoris",
+      "semitendinosus",
+      "soleus"
+    ],
+    "free_exercise_db": [],
+    "names": [
+      "affondo inverso a corpo libero",
+      "affondi inversi a corpo libero",
+      "affondi indietro a corpo libero",
+      "bodyweight reverse lunge"
+    ]
+  },
+  "inverted-row": {
+    "name_en": "Inverted row",
+    "name_it": "Trazioni orizzontali",
+    "main": "back",
+    "equipment": [
+      "barbell",
+      "rack"
+    ],
+    "prime": [
+      "latissimus",
+      "trapezius"
+    ],
+    "helper": [
+      "biceps",
+      "brachialis",
+      "deltoid-post",
+      "infraspinatus",
+      "teres-major"
+    ],
+    "free_exercise_db": [
+      "Inverted_Row"
+    ],
+    "names": [
+      "trazioni orizzontali",
+      "rematore inverso",
+      "inverted row",
+      "australian pull-up"
+    ]
+  },
+  "nordic-curl": {
+    "name_en": "Nordic curl",
+    "name_it": "Nordic curl",
+    "main": "back",
+    "equipment": [
+      "foot-holder"
+    ],
+    "prime": [
+      "biceps-femoris",
+      "semitendinosus"
+    ],
+    "helper": [
+      "erector-spinae",
+      "gastrocnemius",
+      "gluteus-maximus"
+    ],
+    "free_exercise_db": [
+      "Natural_Glute_Ham_Raise",
+      "Floor_Glute-Ham_Raise"
+    ],
+    "names": [
+      "nordic curl",
+      "nordic hamstring curl"
+    ]
+  },
+  "glute-kickback": {
+    "name_en": "Glute kickback",
+    "name_it": "Slanci indietro per i glutei a terra",
+    "main": "front",
+    "equipment": [
+      "mat"
+    ],
+    "prime": [
+      "gluteus-maximus"
+    ],
+    "helper": [
+      "biceps-femoris",
+      "erector-spinae",
+      "semitendinosus"
+    ],
+    "free_exercise_db": [
+      "Glute_Kickback"
+    ],
+    "names": [
+      "slanci indietro per i glutei a terra",
+      "slanci indietro per i glutei",
+      "glute kickback",
+      "donkey kick",
+      "donkey kicks"
+    ]
+  },
+  "bodyweight-calf-raise": {
+    "name_en": "Bodyweight calf raise",
+    "name_it": "Calf raise in piedi a corpo libero",
+    "main": "back",
+    "equipment": [
+      "box"
+    ],
+    "prime": [
+      "gastrocnemius",
+      "soleus"
+    ],
+    "helper": [
+      "peroneus"
+    ],
+    "free_exercise_db": [],
+    "names": [
+      "calf raise in piedi a corpo libero",
+      "calf a corpo libero",
+      "bodyweight calf raise"
+    ]
+  },
+  "jumping-jack": {
+    "name_en": "Jumping jack",
+    "name_it": "Jumping jack",
+    "main": "front",
+    "equipment": [],
+    "prime": [
+      "deltoid-lat",
+      "gastrocnemius",
+      "soleus"
+    ],
+    "helper": [
+      "adductors",
+      "deltoid-ant",
+      "gluteus-medius",
+      "rectus-femoris",
+      "trapezius",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "free_exercise_db": [
+      "Jumping_Jacks"
+    ],
+    "names": [
+      "jumping jack",
+      "jumping jacks"
+    ]
+  },
+  "jump-squat": {
+    "name_en": "Jump squat",
+    "name_it": "Squat jump",
+    "main": "front",
+    "equipment": [],
+    "prime": [
+      "gluteus-maximus",
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "helper": [
+      "adductors",
+      "biceps-femoris",
+      "gastrocnemius",
+      "semitendinosus",
+      "soleus"
+    ],
+    "free_exercise_db": [
+      "Freehand_Jump_Squat"
+    ],
+    "names": [
+      "squat jump",
+      "jump squat",
+      "squat con salto"
+    ]
   }
 }
