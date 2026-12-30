@@ -80,11 +80,11 @@ def dipm(t):
 @add('mtriext','machine-triceps-extension','Estensioni tricipiti alla macchina',M(['triceps']),(54,10,(0,.1,.9),2.3),(124,12,(0,.1,.9),2.3),down=1.2,low=.4,up=1.9,high=.35)
 def mtriext(t):
     """The upper arms lie on the pad with the elbows in line with the pivot: only the forearms move, down to almost straight arms."""
-    s=S(); hip=A(0,0,.550); lean=-3; s.torso(hip,upright(lean)); chair(s,hip,lean); feet(s,.44,.21); qa=np.radians(56); ua=A(0,np.sin(qa),-np.cos(qa)); nu=A(0,np.cos(qa),np.sin(qa)); b=qa+np.radians(mix(112,10,t)); d=A(0,np.sin(b),-np.cos(b)); N=A(0,-np.cos(b),-np.sin(b)); sh=s.sho(1)*A(0,1,1); k=sh+ua*UPPER
+    s=S(); hip=A(0,0,.550); lean=-3; s.torso(hip,upright(lean)); chair(s,hip,lean); feet(s,.44,.24); qa=np.radians(56); ua=A(0,np.sin(qa),-np.cos(qa)); nu=A(0,np.cos(qa),np.sin(qa)); b=qa+np.radians(mix(112,10,t)); d=A(0,np.sin(b),-np.cos(b)); N=A(0,-np.cos(b),-np.sin(b)); sh=s.sho(1)*A(0,1,1); k=sh+ua*UPPER
     for i,m in enumerate((-1,1)):
         e=s.sho(m)+ua*UPPER; h=e+d*FORE; s.arm(m,h,palm=-X*m,bar=N,el=e); s.cyl(80+i,h-N*.062,h+N*.062,.0155,.004); w=.335; p=k+X*m*w; q=k+d*FORE+N*.060; s.tube(82+i,h+N*.055,q+X*m*w,.014,d); s.tube(84+i,p,q+X*m*w,.022,X); s.cyl(86+i,k+X*m*(w-.05),k+X*m*(w+.05),.042)
         s.tube(88+i,A(m*.40,k[1],.03),A(m*.40,k[1],k[2]+.02),.030); s.tube(92+i,A(m*.40,k[1],.03),A(m*.40,-.62,.03),.030,Z)
-    c=sh+ua*.244-nu*.086; pad(s,c,np.stack([X,nu,ua],1),(.275,.032,.062)); s.tube(94,A(-.40,k[1],.40),A(.40,k[1],.40),.026); s.tube(95,A(0,k[1],.40),A(0,k[1],(c-nu*.05)[2]-.03),.026); s.tube(96,A(0,k[1]+.02,(c-nu*.05)[2]-.05),c-nu*.04,.022,X)
+    c=sh+ua*.254-nu*.078; pad(s,c,np.stack([X,nu,ua],1),(.275,.032,.052)); s.tube(94,A(-.40,k[1],.40),A(.40,k[1],.40),.026); s.tube(95,A(0,k[1],.40),A(0,k[1],(c-nu*.05)[2]-.03),.020); s.tube(96,A(0,k[1]+.02,(c-nu*.05)[2]-.05),c-nu*.04,.022,X)
     s.tube(97,A(-.40,-.62,.03),A(.40,-.62,.03),.030); tower(s,A(0,-.86,0),Y,.02+.34*t); s.head(-.12); s.folds(crunch=.2); return s,None
 
 @add('calfpress','leg-press-calf-raise','Calf alla leg press',M(CALF),(60,10,(0,.4,.8),2.6),(118,14,(0,.4,.8),2.6),down=1.1,low=.5,up=1.7,high=.45)
