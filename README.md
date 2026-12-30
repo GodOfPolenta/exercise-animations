@@ -13,8 +13,8 @@ the machines of a commercial gym: leg press, chest and shoulder press, rows, leg
 curls, abductor and adductor, pec deck, hack squat, calf machines, treadmill, bike, elliptical and
 stair climber. It was made for
 [liftTracker](https://github.com/PolentaLabs/liftTracker), a self-hosted workout logger,
-and works in any other project. If you need another exercise or another machine, open an
-issue.
+and works in any other project. If you need another exercise or another machine,
+[ask for it here](https://github.com/PolentaLabs/exercise-animations/issues/new/choose).
 
 | 3D | Drawn |
 | --- | --- |

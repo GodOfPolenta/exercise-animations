@@ -1,0 +1,38 @@
+name: New exercise or machine
+description: Ask for an animation that is not here yet / Chiedi un'animazione che manca
+title: "New animation: "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        You can write in English or Italian. *Puoi scrivere in inglese o in italiano.*
+
+        First check the [exercises that are here already](https://github.com/PolentaLabs/exercise-animations/tree/main/icons): open a file to see its picture. The exercise may have another name. *Prima guarda gli esercizi che ci sono già: i nomi dei file sono in inglese, aprine uno per vedere l'immagine.*
+
+        Everything you write here is public. *Tutto quello che scrivi qui è pubblico.*
+  - type: input
+    id: exercise
+    attributes:
+      label: Exercise / Esercizio
+      description: The name you use, and other names you know for it.
+      placeholder: Seated calf raise
+    validations:
+      required: true
+  - type: textarea
+    id: equipment
+    attributes:
+      label: Equipment / Attrezzo
+      description: The bar, dumbbells, cable or type of machine. For a machine, say where you sit or stand, what you push or pull, and where the weight goes. The brand is not needed.
+    validations:
+      required: true
+  - type: textarea
+    id: movement
+    attributes:
+      label: How it is done / Come si fa
+      description: The start and the end of the movement, the grip, and what makes it different from similar exercises, if you know.
+  - type: textarea
+    id: reference
+    attributes:
+      label: Links or photos / Link o foto
+      description: A link to a video or a page is enough. Add only photos you took yourself, without people in them. They are used to understand the movement, never copied.

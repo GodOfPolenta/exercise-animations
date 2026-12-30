@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Something about the liftTracker app
+    url: https://github.com/PolentaLabs/liftTracker/issues/new/choose
+    about: Problems and ideas about the app go to its own project / I problemi e le idee sull'app vanno nel suo progetto
