@@ -10,7 +10,7 @@ def straight(s,an,i,toe,up,legs=.8595):
     for m in(-1,1): s.leg(m,an+X*m*.088,toe,fr,up=up)
 def tiptoe(p,y,z=0.):
     """Foot on its ball, heel up by p degrees, ball at depth y on a floor at height z. Returns toe, up, ankle."""
-    p=np.radians(p); toe=A(0,np.cos(p),-np.sin(p)); up=A(0,np.sin(p),np.cos(p)); return toe,up,A(0,y,z+.015)-toe*.13+up*.09
+    p=np.radians(p); toe=A(0,np.cos(p),-np.sin(p)); up=A(0,np.sin(p),np.cos(p)); return toe,up,A(0,y,z+W(.015,.004))-toe*.13+up*.09
 def pressed(s,H,x=.262):
     for m in(-1,1): s.arm(m,H+X*m*x,A(m*.75,-1,.25),-Z,flat=unit(A(m*.05,1,0)))
 def kneel(s,m,k,dz=.036): s.leg(m,k+A(0,-.4285,dz),unit(A(0,-.927,-.375)),A(0,.6,-1),up=A(0,.375,-.927),kn=k)
@@ -42,8 +42,8 @@ def decpush(t):
     s=S(); T=.42; toe,up,q=tiptoe(62,0,T+.004); f=lambda z:np.arcsin((z-q[2])/LINE); z0=.560; an=q-Y*(LINE*np.cos(f(z0))+q[1]); s.deck=T; straight(s,an,f(mix(z0,.200,t)),toe,up); pressed(s,A(0,-.030,.026)); s.deck=0.; ledge(s,(an+toe*.13)[1]+.0,T); mat(s,-.75,.42,.42); s.head(mix(.16,.32,t)); s.folds(); return s,None
 
 _PF=tiptoe(48,-.735,.006)
-_ps=curve([0,.5,1],[-.290,-.105,.060]); _pz=curve([0,.5,1],[.545,.465,.318])
-@add('pikepush','pike-push-up','Piegamenti a V rovesciata',M(['deltoid-ant','deltoid-lat'],['triceps','pectoralis','serratus','trapezius']),(-68,8,(0,-.3,.5),1.7),(-112,14,(0,-.3,.5),1.7),down=1.9,low=.35,up=1.4,high=.4)
+_ps=curve([0,.5,1],[-.290,-.105,.060]); _pz=curve([0,.5,1],[.545,W(.480,.485),W(.362,.378)])
+@add('pikepush','pike-push-up','Piegamenti a V rovesciata (pike push-up)',M(['deltoid-ant','deltoid-lat'],['triceps','pectoralis','serratus','trapezius']),(-68,8,(0,-.3,.5),1.7),(-112,14,(0,-.3,.5),1.7),down=1.9,low=.35,up=1.4,high=.4)
 def pikepush(t):
     """The hips stay high: the head comes down in front of the hands, almost to the floor, and goes back the same way."""
     s=S(); toe,up,an=_PF; sh=A(0,float(_ps(t)),float(_pz(t))); L1,L2=.462,.852; d=an-sh; D=np.linalg.norm(d); u=d/D; a=(L1*L1-L2*L2+D*D)/(2*D); n=A(0,u[2],-u[1]); n=n if n[2]>0 else -n; hip=sh+u*a+n*np.sqrt(L1*L1-a*a); zc=unit(sh-hip); fr=A(0,zc[2],-zc[1]); s.torso(hip,np.stack([X,fr,zc],1))
@@ -65,7 +65,7 @@ def legraisefloor(t):
     for m in(-1,1): k=hip+Rp@A(m*.070,0,0)+u*.43; s.leg(m,k+f*.43,unit(fr*.75+f*.6),None,up=unit(-f*.75+fr*.6),kn=k); q=s.sho(m); s.arm(m,A(m*.33,q[1]+.555,W(.034,.026)),A(m*1,-.1,.2),-Z,flat=unit(A(m*.05,1,0)))
     mat(s,-1.0,1.02,.42); s.head(.0,back=W(.026,.030)); s.folds(crunch=.5*t); return s,None
 
-@add('wallsit','wall-sit','Sedia al muro',M([QUAD],[GL,'adductors']),(62,6,(0,.1,.75),1.8),(104,8,(0,.1,.75),1.8),down=1.8,up=1.8,low=.2,high=.2)
+@add('wallsit','wall-sit','Sedia al muro (wall sit)',M([QUAD],[GL,'adductors']),(62,6,(0,.1,.75),1.8),(104,8,(0,.1,.75),1.8),down=1.8,up=1.8,low=.2,high=.2)
 def wallsit(t):
     """Held still: back on the wall, thighs level, knees above the ankles. Only the breath moves."""
     s=S(); s.lift=.007*t; s.torso(A(0,0,.525),upright(0)); b=W(-.128,-.120)
@@ -80,11 +80,11 @@ def bwlunge(t):
     for m in(-1,1): s.arm(m,o+R@A(m*W(.180,.178),.030,.115),A(m*1,-.35,.0),R@A(-m*1,-.1,0),flat=R@A(-m*.25,.75,-.62))
     return s,None
 
-@add('invrow','inverted-row','Trazioni orizzontali alla sbarra',M(['latissimus','trapezius'],['deltoid-post','teres-major','infraspinatus',ARMF]),(58,8,(0,-.6,.8),2.4),(128,12,(0,-.6,.8),2.4),down=1.2,low=.4,up=1.9,high=.35)
+@add('invrow','inverted-row','Trazioni orizzontali',M(['latissimus','trapezius'],['deltoid-post','teres-major','infraspinatus',ARMF]),(58,8,(0,-.6,.8),2.4),(128,12,(0,-.6,.8),2.4),down=1.2,low=.4,up=1.9,high=.35)
 def invrow(t):
     """Under a fixed bar, heels on the floor: the body stays one line while the lower chest comes to the bar."""
     s=S(); L=.8595; H=1.00; g=.285
-    def body(i): zc=A(0,-np.cos(i),np.sin(i)); fr=A(0,np.sin(i),np.cos(i)); return A(0,0,.09*np.sin(i)+.045*np.cos(i)+.004),zc,fr
+    def body(i): zc=A(0,-np.cos(i),np.sin(i)); fr=A(0,np.sin(i),np.cos(i)); return A(0,0,.09*np.sin(i)+.045*np.cos(i)+W(.004,-.003)),zc,fr
     top=lambda i:(lambda b:b[0]+b[1]*(L+.330)+b[2]*W(.142,.140))(body(i)); i1=brentq(lambda i:top(i)[2]-H,.2,1.3); y1=top(i1)[1]
     i0=brentq(lambda i:(lambda b:np.linalg.norm(b[0]+b[1]*(L+.462)-A(0,y1,H)))(body(i))-np.sqrt(.598**2-(g-.193)**2),.02,i1-.1); an,zc,fr=body(mix(i0,i1,t)); R=np.stack([X,fr,zc],1); s.torso(an+zc*L,R); bar=A(0,y1,H)
     for m in(-1,1): s.leg(m,an+X*m*.088,unit(fr+A(0,.25,0)),fr,up=zc); s.arm(m,bar+X*m*g,R@A(m*.62,-1,-.45),-Y+R[:,2]*0,bar=X)
@@ -109,7 +109,7 @@ def kickfloor(t):
     b=np.radians(mix(-1,80,t)); u=A(0,-np.sin(b),-np.cos(b)); c=b+np.radians(mix(86,84,t)); f=A(0,-np.sin(c),-np.cos(c)); k=hip+R@A(.088,0,0)+u*.43; toe=slerp(A(0,-.927,-.375),A(0,-1,.05),t); s.leg(1,k+f*.43,toe,None,up=slerp(A(0,.375,-.927),A(0,-.05,-1),t),kn=k)
     mat(s,-.66,.72,.42); s.head(.20); s.folds(); return s,None
 
-@add('bwcalf','bodyweight-calf-raise','Calf in piedi su un gradino',M(['gastrocnemius','soleus'],['peroneus']),(66,8,(0,.1,1.),2.2),(130,8,(0,.1,1.),2.2),down=1.1,low=.5,up=1.7,high=.45)
+@add('bwcalf','bodyweight-calf-raise','Calf in piedi a corpo libero',M(['gastrocnemius','soleus'],['peroneus']),(66,8,(0,.1,1.),2.2),(130,8,(0,.1,1.),2.2),down=1.1,low=.5,up=1.7,high=.45)
 def bwcalf(t):
     """The balls of the feet on a step, hands on a rail for balance: heels below the step, then as high as they go."""
     s=S(); s.floor=Z; p=np.radians(mix(-20,38,t)); toe=A(0,np.cos(p),-np.sin(p)); up=A(0,np.sin(p),np.cos(p)); hs=.13; ball=A(0,.0,hs+.002+.009*max(0,np.sin(p))); an=ball-toe*.13+up*.09; hy=mix(-.045,-.015,t); hz=an[2]+np.sqrt(.856**2-(hy-an[1])**2); s.torso(A(0,hy,hz),upright(2))
