@@ -93,7 +93,7 @@ def bandpulldown(t):
     """Kneeling in front of a band hung high: the elbows come down beside the ribs, the trunk leans back only a little and stays still."""
     s=S(); zb=2.12; yb=.40; lean=-6; hip=A(0,-.04,.050+.4285); s.torso(hip,upright(lean)); E=[]
     for i,m in enumerate((-1,1)):
-        k=hip+A(m*.088,.030,-.4285); s.leg(m,k+A(0,-.4285,.036),unit(A(0,-.927,-.375)),A(0,.6,-1),up=A(0,.375,-.927),kn=k); sh=s.sho(m); d0=unit(A(m*.14,.42,1)); lo=sh+A(m*.085,.165,-.035); h=mix(sh+d0*.633,lo,t)+Y*.03*np.sin(np.pi*t); s.arm(m,h,A(m*.62,.05,-1),unit(A(0,1,mix(-.25,.05,t))),bar=X); E.append(held(s,120+i,h,-X*m))
+        k=hip+A(m*.088,.030,-.4285); s.leg(m,k+A(0,-.4285,.036),unit(A(0,-.927,-.375)),A(0,.6,-1),up=A(0,.375,-.927),kn=k); sh=s.sho(m); d0=unit(A(m*.14,.42,1)); lo=sh+A(m*.085,.165,-.035); h=mix(sh+d0*.624,lo,t)+Y*.03*np.sin(np.pi*t); s.arm(m,h,A(m*.62,.05,-1),unit(A(0,1,mix(-.25,.05,t))),bar=X); E.append(held(s,120+i,h,-X*m))
     top=A(0,yb,zb); elastic(s,122,[E[0],top+A(-.055,-.026,0),top+A(-.05,0,.027),top+A(.05,0,.027),top+A(.055,-.026,0),E[1]],1.35)
     for i,m in enumerate((-1,1)): s.tube(60+i,A(m*.56,yb,0),A(m*.56,yb,zb+.04),.030); s.tube(62+i,A(m*.56,yb-.40,.03),A(m*.56,yb+.40,.03),.030,Z)
     s.cyl(64,A(-.56,yb,zb),A(.56,yb,zb),.0165); s.tube(65,A(-.56,yb+.38,.03),A(.56,yb+.38,.03),.030); mat(s,-.62,.22,.36); s.head(.14*(1-t)+.04); s.folds(); return s,None
