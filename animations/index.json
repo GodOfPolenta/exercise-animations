@@ -263,7 +263,9 @@
     ],
     "names": [
       "converging chest press (machine)",
-      "chest press convergente (macchina)"
+      "chest press convergente (macchina)",
+      "jammer arm chest press",
+      "chest press con jammer arms"
     ]
   },
   "jammer-shoulder-press": {
@@ -286,7 +288,10 @@
     "free_exercise_db": [
       "Leverage_Shoulder_Press"
     ],
-    "names": []
+    "names": [
+      "jammer arm shoulder press",
+      "shoulder press con jammer arms"
+    ]
   },
   "jammer-row": {
     "name_en": "Jammer arm row",
@@ -311,7 +316,10 @@
     "free_exercise_db": [
       "Leverage_Iso_Row"
     ],
-    "names": []
+    "names": [
+      "jammer arm row",
+      "rematore con jammer arms"
+    ]
   },
   "jammer-leg-press": {
     "name_en": "Jammer arm leg press",
@@ -336,7 +344,10 @@
     "free_exercise_db": [
       "Leg_Press"
     ],
-    "names": []
+    "names": [
+      "jammer arm leg press",
+      "leg press con jammer arms"
+    ]
   },
   "lat-pulldown": {
     "name_en": "Lat pulldown",
@@ -1757,7 +1768,11 @@
     "free_exercise_db": [
       "Leverage_Incline_Chest_Press"
     ],
-    "names": []
+    "names": [
+      "incline press with jammer arms",
+      "spinta inclinata con jammer arms"
+    ],
+    "gear": "home"
   },
   "overhead-dumbbell-extension": {
     "name_en": "Two-hand overhead dumbbell extension",
@@ -1866,7 +1881,9 @@
     ],
     "names": [
       "chest press alla macchina",
-      "machine chest press"
+      "machine chest press",
+      "converging chest press (machine)",
+      "chest press convergente (macchina)"
     ],
     "gear": "gym"
   },
