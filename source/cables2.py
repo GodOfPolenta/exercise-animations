@@ -45,7 +45,7 @@ def highcurl(t):
     s=S(); stand(s,.14,12,.0,1)
     for i,m in enumerate((-1,1)):
         sh=s.sho(m); w=unit(A(m,.12,.02)); e=sh+w*UPPER; fd=lambda q:w*np.cos(q)+Z*np.sin(q); a=np.radians(mix(17,128,t)); d=fd(a); n=-w*np.sin(a)+Z*np.cos(a); h=e+d*FORE; h0=e+fd(np.radians(17))*FORE; ax=unit(np.cross(d,n)); s.arm(m,h,palm=n,bar=ax,el=e)
-        p=cable(s,A(m*1.50,h0[1],0),-X*m,1.52,h,h0,g=60 if m<0 else 124); stirrup(s,h,ax,p,90+5*i,.063,.13)
+        p=cable(s,A(m*1.50,h0[1],0),-X*m,1.52,h,h0,g=60 if m<0 else 124); stirrup(s,h,ax,p,90+5*i,.068,.13)
     s.head(.0); s.folds(); return s,None
 
 def _down(s,t,arms,n_,g,bend=6,a0=106,a1=8):
@@ -72,7 +72,7 @@ def revpush(t):
 def cableintrot(t):
     """The elbow stays at the side, bent to a right angle; the forearm turns from outside to in front of the belly, level with the floor."""
     s=S(); stand(s,.13,12,.0,1); e=s.sho(1)+unit(A(.19,.06,-1))*UPPER; dw=lambda q:np.radians(mix(48,-52,q)); w=dw(t); d=A(np.sin(w),np.cos(w),0); h=e+d*FORE; h0=e+A(np.sin(dw(0)),np.cos(dw(0)),0)*FORE; n=A(-np.cos(w),np.sin(w),0); s.arm(1,h,palm=n,bar=Z,el=e)
-    p=cable(s,A(1.52,.34,0),-X,h[2],h,h0); stirrup(s,h,Z,p,90,.063,.13); onhip(s,-1); s.head(.0); s.folds(); return s,None
+    p=cable(s,A(1.52,.34,0),-X,h[2],h,h0); stirrup(s,h,Z,p,90,.068,.13); onhip(s,-1); s.head(.0); s.folds(); return s,None
 
 @add('cablehipadd','cable-hip-adduction','Adduzioni dell\'anca al cavo',{'adductors:R':1,'gluteus-medius:L':.5},(-16,7,(.3,.1,.95),2.6),(-158,8,(.3,.1,.95),2.6),down=1.3,low=.4,up=1.9,high=.35)
 def cablehipadd(t):
