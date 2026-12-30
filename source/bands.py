@@ -2,6 +2,7 @@
 """Exercises with an elastic band. Written like common.py: one function of t per exercise, 0 = start, 1 = end."""
 from kettle import *
 
+def inked(s): return bool(getattr(s,"thinnest",0))   # the drawn figure has thicker muscles: a band that lies on them passes a little further out
 def elastic(s,g,P,rest,r=None):
     """A band through the points P, thinner the more it is stretched. rest: its free length in metres. All of it has one id."""
     P=[np.array(p,float) for p in P]; L=sum(np.linalg.norm(b-a) for a,b in zip(P,P[1:])); r=max(.0115*min(1.,(rest/L)**.5),getattr(s,"thinnest",0.)) if r is None else r*min(1.,(rest/L)**.5)
@@ -38,7 +39,7 @@ def bandchest(t):
     s=S(); lean=6; s.torso(A(0,-.02,.905),upright(lean)); s.leg(-1,A(-.11,.20,.09),unit(A(-.08,1,0)),Y); toe=unit(A(.12,1,-.42)); s.leg(1,A(.11,-.37,.138),toe,Y,up=A(0,.42,1)); o,R=s.fr['torso']; E=[]; q=t*t*(3-2*t)*.5+t*.5
     for i,m in enumerate((-1,1)):
         d=slerp(slerp(A(m*.62,-.50,-.62),A(m*.62,.40,-.55),q),slerp(A(m*.62,.40,-.55),A(-m*.03,1,-.09),q),q); e=s.sho(m)+d*UPPER; f=unit(A(-m*mix(.16,.05,t),1,mix(.10,-.04,t))); h=e+f*(.606-UPPER); h=h*A(1,1,0)+Z*mix(1.215,1.262,t); s.arm(m,h,A(m*.7,-.3,-1),-Z,bar=X,el=ik(s.sho(m),h,UPPER,FORE,d-f*(d@f))); E.append(held(s,120+i,h,-X*m,.062))
-    w=lambda m:[o+R@A(m*x,y,z) for x,y,z in((W(.196,.157),.050,.315),(W(.188,.148),-.030,.305),(W(.155,.118),W(-.093,-.058),.305),(W(.085,.076),W(-.130,-.076),.310))]
+    w=lambda m:[o+R@A(m*x,y,z) for x,y,z in((W(.196,.157)-.030*inked(s),.050,.315),(W(.188,.148)-.030*inked(s),-.030,.305),(W(.155,.118),W(-.093,-.058),.305),(W(.085,.076),W(-.130,-.076),.310))]
     elastic(s,122,[E[0],*w(-1),*w(1)[::-1],E[1]],1.05); s.head(.05); s.folds(); return s,None
 
 @add('bandpress','band-shoulder-press','Shoulder press con elastico',M(['deltoid-ant','deltoid-lat'],['triceps','trapezius','serratus']),(-34,6,(0,0,1.1),2.3),(-146,8,(0,0,1.1),2.3),down=1.3,low=.4,up=2.0,high=.4)
@@ -74,7 +75,7 @@ def bandsquat(t):
     """The band runs from under the feet, outside the knees, to the hands at the shoulders: hardest at the top, like standing up with a weight."""
     s=S(); lean=mix(3,36,t); s.torso(A(0,mix(.005,-.207,t),mix(.935,.46,t)),upright(lean)); R=s.fr['torso'][1]; o=np.radians(20); E=[]
     for m in(-1,1): toe=A(m*np.sin(o),np.cos(o),0); s.leg(m,A(m*.190,-.055,.09),toe,toe+Z*.02)
-    for i,m in enumerate((-1,1)): h=s.sho(m)+R@A(m*.115,.105,.030); s.arm(m,h,R@A(m*.35,.28,-1),R@A(-m*.35,1,0),bar=R@A(1,m*.35,0)); E.append(held(s,120+i,h,R@A(m*1,.35,0)))
+    for i,m in enumerate((-1,1)): h=s.sho(m)+R@A(m*(.115+.012*inked(s)),.105+.015*inked(s),.030); s.arm(m,h,R@A(m*.35,.28,-1),R@A(-m*.35,1,0),bar=R@A(1,m*.35,0)); E.append(held(s,120+i,h,R@A(m*1,.35,0)))
     elastic(s,122,under(*E,y=.0,x=W(.262,.285)),2.1); s.head(np.radians(lean)*.55); s.folds(crunch=t); return s,None
 
 @add('bandgm','band-good-morning','Good morning con elastico',M([HAM,GL],[ES,'adductors']),(-58,8,(0,-.05,.86),2.0),(-124,10,(0,-.05,.86),2.0),down=2.0,low=.3,up=1.4,high=.4)
@@ -82,10 +83,10 @@ def bandgm(t):
     """The band goes from under the feet round the back of the neck: the hips travel back, knees soft and still, the back keeps its shape."""
     s=S(); lean=mix(3,66,t); hy=mix(.0,-.292,t); ch=mix(.850,.822,t); hz=.09+np.sqrt(ch**2-(hy+.055)**2); s.torso(A(0,hy,hz),upright(lean)); o,R=s.fr['torso']; P=[]
     for m in(-1,1): toe=A(m*.17,1,0); s.leg(m,A(m*.115,-.055,.09),toe,toe)
-    f=lambda m:A(m*.115,.085,.012); dr=A(0,-.024,.013) if getattr(s,'thinnest',0) else 0.   # the drawn neck is thicker
+    f=lambda m:A(m*.115,.085,.012); dr=A(0,-.024,.013) if inked(s) else 0.   # the drawn neck is thicker
     for i,m in enumerate((-1,1)):
         n=o+R@A(m*.098,.030,W(.528,.540)); c=o+R@A(m*W(.118,.112),W(.185,.178),.375); F=f(m); g=c; line=F+(n-F)*((c-F)@unit(n-F)/np.linalg.norm(n-F)); out=(line-c)@R[:,1]; h=c+R[:,1]*max(0,out)
-        ax=unit(n-F); s.arm(m,h,R@A(m*.60,-.10,-1),R@A(0,-1,0),bar=ax); P.append([F,h,n])
+        ax=unit(n-F); s.arm(m,h,R@A(m*.60,-.10,-1),R@A(0,-1,0),bar=ax); P.append([F,h,o+R@A(m*.112,.140,.455),n] if inked(s) else [F,h,n])
     nk=((.091,-.008,W(.558,.566)),(.075,W(-.036,-.040),W(.567,.574)),(.056,-.052,W(.562,.569)),(.030,W(-.060,-.057),W(.562,.566))); back=[o+R@(A(m*x,y,z)+dr) for m,q in((-1,nk),(1,nk[::-1])) for x,y,z in q]; elastic(s,122,[*P[0],*back,*P[1][::-1],P[0][0]],2.7); s.head(np.radians(lean)*.30); s.folds(); return s,None
 
 @add('bandpulldown','band-lat-pulldown','Lat pulldown in ginocchio con elastico',M(['latissimus'],['teres-major',ARMF,'deltoid-post','trapezius']),(18,4,(0,.1,1.1),2.5),(146,6,(0,.1,1.1),2.5),down=1.2,low=.4,up=1.9,high=.35)
@@ -115,7 +116,7 @@ def bandwalk(t):
     for m,x,z in((-1,xl,up(.27,.52)),(1,xr,up(.02,.77))): toe=A(m*np.sin(o),np.cos(o),0); s.leg(m,A(x,-.055,.09+z),toe,toe+X*m*(.16+2.1*max(0,xr-xl-.26))+Z*.02)
     q=s.fr['torso'][0]
     for m in(-1,1): s.arm(m,q+R@A(m*.026,.30,.33),R@A(m*.9,-.2,-1),R@A(-m*1,0,0),flat=R@unit(A(-m*.06,.75,.60)))
-    C=[]; ax=[]; r=lambda a:np.interp(np.degrees(a),[-90,-67.5,-45,-22.5,0,22.5,45,67.5,90],W([.050,.046,.046,.050,.055,.062,.074,.083,.092],[.068,.062,.059,.058,.059,.060,.064,.074,.084]))   # the skin of the thigh, all round
+    C=[]; ax=[]; r=lambda a:inked(s)*np.interp(np.degrees(a),[-90,0,60,90],[.024,.020,.006,0])+np.interp(np.degrees(a),[-90,-67.5,-45,-22.5,0,22.5,45,67.5,90],W([.050,.046,.046,.050,.055,.062,.074,.083,.092],[.068,.062,.059,.058,.059,.060,.064,.074,.084]))   # the skin of the thigh, all round
     for i in(0,1): h,k=s.fr[f'leg{i}'][:2]; C.append(mix(h,k,.80)); ax.append(unit(k-h))
     fw=unit(np.cross(unit(ax[0]+ax[1]),X)); fw=fw if fw[1]>0 else -fw; dn=unit(ax[0]+ax[1]); ring=[C[0]+r(a)*(-X*np.cos(a)+fw*np.sin(a)) for a in np.linspace(-np.pi/2,np.pi/2,9)]+[C[1]+r(a)*(X*np.cos(a)+fw*np.sin(a)) for a in np.linspace(np.pi/2,-np.pi/2,9)]
     for j in range(4): elastic(s,122,[p+dn*(j-1.5)*.008 for p in ring+ring[:1]],1.,.0066)

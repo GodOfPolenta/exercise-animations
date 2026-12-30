@@ -54,7 +54,7 @@ _sp=curve([0,.3,.7,1],[0,3,38,62]); _sc=curve([0,.3,.7,1],[W(3,0),28,60,74])
 @add('situp','sit-up','Sit-up',M(['rectus-abdominis'],['obliques','rectus-femoris','tensor-fasciae']),(58,10,(0,-.1,.4),2.0),(118,18,(0,-.1,.4),2.0),down=1.4,low=.35,up=2.0,high=.35)
 def situp(t):
     """The trunk rolls up from the shoulders and then rises until it is almost upright; on the way back the lower back touches first."""
-    s=S(); s.low=mix(-.022,.062,min(1,max(0,t-.5)*4)); s.torso(A(0,0,mix(W(.084,.108),W(.057,.080),t)),lie(float(_sp(t))),lie(float(_sc(t)))); s.head(float(curve([0,.3,1],[.02,-.12,-.04])(t))); temples(s,.40)
+    s=S(); s.low=mix(-.022,.062,min(1,max(0,t-.5)*4)); s.torso(A(0,0,mix(W(.084,.108),W(.057,.080),t)),lie(float(_sp(t))),lie(float(_sc(t)))); s.head(float(curve([0,.3,1],[.02,-.12,-.04])(t)),back=(0. if inked(s) else .021)*max(0,1-t/.3)**2); temples(s,.40)
     for m in(-1,1): s.leg(m,A(m*.12,.42,.09),unit(A(m*.08,1,0)),A(m*.10,.1,1))
     mat(s,-1.0,.62,.42); s.folds(crunch=.2+.8*t); return s,None
 
@@ -62,7 +62,7 @@ def situp(t):
 def legraisefloor(t):
     """Legs together, knees almost straight: from just above the floor until they are nearly upright. The lower back stays on the floor."""
     s=S(); a=mix(4,10,t); Rp=lie(-a); ch=A(0,0,W(.108,.099)); piv=ch+lie(0)@A(0,0,.16); hip=piv-Rp@A(0,0,.16)-Z*W(mix(.022,.036,t),.010*t); s.torso(hip,Rp,lie(W(mix(4.5,8,t),1.8*t))); th=np.radians(mix(80.5,6,t)); ph=th+np.radians(mix(9,12,t)); u=A(0,np.sin(th),np.cos(th)); f=A(0,np.sin(ph),np.cos(ph)); fr=A(0,-np.cos(ph),np.sin(ph))
-    for m in(-1,1): k=hip+Rp@A(m*.070,0,0)+u*.43; s.leg(m,k+f*.43,unit(fr*.75+f*.6),None,up=unit(-f*.75+fr*.6),kn=k); q=s.sho(m); s.arm(m,A(m*.33,q[1]+.555,W(.034,.026)),A(m*1,-.1,.2),-Z,flat=unit(A(m*.05,1,0)))
+    for m in(-1,1): k=hip+Rp@A(m*.070,0,0)+u*.43; s.leg(m,k+f*.43,unit(fr*.75+f*.6),None,up=unit(-f*.75+fr*.6),kn=k); q=s.sho(m); s.arm(m,A(m*.33,q[1]+.555,W(.034,.026)+.010*inked(s)),A(m*1,-.1,.2),-Z,flat=unit(A(m*(.7 if inked(s) else .05),1,0)))
     mat(s,-1.0,1.02,.42); s.head(.0,back=W(mix(.041,.061,t),.030)); s.folds(crunch=.5*t); return s,None
 
 @add('wallsit','wall-sit','Sedia al muro (wall sit)',M([QUAD],[GL,'adductors']),(62,6,(0,.1,.75),1.8),(84,8,(0,.1,.75),1.8),down=1.8,up=1.8,low=.2,high=.2)
@@ -109,10 +109,10 @@ def kickfloor(t):
     b=np.radians(mix(-1,80,t)); u=A(0,-np.sin(b),-np.cos(b)); c=b+np.radians(mix(91,84,t)); f=A(0,-np.sin(c),-np.cos(c)); k=hip+R@A(.088,0,0)+u*.43; toe=slerp(A(0,-.927,-.375),A(0,-1,.05),t); s.leg(1,k+f*.43,toe,None,up=slerp(A(0,.375,-.927),A(0,-.05,-1),t),kn=k)
     mat(s,-.66,.72,.42); s.head(.20); s.folds(); return s,None
 
-@add('bwcalf','bodyweight-calf-raise','Calf raise in piedi a corpo libero',M(['gastrocnemius','soleus'],['peroneus']),(66,8,(0,.1,1.),2.2),(130,8,(0,.1,1.),2.2),down=1.1,low=.5,up=1.7,high=.45)
+@add('bwcalf','bodyweight-calf-raise','Calf raise in piedi a corpo libero',M(['gastrocnemius','soleus'],['peroneus']),(66,8,(0,.1,1.),2.2),(118,14,(0,.1,1.),2.2),down=1.1,low=.5,up=1.7,high=.45)
 def bwcalf(t):
     """The balls of the feet on a step, hands on a rail for balance: heels below the step, then as high as they go."""
-    s=S(); s.floor=Z; p=np.radians(mix(-13,38,t)); toe=A(0,np.cos(p),-np.sin(p)); up=A(0,np.sin(p),np.cos(p)); hs=.13; ball=A(0,.0,hs+.002+.009*max(0,np.sin(p))); an=ball-toe*.13+up*.09; hy=mix(-.045,-.015,t); hz=an[2]+np.sqrt(.856**2-(hy-an[1])**2); s.torso(A(0,hy,hz),upright(2))
+    s=S(); s.floor=Z; p=np.radians(mix(-13,38,t)); toe=A(0,np.cos(p),-np.sin(p)); up=A(0,np.sin(p),np.cos(p)); hs=.13; ball=A(0,.0,hs+.002+W(.009,.003)*max(0,np.sin(p))); an=ball-toe*.13+up*.09; hy=mix(-.045,-.015,t); hz=an[2]+np.sqrt(.856**2-(hy-an[1])**2); s.torso(A(0,hy,hz),upright(2))
     for m in(-1,1): s.leg(m,an+X*m*.095,toe,Y,up=up); s.arm(m,A(m*.235,.42,1.20),A(m*.45,-.3,-1),-Z,bar=X)
     s.box(60,A(0,.125,hs/2),np.eye(3),A(.34,.17,hs/2),.006); s.cyl(61,A(-.42,.42,1.20),A(.42,.42,1.20),.0165); [(s.tube(62+i,A(m*.40,.42,.03),A(m*.40,.42,1.185),.022),s.tube(64+i,A(m*.40,.18,.025),A(m*.40,.66,.025),.025,Z)) for i,m in enumerate((-1,1))]; s.head(); s.folds(); return s,None
 
