@@ -1,0 +1,29 @@
+name: Problem with an animation
+description: Something in an animation is wrong or unclear / Un'animazione è sbagliata o poco chiara
+title: "Problem: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: You can write in English or Italian. *Puoi scrivere in inglese o in italiano.*
+  - type: input
+    id: exercise
+    attributes:
+      label: Exercise / Esercizio
+      placeholder: Hip thrust
+    validations:
+      required: true
+  - type: dropdown
+    id: version
+    attributes:
+      label: Which version / Quale versione
+      options: [Man in 3D / Uomo in 3D, Woman in 3D / Donna in 3D, Drawn / Disegnata, More than one / Più di una, I do not know / Non so]
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong / Che cosa non va
+      description: For example the technique, the equipment, a muscle in the wrong colour, or a part of the body that moves in a strange way. Say at which point of the movement, and whether you see it from the front or from the back.
+    validations:
+      required: true

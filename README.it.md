@@ -12,7 +12,7 @@ manubri, lat machine con puleggia bassa, jammer arms, landmine, stazione per dip
 roulant. Ci sono anche le macchine delle palestre: leg press, chest e shoulder press, rematori, leg
 extension e leg curl, abductor e adductor, pec deck, hack squat, calf, cyclette, ellittica e scala a gradini. È nato per [liftTracker](https://github.com/PolentaLabs/liftTracker), un diario di
 allenamento da installare sul proprio server, e funziona in qualsiasi altro progetto. Se ti
-serve un altro esercizio o un'altra macchina, apri una issue.
+serve un altro esercizio o un'altra macchina, [chiedilo qui](https://github.com/PolentaLabs/exercise-animations/issues/new/choose).
 
 - `animations/`: stile disegnato, WebP animati da 560 px con sfondo trasparente, pensati per
   un fondo chiaro. In `animations/3d/` gli stessi file in 3D,
