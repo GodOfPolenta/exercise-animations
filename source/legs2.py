@@ -15,7 +15,7 @@ def clasped(s,y=.30,z=.33):
     for m in(-1,1): s.arm(m,q+R@A(m*.026,y,z),R@A(m*.9,-.2,-1),R@A(-m*1,0,0),flat=R@unit(A(-m*.06,.75,.60)))
 def loop(s,side,at=.80,g=122):
     """A short band round both thighs, just above the knees. side: from the left knee to the right one."""
-    C=[]; ax=[]; r=lambda a:inked(s)*np.interp(np.degrees(a),[-90,0,60,90],[.024,.020,.006,0])+.008+np.interp(np.degrees(a),[-90,-67.5,-45,-22.5,0,22.5,45,67.5,90],[.050,.046,.046,.050,.055,.062,.074,.083,.092] if inked(s) else W([.092,.083,.074,.062,.055,.050,.046,.046,.050],[.068,.062,.059,.058,.059,.060,.062,.064,.068]))
+    C=[]; ax=[]; r=lambda a:inked(s)*np.interp(np.degrees(a),[-90,0,60,90],[.024,.020,.006,0])+.008+.003*inked(s)+np.interp(np.degrees(a),[-90,-67.5,-45,-22.5,0,22.5,45,67.5,90],[.050,.046,.046,.050,.055,.062,.074,.083,.092] if inked(s) else W([.093,.089,.077,.063,.054,.051,.047,.047,.054],[.086,.073,.060,.056,.057,.057,.058,.060,.064]))
     for i in(0,1): h,k=s.fr[f'leg{i}'][:2]; C.append(mix(h,k,at)); ax.append(unit(k-h))
     dn=unit(ax[0]+ax[1]); X_=unit(side-dn*(side@dn)); fw=unit(np.cross(dn,X_)); ring=[C[0]+r(a)*(-X_*np.cos(a)+fw*np.sin(a)) for a in np.linspace(-np.pi/2,np.pi/2,9)]+[C[1]+r(a)*(X_*np.cos(a)+fw*np.sin(a)) for a in np.linspace(np.pi/2,-np.pi/2,9)]
     for j in range(4): elastic(s,g,[p+dn*(j-1.5)*.008 for p in ring+ring[:1]],1.,.0066)
@@ -85,7 +85,7 @@ def clam(t):
     s=S(); a=np.radians(8); zc=A(np.cos(a),0,np.sin(a)); xr=A(np.sin(a),0,-np.cos(a)); R=np.stack([xr,Y,zc],1); o=A(0,0,W(.184,.186)); s.torso(o,R); hr,hl=(o+R@A(m*.088,0,0) for m in(1,-1)); f=np.radians(48); th=A(-np.cos(f),np.sin(f),0); sn=A(-np.sin(f)*.98,-np.cos(f),0)
     kr=hr+unit(th-Z*.055)*.43; ar=kr+unit(sn-Z*.01)*.43; s.leg(1,ar,unit(th-X*.55),None,up=-unit(sn),kn=kr)
     al=ar+Z*W(.088,.080)+Y*.012; ax=unit(al-hl); L=np.linalg.norm(al-hl); m_=(hl+al)/2; r=np.sqrt(.43**2-L*L/4); u=unit(th-ax*(th@ax)); v=np.cross(u,ax); v=v if v[2]>0 else -v; q=np.radians(mix(-9,44,t)); kl=m_+r*(u*np.cos(q)+v*np.sin(q)); sl=unit(al-kl); toe=unit(u*np.cos(q)+v*np.sin(q)-X*.45); toe=unit(toe-sl*(toe@sl)); s.leg(-1,al,toe,None,up=-sl,kn=kl)
-    loop(s,kr-kl); sr,sl_=s.sho(1),s.sho(-1); e=sr+unit(A(.55,.80,-.03))*UPPER; s.arm(1,e+unit(A(.97,.08,.02))*FORE,None,-Z,flat=unit(A(1,.0,0)),el=e); h=A(sl_[0]-.10,.330,.026); s.arm(-1,h,unit(A(.30,.5,.9)),-Z,flat=unit(A(.35,.94,0)))
+    loop(s,kr-kl); sr,sl_=s.sho(1),s.sho(-1); e=sr+unit(A(.55,.80,W(-.04,-.135)))*UPPER; s.arm(1,e+unit(A(.97,.08,W(-.035,-.040)))*FORE,None,-Z,flat=unit(A(1,.0,0)),el=e); h=A(sl_[0]-.10,.330,.026); s.arm(-1,h,unit(A(.30,.5,.9)),-Z,flat=unit(A(.35,.94,0)))
     s.box(41,A(sr[0]+.285,.02,.100),np.eye(3),A(.10,.15,.100),.03); s.box(40,A(.04,.12,.0),np.eye(3),A(1.06,.46,.008),.004); s.head(.05); s.folds(); return s,None
 
 @add('monster','monster-walk','Monster walk con elastico',M(['gluteus-medius'],[GL,'tensor-fasciae',QUAD]),(34,8,(0,.12,.8),2.1),(146,10,(0,.12,.8),2.1),cyclic=True,timeline=[[0,0],[4.4,1]])

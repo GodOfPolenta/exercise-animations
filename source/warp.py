@@ -6,7 +6,7 @@ from scipy.ndimage import gaussian_filter1d as gf
 b=Body(); U=np.unique(b.F)[::4]
 for n in sys.argv[1:]:
     WARP.pop(n,None)
-    if getattr(moves,n).cyclic or n=='curl21': continue   # curl 21: the forearm must be level exactly half way
+    if getattr(moves,n).cyclic or n in('curl21','quadstand'): continue   # curl 21: the forearm must be level exactly half way; standing quad stretch: hand and foot meet, already even
     T=np.unique(np.r_[np.linspace(0,1,41),.1*np.linspace(0,1,13)**2,1-.1*np.linspace(0,1,13)**2]); T=T[np.r_[True,np.diff(T)>4e-4]]; T[-1]=1.; P=[]
     for t in T: P.append(b.pose(scene_at(n,t))[U])
     v=np.linalg.norm(np.diff(np.array(P),axis=0),axis=2); d=.85*np.quantile(v,.99,axis=1)+.15*np.sqrt((v**2).mean(1))*2.5

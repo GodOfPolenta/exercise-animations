@@ -35,9 +35,9 @@ _u=lambda t,a,b:(lambda q:q*q*(3-2*q))(np.clip((t-a)/(b-a),0,1))
 def quadstand(t):
     """One hand on the wall: the heel comes up behind, the hand of the same side takes the foot and brings the heel to the buttock, the knee stays beside the other one."""
     s=S(); hip=A(-.030*_u(t,0,.3),-.030,.940); s.torso(hip,upright(mix(1,-1,t)),rz(-12*_u(t,.2,.7))@upright(mix(2,0,t))); s.leg(-1,A(-.085,-.055,.09),unit(A(-.08,1,0)),Y); o,R=s.fr['pelvis']; h=o+R@A(.088,0,0)
-    a=mix(4,3,_u(t,0,.6))-12*_u(t,.66,1); q=mix(14,152,_u(t,0,.74)); r=np.radians(a-q); f=A(0,np.sin(r),-np.cos(r)); g=A(0,np.cos(r),np.sin(r)); c=np.radians(mix(-10,58,_u(t,.02,.6)))
+    a=mix(4,3,_u(t,0,.6))-12*_u(t,.40,1); q=mix(14,152,_u(t,0,.92)); r=np.radians(a-q); f=A(0,np.sin(r),-np.cos(r)); g=A(0,np.cos(r),np.sin(r)); c=np.radians(mix(-10,58,_u(t,.22,.88)))
     k=h+A(0,np.sin(np.radians(a)),-np.cos(np.radians(a)))*.43; an=k+f*.43; toe=g*np.cos(c)+f*np.sin(c); up=g*np.sin(c)-f*np.cos(c); s.deck=-.12*_u(t,.0,.16); s.leg(1,an,toe,None,up=up,kn=k); s.deck=0.
-    w=_u(t,.18,.74); p=an+toe*W(.080,.090)+up*W(.050,.046); q0=s.sho(1)+A(.085,.03,-.595); mid=s.sho(1)+unit(A(.10,-.40,-.95))*.56; hd=(1-w)**2*q0+2*w*(1-w)*mid+w*w*p; v=hd-s.sho(1); hd=s.sho(1)+v*min(1,W(.580,.545)/np.linalg.norm(v)); s.arm(1,hd,A(.35,-1,.2),unit(slerp(-X,unit(-up-X*.2),w)),flat=unit(slerp(-Z,unit(-X*.8+toe*.5),w)))
+    w=_u(t,.14,.92); p=an+toe*W(.080,.090)+up*W(.050,.046); q0=s.sho(1)+A(.085,.03,-.595); mid=s.sho(1)+unit(A(.10,-.40,-.95))*.56; hd=(1-w)**2*q0+2*w*(1-w)*mid+w*w*p; v=hd-s.sho(1); hd=s.sho(1)+v*(lambda x,L:-.010*np.logaddexp(-x/.010,-L/.010)/x)(np.linalg.norm(v),W(.590,.553)); s.arm(1,hd,A(.35,-1,.2),unit(slerp(-X,unit(-up-X*.2),w)),flat=unit(slerp(-Z,unit(-X*.8+toe*.5),w)))
     y=.47; s.arm(-1,A(-.215,y-.026,1.30),A(-.4,-.1,-1),Y,flat=unit(A(-.08,0,1))); wall(s,y); s.head(); s.folds(); return s,None
 
 @add('hipflexor','kneeling-hip-flexor-stretch','Allungamento dei flessori dell\'anca in ginocchio',right('rectus-femoris',helpers=('tensor-fasciae',)),(60,7,(0,.10,.62),1.75),(122,9,(0,.10,.62),1.75),**SLOW)
@@ -48,10 +48,10 @@ def hipflexor(t):
 @add('figurefour','figure-four-stretch','Allungamento del gluteo da sdraiato (figura 4)',right(GL,helpers=('gluteus-medius',)),(58,12,(0,-.10,.40),1.9),(18,24,(0,-.10,.40),1.9),**SLOW)
 def figurefour(t):
     """On the back, right ankle on the left thigh just below the knee: both hands behind the left thigh bring it towards the chest."""
-    s=S(); hip=A(0,0,.108); s.torso(hip,lying(),lie(5)); b=mix(W(110,117),W(126,128),t); k,u,f,g=bent(s,-1,hip-X*.088,b,mix(91,97,t)); n=yz(b+90)
+    s=S(); hip=A(0,0,.097); s.torso(hip,lying(),lie(4)); b=mix(W(110,117),W(126,128),t); k,u,f,g=bent(s,-1,hip-X*.088,b,mix(91,97,t)); n=yz(b+90)
     an=k-u*.055+n*W(.112,.108)-X*.050; e=unit(an-(hip+X*.088)); s.leg(1,an,unit(u*.9+n*.35-X*.1),A(1,.05,.12),up=unit(X+n*.2))
     p=hip-X*.088+u*.205-n*W(.105,.100)
-    for m in(-1,1): s.arm(m,p+X*(m*.045+.02)-n*(.012 if m>0 else 0),A(m*1,.1,-.7),n,flat=unit(-X*m+u*.15))
+    for m in(-1,1): s.arm(m,p+X*(m*.045+.02)-n*(.012 if m>0 else 0),A(m*1,.1,.6) if m>0 else A(m*1,.1,-.7),n,flat=unit(-X*m+u*.15))
     mat(s,-1.0,.50,.42); s.head(.05,back=W(.030,.022)); s.folds(crunch=.3); return s,None
 
 @add('kneechest','single-knee-to-chest','Ginocchio al petto da sdraiato',{**right(GL,helpers=HAM),'erector-spinae':.5},(60,10,(0,.0,.32),2.1),(120,18,(0,.0,.32),2.1),**SLOW)
@@ -92,7 +92,7 @@ def cat(t):
 def childpose(t):
     """From hands and knees the hips go back to the heels, the chest sinks between the thighs, the arms stay stretched in front."""
     s=S(); a=np.radians(mix(2,66,t)); k=A(0,0,.045); hip=k+A(0,-np.sin(a),np.cos(a))*.4285; s.torso(hip,prone(mix(13,4,t)),prone(mix(14,-9,t)))
-    for m in(-1,1): s.leg(m,A(m*mix(.115,.075,t),-.4285,mix(.050,.060,t)),unit(A(-m*.15,-.927,-.33)),A(0,.6,-1),up=A(0,.375,-.927),kn=A(m*.165,0,.045)); s.arm(m,A(m*.195,mix(W(.590,.535),W(.668,.640),t),.026),A(m*.5,-1,.3),-Z,flat=Y)
+    for m in(-1,1): s.leg(m,A(m*mix(.115,.075,t),-.4285,mix(.050,.060,t)),unit(A(-m*.15,-.927,-.33)),A(0,.6,-1),up=A(0,.375,-.927),kn=A(m*.165,0,.045)); s.arm(m,A(m*.195,mix(W(.590,.535),W(.668,.655),t),.026),A(m*.5,-1,.3),-Z,flat=Y)
     mat(s,-.66,.86,.42); s.head(mix(.12,.02,t)); s.folds(crunch=.6*t); return s,None
 
 @add('kneeacross','lying-knee-across-body','Torsione da sdraiato con ginocchio incrociato',{**right(GL,helpers=('gluteus-medius',)),'erector-spinae':.5,'obliques':.5},(22,24,(0,-.05,.30),2.1),(126,24,(0,-.05,.30),2.1),**SLOW)
@@ -100,25 +100,25 @@ def kneeacross(t):
     """On the back: the opposite hand guides the bent right knee across the body towards the floor, both shoulders stay down, the right arm is stretched to the side."""
     s=S(); w=np.radians(mix(8,72,t)); T=np.array([[np.cos(w),0,np.sin(w)],[0,1,0],[-np.sin(w),0,np.cos(w)]]); T=T.T if (T@Z)[0]>0 else T; R=T@lying(); hip=A(-.02*t,0,mix(.108,.150,t)); c=lie(3*t); s.torso(hip,R,c); flat_=hip+R@A(-.088,0,0)
     h=hip+R@A(.088,0,0); u=T@yz(mix(112,92,t)); f=T@yz(mix(8,-3,t)); k=h+u*.43; g=T@yz(mix(98,87,t)); s.leg(1,k+f*.43,unit(g+f*.3),None,up=unit(-f+g*.3),kn=k); s.leg(-1,A(-.10,.850,.055),unit(A(-.22-.5*t,.22,1)),unit(A(-.1-.4*t,0,1)),up=unit(A(0,-1,.22)))
-    p=k-u*.070+T@X*.075; s.arm(-1,p,A(-1,-.3,.3),-(T@X),flat=unit(f*.6+u*.5)); q=s.sho(1); s.arm(1,q+unit(A(1,.12,-.10))*.600,A(.2,1,-.4),Z,flat=unit(A(1,.10,-.03))); mat(s,-1.0,1.02,.60); s.head(.0,back=W(.041,.030)); s.folds(crunch=.2); return s,None
+    p=k-u*.050+T@X*.030+(T@Z)*.05; s.arm(-1,p,A(-1,.5,1),-(T@X),flat=unit(f*.6+u*.5)); q=s.sho(1); s.arm(1,q+unit(A(1,.12,-.10))*.600,A(.2,1,-.4),Z,flat=unit(A(1,.10,-.03))); mat(s,-1.0,1.02,.60); s.head(.0,back=W(.041,.030)); s.folds(crunch=.2); return s,None
 
 @add('crossshoulder','cross-body-shoulder-stretch','Allungamento della spalla con braccio incrociato',right('deltoid-post',helpers=('infraspinatus','teres-major')),(28,6,(0,.05,1.25),1.35),(140,10,(0,.05,1.25),1.35),**SLOW)
 def crossshoulder(t):
     """The right arm lies across the chest, almost straight; the left forearm behind it brings it closer. The shoulder stays low, the trunk does not turn."""
-    s=S(); stand(s,.10,8,.0,1); sh=s.sho(1); a=np.radians(mix(16,66,t)); d=unit(A(-np.sin(a),np.cos(a),-.06)); kk=W(.965,.945); el=sh+d*UPPER*kk; f=unit(d+A(0,W(.24,.36),.03)); s.arm(1,el+f*FORE*kk,None,unit(np.cross(Z,d)),flat=f,el=el)
-    c=el+f*.03+unit(np.cross(d,Z))*-.0; n=unit(np.cross(Z,d)); n=n if n[1]<0 else -n; p=el-d*.02-n*W(.050,.044); w=s.sho(-1); e=ik(w,p+Z*.05-A(0,0,.10),UPPER,FORE,A(-.7,.4,-.8)); s.arm(-1,p+Z*.035,A(-.7,.5,-1),n,flat=unit(X*.9+Z*.45)); s.head(); s.folds(); return s,None
+    s=S(); stand(s,.10,8,.0,1); sh=s.sho(1); a=np.radians(mix(8,43,t)); d=unit(A(-np.sin(a),np.cos(a),.14)); kk=W(.965,.945); el=sh+d*UPPER*kk; f=unit(d+A(0,W(.24,.36),.03)); s.arm(1,el+f*FORE*kk,None,unit(np.cross(Z,d)),flat=f,el=el)
+    c=el+f*.03+unit(np.cross(d,Z))*-.0; n=unit(np.cross(Z,d)); n=n if n[1]<0 else -n; p=el-d*0-n*W(.066,.056); w=s.sho(-1); e=ik(w,p+Z*.05-A(0,0,.10),UPPER,FORE,A(-.7,.4,-.8)); s.arm(-1,p+Z*.035,A(-.7,.5,-1),n,flat=unit(X*.9+Z*.45)); s.head(); s.folds(); return s,None
 
 @add('ohtriceps','overhead-triceps-stretch','Allungamento dei tricipiti sopra la testa',right('triceps',helpers=('latissimus','teres-major')),(30,6,(0,.0,1.40),1.45),(146,8,(0,.0,1.40),1.45),**SLOW)
 def ohtriceps(t):
     """The right elbow points to the ceiling, the hand hangs behind the neck; the left hand on the elbow brings it a little further behind the head."""
-    s=S(); stand(s,.10,8,.0,0); sh=s.sho(1); a=np.radians(mix(28,6,t)); b=np.radians(mix(16,-6,t)); d=unit(A(np.sin(a),np.sin(b),np.cos(a))); el=sh+d*UPPER; f=unit(A(mix(-.42,-.34,t),mix(-.46,-.30,t),-.80)); s.arm(1,el+f*FORE,None,unit(A(0,1,-.4)),flat=unit(f+A(-.15,0,-.1)),el=el)
-    n=unit(A(.55,-.25,.80)); p=el+n*.034-A(.012,0,0); s.arm(-1,p,A(-1,.15,.2),-n,flat=unit(A(.80,-.15,-.58))); s.head(-.10); s.folds(); return s,None
+    s=S(); stand(s,.10,8,.0,0); sh=s.sho(1); a=np.radians(mix(26,18,t)); b=np.radians(mix(14,4,t)); d=unit(A(np.sin(a),np.sin(b),np.cos(a))); el=sh+d*UPPER; fx=np.radians(mix(58,38,t)); b_=A(-.42,-.90,0); b_=unit(b_-d*(b_@d)); f=-d*np.cos(fx)+b_*np.sin(fx); s.arm(1,el+f*FORE,None,unit(A(0,1,-.4)),flat=unit(f+A(-.15,0,-.1)),el=el)
+    n=unit(A(.45,-.70,.60)); p=el+n*.034-A(.012,0,0); s.arm(-1,p,A(-1,-.5,.5),-n,flat=unit(A(.80,-.15,-.58))); s.head(-.30); s.folds(); return s,None
 
 @add('doorchest','doorway-chest-stretch','Allungamento dei pettorali allo stipite della porta',M(['pectoralis'],['deltoid-ant','biceps']),(-40,7,(0,.05,1.0),2.2),(-138,8,(0,.05,1.0),2.2),**SLOW)
 def doorchest(t):
     """Forearms on the two sides of a door, elbows at the height of the shoulders: the body goes forward through it until the chest pulls, without arching the back."""
     s=S(); hy=mix(-.06,.095,t); lean=mix(1,5,t); an=A(.10,-.335,.09); hz=an[2]+np.sqrt(.853**2-(hy-an[1])**2); s.torso(A(0,hy,hz),upright(lean)); s.leg(1,an,Y,Y,up=Z); s.leg(-1,A(-.10,.222,.09),Y,A(-.05,1,.1)); x=.470; yw=.045; zz=1.37
-    for i,m in enumerate((-1,1)): sh=s.sho(m); v=A(m*x,yw-.035,zz)-sh; el=sh+unit(v)*UPPER; h=el+unit(A(0,.02,1))*FORE; s.arm(m,h,None,Y,flat=unit(A(-m*.02,.0,1)),el=el); s.box(60+i,A(m*(x+.045),yw+.055,1.0),np.eye(3),A(.085,.055,1.0),.004)
+    for i,m in enumerate((-1,1)): sh=s.sho(m); dy,dz=yw-W(.066,.040)-sh[1],zz-sh[2]; el=sh+A(m*np.sqrt(UPPER**2-dy*dy-dz*dz),dy,dz); h=el+unit(A(0,.02,1))*FORE; s.arm(m,h,None,Y,flat=unit(A(-m*.02,.0,1)),el=el); s.box(60+i,A(m*(x+.045),yw+.055,1.0),np.eye(3),A(.085,.055,1.0),.004)
     s.box(62,A(0,yw+.055,2.04),np.eye(3),A(x+.130,.055,.04),.004); s.head(); s.folds(); return s,None
 
 @add('sideneck','side-neck-stretch','Allungamento laterale del collo',right('trapezius'),(14,6,(0,.0,1.30),1.25),(166,8,(0,.0,1.30),1.25),**SLOW)
