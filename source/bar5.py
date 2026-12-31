@@ -53,7 +53,7 @@ def pushpress(t):
     for m in(-1,1): s.arm(m,bar+X*m*.280,A(m*mix(.16,.42,u),mix(.55,.42,u),-1+.5*u),Y)
     b=float(moves.ohp_back(u)); s.head(.02+2.2*b,back=b); s.folds(crunch=-d); return s,None
 
-@add('boxsquat','box-squat','Squat al box con bilanciere',M([QUAD,GL],['adductors',HAM,ES]),(-46,9,(0,-.08,.86),2.1),(-130,10,(0,-.08,.86),2.1),down=2.0,low=.6,up=1.3,high=.4)
+@add('boxsquat','box-squat','Box squat',M([QUAD,GL],['adductors',HAM,ES]),(-46,9,(0,-.08,.86),2.1),(-130,10,(0,-.08,.86),2.1),down=2.0,low=.6,up=1.3,high=.4)
 def boxsquat(t):
     """The hips go far back and sit down on the box without falling on it; the shins stay almost upright, the back stays firm, then he stands up."""
     s=S(); hz=mix(.932,.512,t); hy=mix(.030,-.325,t**.92); Lb,off=.475,W(-.105,-.102); lean=brentq(lambda a:hy+Lb*np.sin(a)+off*np.cos(a)-mix(-.01,.0,t),-.3,1.4); R=rotx(-lean); hip=A(0,hy,hz); s.torso(hip,R); feet(s,.215,24); bar=hip+R@A(0,off,Lb); s.barbell(bar)
@@ -61,7 +61,7 @@ def boxsquat(t):
     bt=.395; yb=-.415; s.box(42,A(0,yb,bt-.02),np.eye(3),A(.25,.17,.020),.006); s.box(41,A(0,yb,(bt-.04)/2),np.eye(3),A(.225,.145,(bt-.04)/2),.004)
     s.head(lean*.55); s.folds(crunch=t); return s,None
 
-@add('revrow','reverse-grip-barbell-row','Rematore con bilanciere a presa inversa',M(['latissimus','trapezius'],['biceps','brachialis','deltoid-post','teres-major',ES]),(-52,8,(0,0,.8),2.1),(-132,16,(0,0,.8),2.1),down=1.1,up=1.8,low=.35,high=.35)
+@add('revrow','reverse-grip-barbell-row','Rematore con bilanciere a presa supina',M(['latissimus','trapezius'],['biceps','brachialis','deltoid-post','teres-major',ES]),(-52,8,(0,0,.8),2.1),(-132,16,(0,0,.8),2.1),down=1.1,up=1.8,low=.35,high=.35)
 def revrow(t):
     """Palms forward, hands at shoulder width: the trunk stays still and the elbows pass close to the body, the bar comes to the navel."""
     s=S(); a=50; R=upright(a); hip=A(0,-.305,.09+np.sqrt(.800**2-.25**2)); s.torso(hip,R); g=.225; sh=s.sho(1); feet(s,.120,11,.25)
