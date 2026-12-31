@@ -31,6 +31,17 @@ These are decisions, not suggestions. A reviewer does not question them, a new e
 | Reach | No `short by` in the warnings of the scene: the hand must get where the gear is | the scene's `warn` |
 | Window | No `CUT` from `fit.py`: run it a second time and it must be silent | `fit.py` |
 
+### Stretches
+
+A stretch is a position that is held, not a repetition, so `source/stretch.py` has rules of its own:
+
+- **Tempo:** slowly in (2 to 3 s), the stretch held for about 2 s, slowly out (2 to 2.5 s), a short rest. The two seconds
+  only show that it is held: how long to hold it for is in the texts (15 to 30 s for most people). No bouncing.
+- **`t = 0`** is the position before the stretch, already in place; **`t = 1`** the stretch, at a range most people reach.
+- **Colours:** red is the muscle that is stretched most, light orange what is stretched with it. No colour for muscles
+  that work. A muscle that cannot be seen (the hip flexors in depth) is named in the texts, not painted on a neighbour.
+- Joints that must not give way stay still: lower back, neck, the knee of the standing leg.
+
 ## Checks by eye, close up
 
 A picture of the whole figure hides mistakes. Before any review, look at `review.py close` for:
