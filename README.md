@@ -2,7 +2,7 @@
 
 *[Italiano](README.it.md)*
 
-Looping animations of 187 gym exercises, front and back, with the working muscles in
+Looping animations of 226 gym exercises, front and back, with the working muscles in
 colour. Two styles share the same movements: a figure rendered in 3D, man or woman, and a drawing in
 the manner of an anatomy book. The scripts that make them are here too, so you can change
 an exercise or draw your own equipment.
