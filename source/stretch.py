@@ -95,7 +95,7 @@ def prone(a): a=np.radians(a); z=A(0,np.cos(a),np.sin(a)); return np.stack([X,np
 @add('cat','cat-stretch','Posizione del gatto',M([ES],['trapezius','latissimus']),(68,8,(0,.12,.40),1.6),(142,16,(0,.12,.40),1.6),**SLOW)
 def cat(t):
     """On hands and knees: the pelvis tucks under, the back goes up into an arch and the head hangs."""
-    s=S(); e=0 if hasattr(s,'hand_') else 1; hip=A(0,mix(-.005,.055,t),mix(.475,W(.480,.489),t)+.018*e); s.torso(hip,prone(mix(13,62,t)),prone(mix(14,-8,t)+5*e))   # the drawn figure has no shoulder blades that reach: a little higher
+    s=S(); e=0 if hasattr(s,'hand_') else 1; hip=A(0,mix(-.005,.055,t),mix(.475,W(.480,.489),t)); s.torso(hip,prone(mix(13,62,t)),prone(mix(14,-8,t)+8*e))   # the drawn figure has no shoulder blades that reach: a little higher
     for m in(-1,1): kneel(s,m,A(m*.092,.003,.043),.006); s.arm(m,A(m*.190,.490,.026),A(m*.35,-1,0),-Z,flat=Y)
     mat(s,-.66,.78,.42); s.head(mix(.12,-.68,t)); s.folds(crunch=t); return s,None
 
