@@ -9,11 +9,11 @@ def feet(s,x,out,knee=None):
     o=HD(out); toe=A(np.sin(o),np.cos(o),0)
     for m in(-1,1): d=A(m*toe[0],toe[1],0); s.leg(m,A(m*x,-.055,.09),d,d+Z*.02 if knee is None else unit(A(m*knee,1,0)))
 
-_sb=PchipInterpolator([0,.25,.5,.75,1],[.150,.128,.098,.080,.075])
+_sb=PchipInterpolator([0,.25,.5,.75,1],[.150,.115,.075,.048,.038])
 @add('sldl','stiff-leg-deadlift','Stacco a gambe tese con bilanciere',M([HAM,GL],[ES,'adductors',FA]),(-56,8,(0,-.06,.82),2.15),(-126,10,(0,-.06,.82),2.15),down=2.0,low=.3,up=1.4,high=.4)
 def sldl(t):
     """The knees stay almost straight and still; the flat back folds at the hips until the bar is half way down the shins, then comes up."""
-    s=S(); lean=mix(3,80,t); hy=mix(-.005,-.275,t); hz=.09+np.sqrt(mix(.853,.838,t)**2-(hy+.055)**2); s.torso(A(0,hy,hz),upright(lean)); feet(s,.105,8,.16)
+    s=S(); lean=mix(3,80,t); hy=mix(-.005,-.275,t); hz=.09+np.sqrt(mix(.853,.846,t)**2-(hy+.055)**2); s.torso(A(0,hy,hz),upright(lean)); feet(s,.105,8,.16)
     sh=s.sho(1); g=.27; by=float(_sb(t)); bar=A(0,by,sh[2]-np.sqrt(ARM_**2-(g-.193)**2-(sh[1]-by)**2)); s.barbell(bar)
     for m in(-1,1): s.arm(m,bar+X*m*g,A(m*.4,-1,0),-Y)
     s.head(HD(lean)*.28); s.folds(); return s,None
@@ -28,7 +28,7 @@ _tl=PchipInterpolator([0,.25,.5,.75,1],[46,45,36,18,0]); _tz=PchipInterpolator([
 @add('trapbar','trap-bar-deadlift','Stacco con trap bar',M([GL,*QUAD],[HAM,ES,'adductors','trapezius',FA]),(-48,9,(0,0,.86),2.2),(-130,12,(0,0,.86),2.2),**UPW)
 def trapbar(t):
     """Standing inside the bar, hands at the sides: legs and hips push together, the back keeps its angle until the bar passes the knees."""
-    s=S(); lean=float(_tl(t)); R=upright(lean); c=R@A(0,0,.462); g=.300; r=np.sqrt(ARM_**2-(g-.193)**2); hy=mix(-.005,.018,t)-c[1]
+    s=S(); lean=float(_tl(t)); R=upright(lean); c=R@A(0,0,.462); g=.300; r=np.sqrt(ARM_**2-(g-.193)**2); hy=mix(.025,.018,t)-c[1]
     zt=.09+np.sqrt(.853**2-.073**2)+.462-r; bz=.225+(zt-.225)*float(_tz(t))/.385   # the bar goes from the floor to where straight arms hold it
     hip=A(0,hy,bz+r-c[2]); s.torso(hip,R); feet(s,.115,10,.28); bar=A(0,s.sho(1)[1],bz); hexbar(s,bar,g)
     for m in(-1,1): s.arm(m,bar+X*m*g,A(m*.2,-1,0),-X*m,bar=Y)
@@ -58,13 +58,13 @@ def boxsquat(t):
     """The hips go far back and sit down on the box without falling on it; the shins stay almost upright, the back stays firm, then he stands up."""
     s=S(); hz=mix(.919,.512,t); hy=mix(.030,-.325,t**.92); Lb,off=.475,W(-.105,-.102); lean=brentq(lambda a:hy+Lb*np.sin(a)+off*np.cos(a)-mix(-.01,.0,t),-.3,1.4); R=rotx(-lean); hip=A(0,hy,hz); s.torso(hip,R); feet(s,.215,24); bar=hip+R@A(0,off,Lb); s.barbell(bar)
     for m in(-1,1): s.arm(m,bar+A(m*.42,0,0),A(m*.25,-.30,-1),R[:,1])
-    bt=.395; yb=-.415; s.box(42,A(0,yb,bt-.02),np.eye(3),A(.25,.17,.020),.006); s.box(41,A(0,yb,(bt-.04)/2),np.eye(3),A(.225,.145,(bt-.04)/2),.004)
+    bt=W(.450,.425); yb=-.415; s.box(42,A(0,yb,bt-.02),np.eye(3),A(.25,.17,.020),.006); s.box(41,A(0,yb,(bt-.04)/2),np.eye(3),A(.225,.145,(bt-.04)/2),.004)
     s.head(lean*.55); s.folds(crunch=t); return s,None
 
 @add('revrow','reverse-grip-barbell-row','Rematore con bilanciere a presa supina',M(['latissimus','trapezius'],['biceps','brachialis','deltoid-post','teres-major',ES]),(-52,8,(0,0,.8),2.1),(-132,16,(0,0,.8),2.1),down=1.1,up=1.8,low=.35,high=.35)
 def revrow(t):
     """Palms forward, hands at shoulder width: the trunk stays still and the elbows pass close to the body, the bar comes to the navel."""
-    s=S(); a=50; R=upright(a); hip=A(0,-.305,.09+np.sqrt(.800**2-.25**2)); s.torso(hip,R); g=.225; sh=s.sho(1); feet(s,.120,11,.25)
+    s=S(); a=55; R=upright(a); hip=A(0,-.255,.09+np.sqrt(.800**2-.20**2)); s.torso(hip,R); g=.225; sh=s.sho(1); feet(s,.120,11,.25)
     b0=A(0,sh[1]-.03,sh[2]-np.sqrt(ARM_**2-(g-.193)**2-.03**2)); b1=(hip+R@A(0,W(.172,.160),.120))*A(0,1,1); bar=mix(b0,b1,t)+Y*W(.036,.018)*np.sin(np.pi*t); s.barbell(bar)
     for m in(-1,1): s.arm(m,bar+X*m*g,R@A(m*W(.34,.22),-1,-.35),unit(mix(Y,R[:,1]*.4+Y,t)))
     s.head(HD(a)*.35); s.folds(); return s,None
@@ -72,7 +72,7 @@ def revrow(t):
 @add('zercher','zercher-squat','Zercher squat',M([QUAD,GL],['adductors',ES,'biceps','soleus']),(-40,8,(0,0,.85),2.0),(-138,8,(0,0,.85),2.0),down=2.0,low=.3,up=1.3,high=.4)
 def zercher(t):
     """The bar lies in the bend of the elbows, close to the belly, fists up: a deep squat with the trunk more upright than with the bar on the back."""
-    s=S(); hy=mix(-.030,-.265,t); u,f=.262,W(.205,.190); lean=brentq(lambda a:hy+u*np.sin(a)+f*np.cos(a)-mix(.120,.040,t),-.5,.85); R=rotx(-lean); hip=A(0,hy,mix(.925,.470,t)); s.torso(hip,R); bar=hip+R@A(0,f,u); s.barbell(bar); feet(s,.200,26)
+    s=S(); hy=mix(-.045,-.265,t); u,f=.262,W(.205,.190); lean=brentq(lambda a:hy+u*np.sin(a)+f*np.cos(a)-mix(.145,.040,t),-.5,.85); R=rotx(-lean); hip=A(0,hy,mix(.925,.470,t)); s.torso(hip,R); bar=hip+R@A(0,f,u); s.barbell(bar); feet(s,.200,26)
     for m in(-1,1):
         sh=s.sho(m); v=bar+R@A(m*.225,-.035,-.030)-sh; e=sh+unit(v)*UPPER; h=e+R@unit(A(-m*.42,.60,.86))*FORE; s.arm(m,h,None,R@unit(A(0,-.75,.55)),bar=R@unit(A(1,0,m*.35)),el=e)
     s.head(lean*.5); s.folds(crunch=t); return s,None
