@@ -4,6 +4,14 @@ which is held; the colours mark the muscles that are stretched, not muscles that
 from legs2 import *
 QF_=['rectus-femoris','vastus-lateralis','vastus-medialis']; SLOW=dict(down=2.3,low=3.4,up=2.1,high=.8)   # slowly in, held for two seconds, slowly out
 
+def curl(s,i,*a):
+    """Fingers of an open hand bent towards the palm: angles of the three bones. The drawn figure uses its hanging hand, see soft()."""
+    s.relaxed=False
+    if hasattr(s,'hand_'): s.hand_[i]['curl']=a
+def soft(s):
+    """Before the arm whose fingers lie round something: the drawn figure bends them as in a hanging hand."""
+    s.relaxed=not hasattr(s,'hand_')
+
 def wall(s,y,g=60,w=.38,h=1.70): s.box(g,A(0,y+.03,h/2),np.eye(3),A(w,.03,h/2),.004)
 def yz(a): a=np.radians(a); return A(0,np.cos(a),np.sin(a))   # direction in the side plane: 0 = forward (towards the feet of who lies on the back), 90 = up
 def flatleg(s,m,hip):
@@ -37,7 +45,7 @@ def quadstand(t):
     s=S(); hip=A(-.030*_u(t,0,.3),-.030,.940); s.torso(hip,upright(mix(1,-1,t)),rz(-12*_u(t,.2,.7))@upright(mix(2,0,t))); s.leg(-1,A(-.085,-.055,.09),unit(A(-.08,1,0)),Y); o,R=s.fr['pelvis']; h=o+R@A(.088,0,0)
     a=mix(4,3,_u(t,0,.6))-12*_u(t,.40,1); q=mix(14,152,_u(t,0,.92)); r=np.radians(a-q); f=A(0,np.sin(r),-np.cos(r)); g=A(0,np.cos(r),np.sin(r)); c=np.radians(mix(-10,58,_u(t,.22,.88)))
     k=h+A(0,np.sin(np.radians(a)),-np.cos(np.radians(a)))*.43; an=k+f*.43; toe=g*np.cos(c)+f*np.sin(c); up=g*np.sin(c)-f*np.cos(c); s.deck=-.12*_u(t,.0,.16); s.leg(1,an,toe,None,up=up,kn=k); s.deck=0.
-    w=_u(t,.14,.92); p=an+toe*W(.074,.080)+up*W(.030,.028); q0=s.sho(1)+A(.085,.03,-.595); mid=s.sho(1)+unit(A(.10,-.40,-.95))*.56; hd=(1-w)**2*q0+2*w*(1-w)*mid+w*w*p+X*.103*np.sin(np.pi*_u(t,.30,1)); w=_u(t,.48,1); v=hd-s.sho(1); hd=s.sho(1)+v*(lambda x,L:-.010*np.logaddexp(-x/.010,-L/.010)/x)(np.linalg.norm(v),W(.568,.553)); s.arm(1,hd,A(.35,-1,.2),unit(slerp(-X,unit(-up-X*.2),w)),flat=unit(slerp(-Z,unit(-X*.95+toe*.15),w))); s.hand_[1]['curl']=(mix(8,46,w**2),mix(16,100,w**2),mix(22,130,w**2))
+    w=_u(t,.14,.92); p=an+toe*W(.074,.080)+up*W(.030,.028); q0=s.sho(1)+A(.085,.03,-.595); mid=s.sho(1)+unit(A(.10,-.40,-.95))*.56; hd=(1-w)**2*q0+2*w*(1-w)*mid+w*w*p+X*.103*np.sin(np.pi*_u(t,.30,1)); w=_u(t,.48,1); v=hd-s.sho(1); hd=s.sho(1)+v*(lambda x,L:-.010*np.logaddexp(-x/.010,-L/.010)/x)(np.linalg.norm(v),W(.568,.553)); soft(s); s.arm(1,hd,A(.35,-1,.2),unit(slerp(-X,unit(-up-X*.2),w)),flat=unit(slerp(-Z,unit(-X*.95+toe*.15),w))); curl(s,1,mix(8,46,w**2),mix(16,100,w**2),mix(22,130,w**2))
     y=.47; s.arm(-1,A(-.215,y-.026,1.30),A(-.4,-.1,-1),Y,flat=unit(A(-.08,0,1))); wall(s,y); s.head(); s.folds(); return s,None
 
 @add('hipflexor','kneeling-hip-flexor-stretch','Allungamento dei flessori dell\'anca in ginocchio',right('rectus-femoris',helpers=('tensor-fasciae',)),(60,7,(0,.10,.62),1.75),(122,9,(0,.10,.62),1.75),**SLOW)
@@ -65,7 +73,7 @@ def kneechest(t):
 def butterfly(t):
     """Sitting, soles together, hands on the feet: the knees sink towards the floor and the trunk leans a little forward from the hips, back long."""
     s=S(); lean=mix(9,23,t); s.torso(A(0,-.02,W(.112,.106)),upright(lean)); z=mix(.62,.20,t)
-    for m in(-1,1): s.leg(m,A(m*.072,.285,.062),unit(A(m*.10,1,.0)),A(m*1,.05,z),up=unit(A(m*1,-.10,.12))); s.arm(m,A(m*.108,W(.350,.330),.082),A(m*1,-.5,.2),unit(A(-m*1,0,-.25)),flat=unit(A(-m*.12,1,-.15))); s.hand_[0 if m<0 else 1]['curl']=(30,62,84)
+    for m in(-1,1): s.leg(m,A(m*.072,.285,.062),unit(A(m*.10,1,.0)),A(m*1,.05,z),up=unit(A(m*1,-.10,.12))); soft(s); s.arm(m,A(m*.108,W(.350,.330),.082),A(m*1,-.5,.2),unit(A(-m*1,0,-.25)),flat=unit(A(-m*.12,1,-.15))); curl(s,0 if m<0 else 1,30,62,84)
     mat(s,-.42,.62,.62); s.head(np.radians(lean)*.6); s.folds(crunch=.3*t); return s,None
 
 @add('greatstretch','worlds-greatest-stretch','World\'s greatest stretch',{**right('rectus-femoris'),'gluteus-maximus:L':.5,'pectoralis:L':.5,'obliques':.5},(-52,9,(0,.05,.55),2.0),(118,5,(0,.05,.55),2.0),down=2.6,low=3.0,up=2.3,high=.9)
@@ -115,7 +123,7 @@ def crossshoulder(t):
 def ohtriceps(t):
     """The right elbow points to the ceiling, the hand hangs behind the neck; the left hand on the elbow brings it a little further behind the head."""
     s=S(); stand(s,.10,8,.0,0); sh=s.sho(1); a=np.radians(mix(26,18,t)); b=np.radians(mix(11,W(1,4),t)); d=unit(A(np.sin(a),np.sin(b),np.cos(a))); el=sh+d*UPPER; fx=np.radians(mix(58,38,t)); b_=A(-.42,-.90,0); b_=unit(b_-d*(b_@d)); f=-d*np.cos(fx)+b_*np.sin(fx); s.arm(1,el+f*FORE,None,unit(A(0,1,-.4)),flat=unit(f+A(-.15,0,-.1)),el=el)
-    n=unit(A(.45,-.70,.60)); p=el+n*.034-A(.012,0,0); s.arm(-1,p,A(-1,-.5,.5),-n,flat=unit(A(.80,-.15,-.58))); s.hand_[0]['curl']=(48,100,132); s.head(-.50); s.folds(); return s,None
+    n=unit(A(.45,-.70,.60)); p=el+n*.034-A(.012,0,0); soft(s); s.arm(-1,p,A(-1,-.5,.5),-n,flat=unit(A(.80,-.15,-.58))); curl(s,0,48,100,132); s.head(-.50); s.folds(); return s,None
 
 @add('doorchest','doorway-chest-stretch','Allungamento dei pettorali allo stipite della porta',M(['pectoralis'],['deltoid-ant']),(-40,7,(0,.05,1.0),2.2),(-138,8,(0,.05,1.0),2.2),**SLOW)
 def doorchest(t):
@@ -127,7 +135,7 @@ def doorchest(t):
 @add('sideneck','side-neck-stretch','Allungamento laterale del collo',right('trapezius'),(14,6,(0,.0,1.30),1.25),(166,8,(0,.0,1.30),1.25),**SLOW)
 def sideneck(t):
     """The head leans to the left, the left hand only rests on it; the right shoulder stays low."""
-    s=S(); stand(s,.10,8,.0,0); q=mix(6,36,t); headtilt(s,q); c,H=s.fr['head']; v=unit(A(.72,.02,.70)); p=c+H@v*W(.110,.112); s.arm(-1,p,A(-1,.1,.4),-H@v,flat=unit(H@A(.68,.0,-.74))); s.hand_[0]['curl']=(44,72,90); hangs(s,1,.13,.05); s.folds(); return s,None
+    s=S(); stand(s,.10,8,.0,0); q=mix(6,36,t); headtilt(s,q); c,H=s.fr['head']; v=unit(A(.72,.02,.70)); p=c+H@v*W(.110,.112); soft(s); s.arm(-1,p,A(-1,.1,.4),-H@v,flat=unit(H@A(.68,.0,-.74))); curl(s,0,44,72,90); hangs(s,1,.13,.05); s.folds(); return s,None
 
 @add('forearmstretch','kneeling-forearm-stretch','Allungamento degli avambracci in ginocchio',M(['forearm-flexors'],[]),(66,9,(0,.10,.42),1.6),(142,14,(0,.10,.42),1.6),**SLOW)
 def forearmstretch(t):
