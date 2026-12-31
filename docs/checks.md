@@ -179,6 +179,14 @@ someone new.
 | bodyweight-calf-raise | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-30 |
 | jumping-jack | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-30 |
 | jump-squat | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-30 |
+| machine-incline-press | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-30 |
+| machine-lateral-raise | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-30 |
+| machine-high-row | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-30 |
+| chest-supported-t-bar-row | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-30 |
+| machine-dip | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-30 |
+| machine-triceps-extension | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-30 |
+| leg-press-calf-raise | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-30 |
+| standing-leg-curl | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-30 |
 
 ## Notes
 

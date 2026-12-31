@@ -50,9 +50,9 @@ def seatrev(t):
 def tkick(t):
     """Left knee and hand on the bench: the right upper arm stays level beside the trunk, only the elbow opens."""
     s=S(); top=.415; R=upright(75); hip=A(.10,-.02,.905); s.torso(hip,R); s.bench(top,-.42,.72)
-    s.leg(-1,A(.012,-.44,top+.052),unit(A(0,-.927,-.375)),A(0,.6,-1),up=A(0,.375,-.927)); s.leg(1,A(.25,-.22,.09),unit(A(.12,1,0)),A(.1,1,0))
+    s.leg(-1,A(.012,-.44,top+.052),unit(A(0,-.927,-.375)),A(0,.6,-1),up=A(0,.375,-.927)); s.leg(1,A(.22,-.30,.09),unit(A(.12,1,0)),A(.1,1,0))
     sl,sr=s.sho(-1),s.sho(1); s.arm(-1,A(sl[0]-.005,sl[1]+.045,top+.023),A(-.35,-1,0),-Z-Y*.12,flat=unit(Y-Z*.12))
-    e=sr+unit(A(.17,-1,-.03))*UPPER; a=np.radians(mix(-4,80,t)); d=unit(A(.05,-np.sin(a),-np.cos(a))); ax=unit(A(0,np.cos(a),-np.sin(a))); h=e+d*FORE; s.arm(1,h,palm=-X,bar=ax,el=e); s.dumbbell(110,h,ax); s.head(.28); s.folds(); return s,None
+    e=sr+unit(A(.17,-1,.02))*UPPER; a=np.radians(mix(-4,80,t)); d=unit(A(.12,-np.sin(a),-np.cos(a))); ax=unit(A(0,np.cos(a),-np.sin(a))); h=e+d*FORE; s.arm(1,h,palm=-X,bar=ax,el=e); s.dumbbell(110,h,ax); s.head(.28); s.folds(); return s,None
 
 @add('revcurl','reverse-barbell-curl','Curl inverso con bilanciere',M(['brachioradialis'],['brachialis','biceps']),(-34,6,(0,.05,.9),1.95),(-146,8,(0,.05,.9),1.95),down=1.2,up=2.0,low=.3,high=.35)
 def revcurl(t):
@@ -65,19 +65,19 @@ def revcurl(t):
 @add('crosscurl','cross-body-hammer-curl','Curl a martello incrociato',right('brachialis','brachioradialis',helpers=('biceps','forearm-flexors')),(24,6,(0,.03,.93),2.0),(112,8,(0,.03,.93),2.0),down=1.2,up=2.0,low=.3,high=.35)
 def crosscurl(t):
     """Thumb up all the way: the right forearm crosses the front of the body towards the left shoulder, the elbow stays at the side."""
-    s=S(); stand(s,.12,12,.0,1); a=np.radians(mix(10,118,t)); y=np.radians(mix(0,56,t**1.4))
-    e=s.sho(1)+unit(A(mix(.145,.11,t),mix(.07,.24,t),-1))*UPPER; d=A(-np.sin(y)*np.sin(a),np.cos(y)*np.sin(a),-np.cos(a)); ax=A(-np.sin(y)*np.cos(a),np.cos(y)*np.cos(a),np.sin(a)); h=e+d*FORE+X*.058*(1-t)
+    s=S(); stand(s,.12,12,.0,1); a=np.radians(mix(12,116,t)); y=np.radians(mix(0,50,t**1.4))
+    e=s.sho(1)+unit(A(mix(.27,.11,t),mix(.07,.24,t),-1))*UPPER; d=A(-np.sin(y)*np.sin(a),np.cos(y)*np.sin(a),-np.cos(a)); ax=A(-np.sin(y)*np.cos(a),np.cos(y)*np.cos(a),np.sin(a)); h=e+d*FORE+X*.020*(1-t)
     s.arm(1,h,palm=A(-np.cos(y),-np.sin(y),0),bar=ax,el=e); s.dumbbell(110,h,ax)
-    a=np.radians(8); d=A(0,np.sin(a),-np.cos(a)); e=s.sho(-1)+unit(A(-.145,.07,-1))*UPPER; h=e+d*FORE-X*.048; ax=A(0,np.cos(a),np.sin(a)); s.arm(-1,h,palm=X,bar=ax,el=e); s.dumbbell(115,h,ax)
+    a=np.radians(8); d=A(0,np.sin(a),-np.cos(a)); e=s.sho(-1)+unit(A(-.27,.07,-1))*UPPER; h=e+d*FORE-X*.020; ax=A(0,np.cos(a),np.sin(a)); s.arm(-1,h,palm=X,bar=ax,el=e); s.dumbbell(115,h,ax)
     s.head(); s.folds(); return s,None
 
 @add('spider','spider-curl','Spider curl',M(['biceps'],['brachialis','brachioradialis']),(56,8,(0,.05,.72),2.0),(28,10,(0,.05,.72),2.0),down=1.2,up=2.0,low=.3,high=.35)
 def spider(t):
     """Chest on the inclined bench, shoulders past its end: the upper arms hang straight down and stay there, only the elbows bend."""
-    s=S(); i_=np.radians(45); zc=A(0,np.cos(i_),np.sin(i_)); fr=A(0,np.sin(i_),-np.cos(i_)); R=np.stack([X,fr,zc],1); hip=A(0,-.20,.845); s.torso(hip,R)
+    s=S(); i_=np.radians(45); zc=A(0,np.cos(i_),np.sin(i_)); fr=A(0,np.sin(i_),-np.cos(i_)); R=np.stack([X,fr,zc],1); hip=A(0,-.20,.825); s.torso(hip,R)
     for m in(-1,1): s.leg(m,A(m*.33,-.62,.131),unit(A(m*.1,1,-.35)),A(m*.5,.6,-.4),up=A(0,.35,1))
     a=np.radians(mix(14,126,t)); d=A(0,np.sin(a),-np.cos(a)); n=A(0,np.cos(a),np.sin(a)); w=mix(-6,8,t); H=[]
     for m in(-1,1): e=s.sho(m)+A(m*.02,.02,-1)*UPPER; H.append((e,s.wrist(m,e,d,n,w,X)))
     for m,(e,h) in zip((-1,1),H): s.arm(m,h,palm=n,el=e,bend=w)
     c=(H[0][1]+H[1][1])/2; s.barbell(A(0,c[1],c[2]),r=.125,half=.018,inner=.60,sleeve=.24)
-    moves.adjustable_bench(s,hip+fr*.118-zc*.30,zc,.12,.62,top_w=.12); s.head(.15); s.folds(); return s,None
+    moves.adjustable_bench(s,hip+fr*.118-zc*.18,zc,.12,.50,top_w=.12); s.head(.15); s.folds(); return s,None

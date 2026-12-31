@@ -4159,5 +4159,185 @@
       "jump squat",
       "squat con salto"
     ]
+  },
+  "machine-incline-press": {
+    "name_en": "Machine incline press",
+    "name_it": "Chest press inclinata alla macchina",
+    "main": "front",
+    "equipment": [
+      "machine",
+      "weight-plate"
+    ],
+    "prime": [
+      "pectoralis"
+    ],
+    "helper": [
+      "deltoid-ant",
+      "triceps"
+    ],
+    "free_exercise_db": [
+      "Leverage_Incline_Chest_Press"
+    ],
+    "names": [
+      "incline press machine",
+      "chest press inclinata alla macchina"
+    ],
+    "gear": "gym"
+  },
+  "machine-lateral-raise": {
+    "name_en": "Machine lateral raise",
+    "name_it": "Alzate laterali alla macchina",
+    "main": "front",
+    "equipment": [
+      "machine"
+    ],
+    "prime": [
+      "deltoid-lat"
+    ],
+    "helper": [
+      "deltoid-ant",
+      "deltoid-post",
+      "trapezius"
+    ],
+    "free_exercise_db": [],
+    "names": [
+      "machine lateral raise",
+      "alzate laterali alla macchina"
+    ]
+  },
+  "machine-high-row": {
+    "name_en": "Machine high row",
+    "name_it": "High row alla macchina",
+    "main": "back",
+    "equipment": [
+      "machine"
+    ],
+    "prime": [
+      "latissimus"
+    ],
+    "helper": [
+      "biceps",
+      "brachialis",
+      "deltoid-post",
+      "infraspinatus",
+      "teres-major",
+      "trapezius"
+    ],
+    "free_exercise_db": [
+      "Leverage_High_Row"
+    ],
+    "names": [
+      "high row",
+      "high row alla macchina"
+    ]
+  },
+  "chest-supported-t-bar-row": {
+    "name_en": "Chest-supported T-bar row",
+    "name_it": "T-bar row con petto appoggiato",
+    "main": "back",
+    "equipment": [
+      "machine",
+      "weight-plate"
+    ],
+    "prime": [
+      "latissimus",
+      "trapezius"
+    ],
+    "helper": [
+      "biceps",
+      "brachialis",
+      "deltoid-post",
+      "infraspinatus",
+      "teres-major"
+    ],
+    "free_exercise_db": [
+      "Lying_T-Bar_Row"
+    ],
+    "names": [
+      "lying t-bar row",
+      "t-bar row con petto appoggiato"
+    ]
+  },
+  "machine-dip": {
+    "name_en": "Machine dip",
+    "name_it": "Dip alla macchina",
+    "main": "front",
+    "equipment": [
+      "machine"
+    ],
+    "prime": [
+      "triceps"
+    ],
+    "helper": [
+      "deltoid-ant",
+      "pectoralis"
+    ],
+    "free_exercise_db": [
+      "Dip_Machine"
+    ],
+    "names": [
+      "dip machine",
+      "dip alla macchina"
+    ]
+  },
+  "machine-triceps-extension": {
+    "name_en": "Machine triceps extension",
+    "name_it": "Estensioni tricipiti alla macchina",
+    "main": "back",
+    "equipment": [
+      "machine"
+    ],
+    "prime": [
+      "triceps"
+    ],
+    "helper": [],
+    "free_exercise_db": [
+      "Machine_Triceps_Extension"
+    ],
+    "names": [
+      "estensioni tricipiti alla macchina"
+    ]
+  },
+  "leg-press-calf-raise": {
+    "name_en": "Calf raise on the leg press",
+    "name_it": "Calf alla leg press",
+    "main": "front",
+    "equipment": [
+      "machine",
+      "weight-plate"
+    ],
+    "prime": [
+      "gastrocnemius",
+      "soleus"
+    ],
+    "helper": [],
+    "free_exercise_db": [
+      "Calf_Press_On_The_Leg_Press_Machine"
+    ],
+    "names": [
+      "calf press on the leg press",
+      "calf alla leg press"
+    ]
+  },
+  "standing-leg-curl": {
+    "name_en": "Standing leg curl",
+    "name_it": "Leg curl in piedi",
+    "main": "back",
+    "equipment": [
+      "machine"
+    ],
+    "prime": [
+      "biceps-femoris",
+      "semitendinosus"
+    ],
+    "helper": [
+      "gastrocnemius"
+    ],
+    "free_exercise_db": [
+      "Standing_Leg_Curl"
+    ],
+    "names": [
+      "leg curl in piedi"
+    ]
   }
 }
