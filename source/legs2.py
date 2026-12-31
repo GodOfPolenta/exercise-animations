@@ -15,7 +15,7 @@ def clasped(s,y=.30,z=.33):
     for m in(-1,1): s.arm(m,q+R@A(m*.026,y,z),R@A(m*.9,-.2,-1),R@A(-m*1,0,0),flat=R@unit(A(-m*.06,.75,.60)))
 def loop(s,side,at=.80,g=122):
     """A short band round both thighs, just above the knees. side: from the left knee to the right one."""
-    C=[]; ax=[]; r=lambda a:inked(s)*np.interp(np.degrees(a),[-90,0,60,90],[.024,.020,.006,0])+.008+np.interp(np.degrees(a),[-90,-67.5,-45,-22.5,0,22.5,45,67.5,90],W([.050,.046,.046,.050,.055,.062,.074,.083,.092],[.068,.062,.059,.058,.059,.060,.064,.074,.084]))
+    C=[]; ax=[]; r=lambda a:inked(s)*np.interp(np.degrees(a),[-90,0,60,90],[.024,.020,.006,0])+.008+np.interp(np.degrees(a),[-90,-67.5,-45,-22.5,0,22.5,45,67.5,90],[.050,.046,.046,.050,.055,.062,.074,.083,.092] if inked(s) else W([.092,.083,.074,.062,.055,.050,.046,.046,.050],[.068,.062,.059,.058,.059,.060,.062,.064,.068]))
     for i in(0,1): h,k=s.fr[f'leg{i}'][:2]; C.append(mix(h,k,at)); ax.append(unit(k-h))
     dn=unit(ax[0]+ax[1]); X_=unit(side-dn*(side@dn)); fw=unit(np.cross(dn,X_)); ring=[C[0]+r(a)*(-X_*np.cos(a)+fw*np.sin(a)) for a in np.linspace(-np.pi/2,np.pi/2,9)]+[C[1]+r(a)*(X_*np.cos(a)+fw*np.sin(a)) for a in np.linspace(np.pi/2,-np.pi/2,9)]
     for j in range(4): elastic(s,g,[p+dn*(j-1.5)*.008 for p in ring+ring[:1]],1.,.0066)
@@ -73,7 +73,7 @@ def stepknee(t):
 @add('pistol','kettlebell-pistol-squat','Pistol squat con kettlebell',right(QUAD[0],QUAD[1],QUAD[2],GL,helpers=(*HAM,'adductors','gluteus-medius','soleus')),(54,7,(0,.12,.78),2.0),(128,9,(0,.12,.78),2.0),down=2.2,low=.3,up=1.7,high=.4)
 def pistol(t):
     """On the right leg only: the hips go back and down as far as they can, the left leg stretches forward just above the floor, the kettlebell in front of the chest keeps the balance."""
-    s=S(); lean=mix(3,41,t); hip=A(mix(.015,.005,t),mix(-.010,-.225,t),mix(.940,.375,t)); R=upright(lean); s.torso(hip,R); toe=unit(A(.10,1,0)); s.leg(1,A(.030,-.055,.09),toe,unit(A(.10,1,.02)))
+    s=S(); lean=mix(3,41,t); hip=A(mix(.015,.005,t),mix(-.010,-.235,t)-.028*np.sin(np.pi*t),mix(.940,.375,t)); R=upright(lean); s.torso(hip,R); toe=unit(A(.10,1,0)); s.leg(1,A(.030,-.055,.09),toe,unit(A(.10,1,.02)))
     a=np.radians(mix(24,79,t)); d=unit(A(-.03,np.sin(a),-np.cos(a))); h0=s.fr['pelvis'][0]+s.fr['pelvis'][1]@A(-.088,0,0); an=h0+d*.846; p=np.radians(mix(38,82,t)); s.leg(-1,an,unit(A(0,np.cos(p),np.sin(p))),unit(A(0,1,.6)),up=unit(A(0,-np.sin(p),np.cos(p))))
     u=unit(A(0,.20,-1)); u=-R[:,2]; h=hip+R@A(0,mix(.270,.325,t),mix(.455,W(.530,.540),t))
     for m in(-1,1): g=h+X*m*.084+u*.045; s.arm(m,g,R@A(m*.3,.1,-1),unit(-X*m-R[:,1]*.25),bar=R@unit(A(m*.10,-.38,1)),el=ik(s.sho(m),g,UPPER,FORE,R@A(m*.35,-.05,-1)))
