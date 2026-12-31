@@ -44,11 +44,11 @@ def rackpull(t):
         x=m*.585; y=_by(_k0); s.box(60+i,A(x,y,.465-.0145-.022),np.eye(3),A(.045,.17,.022),.005); s.tube(62+i,A(x,y,.03),A(x,y,.41),.030); s.box(64+i,A(x,y,.018),np.eye(3),A(.055,.26,.018),.005)
     s.head(HD(max(float(_lean(u)),0))*.35); s.folds(); return s,None
 
-_pz=PchipInterpolator([0,.13,.26,.38,.50,1],[0,-.055,-.100,-.045,0,0]); _pu=PchipInterpolator([0,.26,.40,.52,.75,1],[0,0,.035,.19,.68,1])
+_pz=PchipInterpolator([0,.05,.13,.20,.26,.32,.40,.50,.58,1],[0,-.007,-.045,-.085,-.100,-.085,-.040,-.008,0,0]); _pu=PchipInterpolator([0,.22,.30,.38,.46,.55,.64,.73,.82,.91,1],[0,0,.006,.030,.085,.190,.345,.53,.725,.895,1])   # the elbow turns evenly: slow near the shoulders
 @add('pushpress','push-press','Push press',M([['deltoid-ant','deltoid-lat'],QUAD],['triceps',GL,'trapezius','serratus']),(-34,6,(0,0,1.10),2.5),(-146,6,(0,0,1.10),2.5),down=1.7,low=.45,up=2.0,high=.4)
 def pushpress(t):
     """A short dip with the trunk upright, then the legs drive the bar off the shoulders and the arms finish the press."""
-    u=float(_pu(t)); d=float(_pz(t)); s=S(); hz=.94+d; s.torso(A(0,.005+d*.12,hz),upright(float(moves.ohp_lean(u)))); feet(s,.13,14)
+    u=float(_pu(t)); d=float(_pz(t)); s=S(); hz=.935+d; s.torso(A(0,.005+d*.12,hz),upright(float(moves.ohp_lean(u)))); feet(s,.13,14)
     sh=s.sho(1); bar=A(0,float(moves.ohp_y(u)),sh[2]+mix(.040,.612,u)); s.barbell(bar)
     for m in(-1,1): s.arm(m,bar+X*m*.280,A(m*mix(.16,.42,u),mix(.55,.42,u),-1+.5*u),Y)
     b=float(moves.ohp_back(u)); s.head(.02+2.2*b,back=b); s.folds(crunch=-d); return s,None
@@ -56,7 +56,7 @@ def pushpress(t):
 @add('boxsquat','box-squat','Box squat',M([QUAD,GL],['adductors',HAM,ES]),(-46,9,(0,-.08,.86),2.1),(-130,10,(0,-.08,.86),2.1),down=2.0,low=.6,up=1.3,high=.4)
 def boxsquat(t):
     """The hips go far back and sit down on the box without falling on it; the shins stay almost upright, the back stays firm, then he stands up."""
-    s=S(); hz=mix(.932,.512,t); hy=mix(.030,-.325,t**.92); Lb,off=.475,W(-.105,-.102); lean=brentq(lambda a:hy+Lb*np.sin(a)+off*np.cos(a)-mix(-.01,.0,t),-.3,1.4); R=rotx(-lean); hip=A(0,hy,hz); s.torso(hip,R); feet(s,.215,24); bar=hip+R@A(0,off,Lb); s.barbell(bar)
+    s=S(); hz=mix(.919,.512,t); hy=mix(.030,-.325,t**.92); Lb,off=.475,W(-.105,-.102); lean=brentq(lambda a:hy+Lb*np.sin(a)+off*np.cos(a)-mix(-.01,.0,t),-.3,1.4); R=rotx(-lean); hip=A(0,hy,hz); s.torso(hip,R); feet(s,.215,24); bar=hip+R@A(0,off,Lb); s.barbell(bar)
     for m in(-1,1): s.arm(m,bar+A(m*.42,0,0),A(m*.25,-.30,-1),R[:,1])
     bt=.395; yb=-.415; s.box(42,A(0,yb,bt-.02),np.eye(3),A(.25,.17,.020),.006); s.box(41,A(0,yb,(bt-.04)/2),np.eye(3),A(.225,.145,(bt-.04)/2),.004)
     s.head(lean*.55); s.folds(crunch=t); return s,None
@@ -72,7 +72,7 @@ def revrow(t):
 @add('zercher','zercher-squat','Zercher squat',M([QUAD,GL],['adductors',ES,'biceps','soleus']),(-40,8,(0,0,.85),2.0),(-138,8,(0,0,.85),2.0),down=2.0,low=.3,up=1.3,high=.4)
 def zercher(t):
     """The bar lies in the bend of the elbows, close to the belly, fists up: a deep squat with the trunk more upright than with the bar on the back."""
-    s=S(); hy=mix(-.030,-.265,t); u,f=.262,W(.205,.190); lean=brentq(lambda a:hy+u*np.sin(a)+f*np.cos(a)-mix(.120,.040,t),-.5,.85); R=rotx(-lean); hip=A(0,hy,mix(.932,.470,t)); s.torso(hip,R); bar=hip+R@A(0,f,u); s.barbell(bar); feet(s,.200,26)
+    s=S(); hy=mix(-.030,-.265,t); u,f=.262,W(.205,.190); lean=brentq(lambda a:hy+u*np.sin(a)+f*np.cos(a)-mix(.120,.040,t),-.5,.85); R=rotx(-lean); hip=A(0,hy,mix(.925,.470,t)); s.torso(hip,R); bar=hip+R@A(0,f,u); s.barbell(bar); feet(s,.200,26)
     for m in(-1,1):
         sh=s.sho(m); v=bar+R@A(m*.225,-.035,-.030)-sh; e=sh+unit(v)*UPPER; h=e+R@unit(A(-m*.42,.60,.86))*FORE; s.arm(m,h,None,R@unit(A(0,-.75,.55)),bar=R@unit(A(1,0,m*.35)),el=e)
     s.head(lean*.5); s.folds(crunch=t); return s,None
