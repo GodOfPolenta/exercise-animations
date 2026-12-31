@@ -78,9 +78,9 @@ def butterfly(t):
 
 @add('greatstretch','worlds-greatest-stretch','World\'s greatest stretch',{**right('rectus-femoris'),'gluteus-maximus:L':.5,'pectoralis:L':.5,'obliques':.5},(-52,9,(0,.05,.55),2.0),(118,5,(0,.05,.55),2.0),down=2.6,low=3.0,up=2.3,high=.9)
 def greatstretch(t):
-    """A long lunge with the left foot in front, both hands on the floor inside it: the right hand stays, the left arm opens towards the ceiling and the eyes follow it."""
+    """A long lunge with the left foot in front, the hands on the floor on the two sides of it: the right hand stays, the left arm opens towards the ceiling and the eyes follow it."""
     s=S(); q=_u(t,0,1); hip=A(0,-.02,mix(.385,.375,q)); s.torso(hip,upright(mix(W(67,70),W(50,54),q))@rz(4*q),upright(mix(W(72,77),W(46,49),q))@rz(58*q)); s.leg(-1,A(-.115,.46,.09),unit(A(-.06,1,0)),A(-.25,1,.5)); toe,up,an=tiptoe(58,-.855); s.leg(1,an+X*.10,toe,A(.05,.25,-1),up=up)
-    s.arm(1,A(.165,.455,.026),A(1,-.6,.1),-Z,flat=unit(A(.10,1,0))); o,R=s.fr['torso']; sh=s.sho(-1); d0=unit(A(-.005,W(.408,.400),.030)-sh); d1=unit(A(-1,.45,-.05)); d2=unit(A(-.28,-.06,1)); d=slerp(slerp(d0,d1,q),slerp(d1,d2,q),q); L=mix(np.linalg.norm(A(-.005,W(.408,.400),.030)-sh),W(.588,.565),_u(t,.0,.85))*(1-W(.085,.07)*np.sin(np.pi*min(1.,t/.8))**2); n=slerp(-Z,unit(A(-.9,.45,-.25)),q); f=slerp(unit(A(-.05,1,0)),d,_u(t,.05,.45)); s.arm(-1,sh+d*L,A(-1,-.4,.1),n,flat=unit(f-n*(f@n)))
+    s.arm(1,A(.165,.455,.026),A(1,-.6,.1),-Z,flat=unit(A(.10,1,0))); sh=s.sho(-1); h0=A(-.325,W(.425,.420),.030); d0=unit(h0-sh); d1=unit(A(-1,.35,-.05)); d2=unit(A(-.28,-.06,1)); d=slerp(slerp(d0,d1,q),slerp(d1,d2,q),q); L=mix(np.linalg.norm(h0-sh),W(.588,.565),_u(t,.0,.85))*(1-W(.05,.04)*np.sin(np.pi*min(1.,t/.8))**2); n=slerp(-Z,unit(A(-.9,.45,-.25)),q); f=slerp(unit(A(-.05,1,0)),d,_u(t,.05,.45)); s.arm(-1,sh+d*L,A(-1,-.4,.1),n,flat=unit(f-n*(f@n)))
     mat(s,-1.02,.80,.42); headturn(s,50*q,mix(.35,-.12,q)); s.folds(crunch=.4); return s,None
 
 # --- back, shoulders, arms
@@ -95,7 +95,7 @@ def prone(a): a=np.radians(a); z=A(0,np.cos(a),np.sin(a)); return np.stack([X,np
 @add('cat','cat-stretch','Posizione del gatto',M([ES],['trapezius','latissimus']),(68,8,(0,.12,.40),1.6),(142,16,(0,.12,.40),1.6),**SLOW)
 def cat(t):
     """On hands and knees: the pelvis tucks under, the back goes up into an arch and the head hangs."""
-    s=S(); hip=A(0,mix(-.005,.055,t),mix(.475,W(.480,.489),t)); s.torso(hip,prone(mix(13,62,t)),prone(mix(14,-8,t)))
+    s=S(); e=0 if hasattr(s,'hand_') else 1; hip=A(0,mix(-.005,.055,t),mix(.475,W(.480,.489),t)+.018*e); s.torso(hip,prone(mix(13,62,t)),prone(mix(14,-8,t)+5*e))   # the drawn figure has no shoulder blades that reach: a little higher
     for m in(-1,1): kneel(s,m,A(m*.092,.003,.043),.006); s.arm(m,A(m*.190,.490,.026),A(m*.35,-1,0),-Z,flat=Y)
     mat(s,-.66,.78,.42); s.head(mix(.12,-.68,t)); s.folds(crunch=t); return s,None
 
