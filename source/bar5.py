@@ -44,7 +44,7 @@ def rackpull(t):
         x=m*.585; y=_by(_k0); s.box(60+i,A(x,y,.465-.0145-.022),np.eye(3),A(.045,.17,.022),.005); s.tube(62+i,A(x,y,.03),A(x,y,.41),.030); s.box(64+i,A(x,y,.018),np.eye(3),A(.055,.26,.018),.005)
     s.head(HD(max(float(_lean(u)),0))*.35); s.folds(); return s,None
 
-_pz=PchipInterpolator([0,.05,.13,.20,.26,.32,.40,.50,.58,1],[0,-.007,-.045,-.085,-.100,-.085,-.040,-.008,0,0]); _pu=PchipInterpolator([0,.22,.30,.38,.46,.55,.64,.73,.82,.91,1],[0,0,.006,.030,.085,.190,.345,.53,.725,.895,1])   # the elbow turns evenly: slow near the shoulders
+_pz=PchipInterpolator([0,.05,.13,.20,.26,.32,.40,.50,.58,1],[0,-.007,-.045,-.085,-.100,-.085,-.040,-.008,0,0]); _pu=PchipInterpolator([0,.22,.30,.38,.46,.55,.64,.73,.82,.91,1],[0,0,.006,.030,.085,.190,.345,.53,.735,.915,1])   # the elbow turns evenly: slow near the shoulders
 @add('pushpress','push-press','Push press',M([['deltoid-ant','deltoid-lat'],QUAD],['triceps',GL,'trapezius','serratus']),(-34,6,(0,0,1.10),2.5),(-146,6,(0,0,1.10),2.5),down=1.7,low=.45,up=2.0,high=.4)
 def pushpress(t):
     """A short dip with the trunk upright, then the legs drive the bar off the shoulders and the arms finish the press."""
@@ -65,8 +65,8 @@ def boxsquat(t):
 def revrow(t):
     """Palms forward, hands at shoulder width: the trunk stays still and the elbows pass close to the body, the bar comes to the navel."""
     s=S(); a=50; R=upright(a); hip=A(0,-.305,.09+np.sqrt(.800**2-.25**2)); s.torso(hip,R); g=.225; sh=s.sho(1); feet(s,.120,11,.25)
-    b0=A(0,sh[1]-.03,sh[2]-np.sqrt(ARM_**2-(g-.193)**2-.03**2)); b1=(hip+R@A(0,W(.172,.160),.120))*A(0,1,1); bar=mix(b0,b1,t)+Y*.015*np.sin(np.pi*t); s.barbell(bar)
-    for m in(-1,1): s.arm(m,bar+X*m*g,R@A(m*.22,-1,-.35),unit(mix(Y,R[:,1]*.4+Y,t)))
+    b0=A(0,sh[1]-.03,sh[2]-np.sqrt(ARM_**2-(g-.193)**2-.03**2)); b1=(hip+R@A(0,W(.172,.160),.120))*A(0,1,1); bar=mix(b0,b1,t)+Y*W(.036,.018)*np.sin(np.pi*t); s.barbell(bar)
+    for m in(-1,1): s.arm(m,bar+X*m*g,R@A(m*W(.34,.22),-1,-.35),unit(mix(Y,R[:,1]*.4+Y,t)))
     s.head(HD(a)*.35); s.folds(); return s,None
 
 @add('zercher','zercher-squat','Zercher squat',M([QUAD,GL],['adductors',ES,'biceps','soleus']),(-40,8,(0,0,.85),2.0),(-138,8,(0,0,.85),2.0),down=2.0,low=.3,up=1.3,high=.4)
