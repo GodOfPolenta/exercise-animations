@@ -7488,5 +7488,1565 @@
     "how": "one reviewer for English and Italian"
    }
   }
+ },
+ "bent-arm-dumbbell-pullover": {
+  "files": "b27d662849b3",
+  "checks": {
+   "measured": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "joints.py, warp.py, smooth.py, fit.py and audit.py, man and woman, after the last correction"
+   },
+   "technique": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "start, middle and end, both views, man and woman, with the audit lines; reviewer of the technique"
+   },
+   "biomechanics": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "muscles, joint ranges, balance and line of the load, with the audit lines; reviewer of the biomechanics"
+   },
+   "picture": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "both views enlarged, man, woman and drawn man; reviewer of the pictures"
+   },
+   "second look": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "a new reviewer on the final version; finished files looked at again after the render"
+   },
+   "text": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique, and once more by a new reader"
+   },
+   "translation": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "one reviewer for English and Italian"
+   }
+  }
+ },
+ "incline-dumbbell-fly": {
+  "files": "c0194ad5eca6",
+  "checks": {
+   "measured": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "joints.py, warp.py, smooth.py, fit.py and audit.py, man and woman, after the last correction"
+   },
+   "technique": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "start, middle and end, both views, man and woman, with the audit lines; reviewer of the technique"
+   },
+   "biomechanics": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "muscles, joint ranges, balance and line of the load, with the audit lines; reviewer of the biomechanics"
+   },
+   "picture": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "both views enlarged, man, woman and drawn man; reviewer of the pictures"
+   },
+   "second look": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "a new reviewer on the final version; finished files looked at again after the render"
+   },
+   "text": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique, and once more by a new reader"
+   },
+   "translation": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "one reviewer for English and Italian"
+   }
+  }
+ },
+ "neutral-grip-dumbbell-bench-press": {
+  "files": "f77a07e68276",
+  "checks": {
+   "measured": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "joints.py, warp.py, smooth.py, fit.py and audit.py, man and woman, after the last correction"
+   },
+   "technique": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "start, middle and end, both views, man and woman, with the audit lines; reviewer of the technique"
+   },
+   "biomechanics": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "muscles, joint ranges, balance and line of the load, with the audit lines; reviewer of the biomechanics"
+   },
+   "picture": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "both views enlarged, man, woman and drawn man; reviewer of the pictures"
+   },
+   "second look": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "a new reviewer on the final version; finished files looked at again after the render"
+   },
+   "text": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique, and once more by a new reader"
+   },
+   "translation": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "one reviewer for English and Italian"
+   }
+  }
+ },
+ "seated-bent-over-reverse-fly": {
+  "files": "66f01a34b6bc",
+  "checks": {
+   "measured": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "joints.py, warp.py, smooth.py, fit.py and audit.py, man and woman, after the last correction"
+   },
+   "technique": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "start, middle and end, both views, man and woman, with the audit lines; reviewer of the technique"
+   },
+   "biomechanics": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "muscles, joint ranges, balance and line of the load, with the audit lines; reviewer of the biomechanics"
+   },
+   "picture": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "both views enlarged, man, woman and drawn man; reviewer of the pictures"
+   },
+   "second look": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "a new reviewer on the final version; finished files looked at again after the render"
+   },
+   "text": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique, and once more by a new reader"
+   },
+   "translation": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "one reviewer for English and Italian"
+   }
+  }
+ },
+ "dumbbell-triceps-kickback": {
+  "files": "272107a3a8a9",
+  "checks": {
+   "measured": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "joints.py, warp.py, smooth.py, fit.py and audit.py, man and woman, after the last correction"
+   },
+   "technique": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "start, middle and end, both views, man and woman, with the audit lines; reviewer of the technique"
+   },
+   "biomechanics": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "muscles, joint ranges, balance and line of the load, with the audit lines; reviewer of the biomechanics"
+   },
+   "picture": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "both views enlarged, man, woman and drawn man; reviewer of the pictures"
+   },
+   "second look": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "a new reviewer on the final version; finished files looked at again after the render"
+   },
+   "text": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique, and once more by a new reader"
+   },
+   "translation": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "one reviewer for English and Italian"
+   }
+  }
+ },
+ "reverse-barbell-curl": {
+  "files": "399aa99bf205",
+  "checks": {
+   "measured": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "joints.py, warp.py, smooth.py, fit.py and audit.py, man and woman, after the last correction"
+   },
+   "technique": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "start, middle and end, both views, man and woman, with the audit lines; reviewer of the technique"
+   },
+   "biomechanics": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "muscles, joint ranges, balance and line of the load, with the audit lines; reviewer of the biomechanics"
+   },
+   "picture": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "both views enlarged, man, woman and drawn man; reviewer of the pictures"
+   },
+   "second look": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "a new reviewer on the final version; finished files looked at again after the render"
+   },
+   "text": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique, and once more by a new reader"
+   },
+   "translation": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "one reviewer for English and Italian"
+   }
+  }
+ },
+ "cross-body-hammer-curl": {
+  "files": "abd36f602ad1",
+  "checks": {
+   "measured": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "joints.py, warp.py, smooth.py, fit.py and audit.py, man and woman, after the last correction"
+   },
+   "technique": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "start, middle and end, both views, man and woman, with the audit lines; reviewer of the technique"
+   },
+   "biomechanics": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "muscles, joint ranges, balance and line of the load, with the audit lines; reviewer of the biomechanics"
+   },
+   "picture": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "both views enlarged, man, woman and drawn man; reviewer of the pictures"
+   },
+   "second look": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "a new reviewer on the final version; finished files looked at again after the render"
+   },
+   "text": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique, and once more by a new reader"
+   },
+   "translation": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "one reviewer for English and Italian"
+   }
+  }
+ },
+ "spider-curl": {
+  "files": "0894991bfdd4",
+  "checks": {
+   "measured": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "joints.py, warp.py, smooth.py, fit.py and audit.py, man and woman, after the last correction"
+   },
+   "technique": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "start, middle and end, both views, man and woman, with the audit lines; reviewer of the technique"
+   },
+   "biomechanics": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "muscles, joint ranges, balance and line of the load, with the audit lines; reviewer of the biomechanics"
+   },
+   "picture": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "both views enlarged, man, woman and drawn man; reviewer of the pictures"
+   },
+   "second look": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "a new reviewer on the final version; finished files looked at again after the render"
+   },
+   "text": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique, and once more by a new reader"
+   },
+   "translation": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "one reviewer for English and Italian"
+   }
+  }
+ },
+ "walking-lunge": {
+  "files": "c6153b3e7255",
+  "checks": {
+   "measured": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "joints.py, warp.py, smooth.py, fit.py and audit.py, man and woman, after the last correction"
+   },
+   "technique": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "start, middle and end, both views, man and woman, with the audit lines; reviewer of the technique"
+   },
+   "biomechanics": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "muscles, joint ranges, balance and line of the load, with the audit lines; reviewer of the biomechanics"
+   },
+   "picture": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "both views enlarged, man, woman and drawn man; reviewer of the pictures"
+   },
+   "second look": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "a new reviewer on the final version; finished files looked at again after the render"
+   },
+   "text": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique, and once more by a new reader"
+   },
+   "translation": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "one reviewer for English and Italian"
+   }
+  }
+ },
+ "lateral-lunge": {
+  "files": "cfc5fa0ea129",
+  "checks": {
+   "measured": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "joints.py, warp.py, smooth.py, fit.py and audit.py, man and woman, after the last correction"
+   },
+   "technique": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "start, middle and end, both views, man and woman, with the audit lines; reviewer of the technique"
+   },
+   "biomechanics": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "muscles, joint ranges, balance and line of the load, with the audit lines; reviewer of the biomechanics"
+   },
+   "picture": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "both views enlarged, man, woman and drawn man; reviewer of the pictures"
+   },
+   "second look": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "a new reviewer on the final version; finished files looked at again after the render"
+   },
+   "text": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique, and once more by a new reader"
+   },
+   "translation": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "one reviewer for English and Italian"
+   }
+  }
+ },
+ "plie-dumbbell-squat": {
+  "files": "c894fb645bdb",
+  "checks": {
+   "measured": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "joints.py, warp.py, smooth.py, fit.py and audit.py, man and woman, after the last correction"
+   },
+   "technique": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "start, middle and end, both views, man and woman, with the audit lines; reviewer of the technique"
+   },
+   "biomechanics": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "muscles, joint ranges, balance and line of the load, with the audit lines; reviewer of the biomechanics"
+   },
+   "picture": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "both views enlarged, man, woman and drawn man; reviewer of the pictures"
+   },
+   "second look": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "a new reviewer on the final version; finished files looked at again after the render"
+   },
+   "text": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique, and once more by a new reader"
+   },
+   "translation": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "one reviewer for English and Italian"
+   }
+  }
+ },
+ "curtsy-lunge": {
+  "files": "f1bb9c2a96b6",
+  "checks": {
+   "measured": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "joints.py, warp.py, smooth.py, fit.py and audit.py, man and woman, after the last correction"
+   },
+   "technique": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "start, middle and end, both views, man and woman, with the audit lines; reviewer of the technique"
+   },
+   "biomechanics": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "muscles, joint ranges, balance and line of the load, with the audit lines; reviewer of the biomechanics"
+   },
+   "picture": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "both views enlarged, man, woman and drawn man; reviewer of the pictures"
+   },
+   "second look": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "a new reviewer on the final version; finished files looked at again after the render"
+   },
+   "text": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique, and once more by a new reader"
+   },
+   "translation": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "one reviewer for English and Italian"
+   }
+  }
+ },
+ "step-up-with-knee-raise": {
+  "files": "7dcc9d17d43b",
+  "checks": {
+   "measured": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "joints.py, warp.py, smooth.py, fit.py and audit.py, man and woman, after the last correction"
+   },
+   "technique": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "start, middle and end, both views, man and woman, with the audit lines; reviewer of the technique"
+   },
+   "biomechanics": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "muscles, joint ranges, balance and line of the load, with the audit lines; reviewer of the biomechanics"
+   },
+   "picture": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "both views enlarged, man, woman and drawn man; reviewer of the pictures"
+   },
+   "second look": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "a new reviewer on the final version; finished files looked at again after the render"
+   },
+   "text": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique, and once more by a new reader"
+   },
+   "translation": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "one reviewer for English and Italian"
+   }
+  }
+ },
+ "kettlebell-pistol-squat": {
+  "files": "c9cb854e9614",
+  "checks": {
+   "measured": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "joints.py, warp.py, smooth.py, fit.py and audit.py, man and woman, after the last correction"
+   },
+   "technique": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "start, middle and end, both views, man and woman, with the audit lines; reviewer of the technique"
+   },
+   "biomechanics": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "muscles, joint ranges, balance and line of the load, with the audit lines; reviewer of the biomechanics"
+   },
+   "picture": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "both views enlarged, man, woman and drawn man; reviewer of the pictures"
+   },
+   "second look": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "a new reviewer on the final version; finished files looked at again after the render"
+   },
+   "text": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique, and once more by a new reader"
+   },
+   "translation": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "one reviewer for English and Italian"
+   }
+  }
+ },
+ "clamshell": {
+  "files": "96ded2ad3ff9",
+  "checks": {
+   "measured": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "joints.py, warp.py, smooth.py, fit.py and audit.py, man and woman, after the last correction"
+   },
+   "technique": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "start, middle and end, both views, man and woman, with the audit lines; reviewer of the technique"
+   },
+   "biomechanics": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "muscles, joint ranges, balance and line of the load, with the audit lines; reviewer of the biomechanics"
+   },
+   "picture": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "both views enlarged, man, woman and drawn man; reviewer of the pictures"
+   },
+   "second look": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "a new reviewer on the final version; finished files looked at again after the render"
+   },
+   "text": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique, and once more by a new reader"
+   },
+   "translation": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "one reviewer for English and Italian"
+   }
+  }
+ },
+ "monster-walk": {
+  "files": "e3dd463bc3a8",
+  "checks": {
+   "measured": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "joints.py, warp.py, smooth.py, fit.py and audit.py, man and woman, after the last correction"
+   },
+   "technique": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "start, middle and end, both views, man and woman, with the audit lines; reviewer of the technique"
+   },
+   "biomechanics": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "muscles, joint ranges, balance and line of the load, with the audit lines; reviewer of the biomechanics"
+   },
+   "picture": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "both views enlarged, man, woman and drawn man; reviewer of the pictures"
+   },
+   "second look": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "a new reviewer on the final version; finished files looked at again after the render"
+   },
+   "text": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique, and once more by a new reader"
+   },
+   "translation": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "one reviewer for English and Italian"
+   }
+  }
+ },
+ "wall-calf-stretch": {
+  "files": "4ea4033010ed",
+  "checks": {
+   "measured": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "joints.py, warp.py, smooth.py, fit.py and audit.py, man and woman, after the last correction"
+   },
+   "technique": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "start, middle and end, both views, man and woman, with the audit lines; reviewer of the technique"
+   },
+   "biomechanics": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "muscles, joint ranges, balance and line of the load, with the audit lines; reviewer of the biomechanics"
+   },
+   "picture": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "both views enlarged, man, woman and drawn man; reviewer of the pictures"
+   },
+   "second look": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "a new reviewer on the final version; finished files looked at again after the render"
+   },
+   "text": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique, and once more by a new reader"
+   },
+   "translation": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "one reviewer for English and Italian"
+   }
+  }
+ },
+ "lying-hamstring-stretch": {
+  "files": "c5758cffe789",
+  "checks": {
+   "measured": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "joints.py, warp.py, smooth.py, fit.py and audit.py, man and woman, after the last correction"
+   },
+   "technique": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "start, middle and end, both views, man and woman, with the audit lines; reviewer of the technique"
+   },
+   "biomechanics": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "muscles, joint ranges, balance and line of the load, with the audit lines; reviewer of the biomechanics"
+   },
+   "picture": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "both views enlarged, man, woman and drawn man; reviewer of the pictures"
+   },
+   "second look": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "a new reviewer on the final version; finished files looked at again after the render"
+   },
+   "text": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique, and once more by a new reader"
+   },
+   "translation": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "one reviewer for English and Italian"
+   }
+  }
+ },
+ "standing-quad-stretch": {
+  "files": "627a8b08ba3f",
+  "checks": {
+   "measured": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "joints.py, warp.py, smooth.py, fit.py and audit.py, man and woman, after the last correction"
+   },
+   "technique": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "start, middle and end, both views, man and woman, with the audit lines; reviewer of the technique"
+   },
+   "biomechanics": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "muscles, joint ranges, balance and line of the load, with the audit lines; reviewer of the biomechanics"
+   },
+   "picture": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "both views enlarged, man, woman and drawn man; reviewer of the pictures"
+   },
+   "second look": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "a new reviewer on the final version; finished files looked at again after the render"
+   },
+   "text": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique, and once more by a new reader"
+   },
+   "translation": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "one reviewer for English and Italian"
+   }
+  }
+ },
+ "kneeling-hip-flexor-stretch": {
+  "files": "5a5539463512",
+  "checks": {
+   "measured": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "joints.py, warp.py, smooth.py, fit.py and audit.py, man and woman, after the last correction"
+   },
+   "technique": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "start, middle and end, both views, man and woman, with the audit lines; reviewer of the technique"
+   },
+   "biomechanics": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "muscles, joint ranges, balance and line of the load, with the audit lines; reviewer of the biomechanics"
+   },
+   "picture": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "both views enlarged, man, woman and drawn man; reviewer of the pictures"
+   },
+   "second look": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "a new reviewer on the final version; finished files looked at again after the render"
+   },
+   "text": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique, and once more by a new reader"
+   },
+   "translation": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "one reviewer for English and Italian"
+   }
+  }
+ },
+ "figure-four-stretch": {
+  "files": "9edcbd54e609",
+  "checks": {
+   "measured": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "joints.py, warp.py, smooth.py, fit.py and audit.py, man and woman, after the last correction"
+   },
+   "technique": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "start, middle and end, both views, man and woman, with the audit lines; reviewer of the technique"
+   },
+   "biomechanics": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "muscles, joint ranges, balance and line of the load, with the audit lines; reviewer of the biomechanics"
+   },
+   "picture": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "both views enlarged, man, woman and drawn man; reviewer of the pictures"
+   },
+   "second look": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "a new reviewer on the final version; finished files looked at again after the render"
+   },
+   "text": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique, and once more by a new reader"
+   },
+   "translation": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "one reviewer for English and Italian"
+   }
+  }
+ },
+ "single-knee-to-chest": {
+  "files": "05ae9ab3488a",
+  "checks": {
+   "measured": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "joints.py, warp.py, smooth.py, fit.py and audit.py, man and woman, after the last correction"
+   },
+   "technique": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "start, middle and end, both views, man and woman, with the audit lines; reviewer of the technique"
+   },
+   "biomechanics": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "muscles, joint ranges, balance and line of the load, with the audit lines; reviewer of the biomechanics"
+   },
+   "picture": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "both views enlarged, man, woman and drawn man; reviewer of the pictures"
+   },
+   "second look": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "a new reviewer on the final version; finished files looked at again after the render"
+   },
+   "text": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique, and once more by a new reader"
+   },
+   "translation": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "one reviewer for English and Italian"
+   }
+  }
+ },
+ "butterfly-stretch": {
+  "files": "20670f27cecb",
+  "checks": {
+   "measured": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "joints.py, warp.py, smooth.py, fit.py and audit.py, man and woman, after the last correction"
+   },
+   "technique": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "start, middle and end, both views, man and woman, with the audit lines; reviewer of the technique"
+   },
+   "biomechanics": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "muscles, joint ranges, balance and line of the load, with the audit lines; reviewer of the biomechanics"
+   },
+   "picture": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "both views enlarged, man, woman and drawn man; reviewer of the pictures"
+   },
+   "second look": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "a new reviewer on the final version; finished files looked at again after the render"
+   },
+   "text": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique, and once more by a new reader"
+   },
+   "translation": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "one reviewer for English and Italian"
+   }
+  }
+ },
+ "worlds-greatest-stretch": {
+  "files": "d7a0525211e3",
+  "checks": {
+   "measured": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "joints.py, warp.py, smooth.py, fit.py and audit.py, man and woman, after the last correction"
+   },
+   "technique": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "start, middle and end, both views, man and woman, with the audit lines; reviewer of the technique"
+   },
+   "biomechanics": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "muscles, joint ranges, balance and line of the load, with the audit lines; reviewer of the biomechanics"
+   },
+   "picture": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "both views enlarged, man, woman and drawn man; reviewer of the pictures"
+   },
+   "second look": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "a new reviewer on the final version; finished files looked at again after the render"
+   },
+   "text": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique, and once more by a new reader"
+   },
+   "translation": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "one reviewer for English and Italian"
+   }
+  }
+ },
+ "cat-stretch": {
+  "files": "322ce4e0fea1",
+  "checks": {
+   "measured": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "joints.py, warp.py, smooth.py, fit.py and audit.py, man and woman, after the last correction"
+   },
+   "technique": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "start, middle and end, both views, man and woman, with the audit lines; reviewer of the technique"
+   },
+   "biomechanics": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "muscles, joint ranges, balance and line of the load, with the audit lines; reviewer of the biomechanics"
+   },
+   "picture": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "both views enlarged, man, woman and drawn man; reviewer of the pictures"
+   },
+   "second look": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "a new reviewer on the final version; finished files looked at again after the render"
+   },
+   "text": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique, and once more by a new reader"
+   },
+   "translation": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "one reviewer for English and Italian"
+   }
+  }
+ },
+ "childs-pose": {
+  "files": "f32a5020ce26",
+  "checks": {
+   "measured": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "joints.py, warp.py, smooth.py, fit.py and audit.py, man and woman, after the last correction"
+   },
+   "technique": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "start, middle and end, both views, man and woman, with the audit lines; reviewer of the technique"
+   },
+   "biomechanics": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "muscles, joint ranges, balance and line of the load, with the audit lines; reviewer of the biomechanics"
+   },
+   "picture": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "both views enlarged, man, woman and drawn man; reviewer of the pictures"
+   },
+   "second look": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "a new reviewer on the final version; finished files looked at again after the render"
+   },
+   "text": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique, and once more by a new reader"
+   },
+   "translation": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "one reviewer for English and Italian"
+   }
+  }
+ },
+ "lying-knee-across-body": {
+  "files": "92d7f81e46fb",
+  "checks": {
+   "measured": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "joints.py, warp.py, smooth.py, fit.py and audit.py, man and woman, after the last correction"
+   },
+   "technique": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "start, middle and end, both views, man and woman, with the audit lines; reviewer of the technique"
+   },
+   "biomechanics": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "muscles, joint ranges, balance and line of the load, with the audit lines; reviewer of the biomechanics"
+   },
+   "picture": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "both views enlarged, man, woman and drawn man; reviewer of the pictures"
+   },
+   "second look": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "a new reviewer on the final version; finished files looked at again after the render"
+   },
+   "text": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique, and once more by a new reader"
+   },
+   "translation": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "one reviewer for English and Italian"
+   }
+  }
+ },
+ "cross-body-shoulder-stretch": {
+  "files": "a5a028fc0fcc",
+  "checks": {
+   "measured": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "joints.py, warp.py, smooth.py, fit.py and audit.py, man and woman, after the last correction"
+   },
+   "technique": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "start, middle and end, both views, man and woman, with the audit lines; reviewer of the technique"
+   },
+   "biomechanics": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "muscles, joint ranges, balance and line of the load, with the audit lines; reviewer of the biomechanics"
+   },
+   "picture": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "both views enlarged, man, woman and drawn man; reviewer of the pictures"
+   },
+   "second look": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "a new reviewer on the final version; finished files looked at again after the render"
+   },
+   "text": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique, and once more by a new reader"
+   },
+   "translation": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "one reviewer for English and Italian"
+   }
+  }
+ },
+ "overhead-triceps-stretch": {
+  "files": "f0856622ca3c",
+  "checks": {
+   "measured": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "joints.py, warp.py, smooth.py, fit.py and audit.py, man and woman, after the last correction"
+   },
+   "technique": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "start, middle and end, both views, man and woman, with the audit lines; reviewer of the technique"
+   },
+   "biomechanics": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "muscles, joint ranges, balance and line of the load, with the audit lines; reviewer of the biomechanics"
+   },
+   "picture": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "both views enlarged, man, woman and drawn man; reviewer of the pictures"
+   },
+   "second look": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "a new reviewer on the final version; finished files looked at again after the render"
+   },
+   "text": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique, and once more by a new reader"
+   },
+   "translation": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "one reviewer for English and Italian"
+   }
+  }
+ },
+ "doorway-chest-stretch": {
+  "files": "dfaa504b80c8",
+  "checks": {
+   "measured": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "joints.py, warp.py, smooth.py, fit.py and audit.py, man and woman, after the last correction"
+   },
+   "technique": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "start, middle and end, both views, man and woman, with the audit lines; reviewer of the technique"
+   },
+   "biomechanics": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "muscles, joint ranges, balance and line of the load, with the audit lines; reviewer of the biomechanics"
+   },
+   "picture": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "both views enlarged, man, woman and drawn man; reviewer of the pictures"
+   },
+   "second look": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "a new reviewer on the final version; finished files looked at again after the render"
+   },
+   "text": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique, and once more by a new reader"
+   },
+   "translation": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "one reviewer for English and Italian"
+   }
+  }
+ },
+ "side-neck-stretch": {
+  "files": "53509a39e633",
+  "checks": {
+   "measured": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "joints.py, warp.py, smooth.py, fit.py and audit.py, man and woman, after the last correction"
+   },
+   "technique": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "start, middle and end, both views, man and woman, with the audit lines; reviewer of the technique"
+   },
+   "biomechanics": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "muscles, joint ranges, balance and line of the load, with the audit lines; reviewer of the biomechanics"
+   },
+   "picture": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "both views enlarged, man, woman and drawn man; reviewer of the pictures"
+   },
+   "second look": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "a new reviewer on the final version; finished files looked at again after the render"
+   },
+   "text": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique, and once more by a new reader"
+   },
+   "translation": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "one reviewer for English and Italian"
+   }
+  }
+ },
+ "kneeling-forearm-stretch": {
+  "files": "600e9a83394d",
+  "checks": {
+   "measured": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "joints.py, warp.py, smooth.py, fit.py and audit.py, man and woman, after the last correction"
+   },
+   "technique": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "start, middle and end, both views, man and woman, with the audit lines; reviewer of the technique"
+   },
+   "biomechanics": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "muscles, joint ranges, balance and line of the load, with the audit lines; reviewer of the biomechanics"
+   },
+   "picture": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "both views enlarged, man, woman and drawn man; reviewer of the pictures"
+   },
+   "second look": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "a new reviewer on the final version; finished files looked at again after the render"
+   },
+   "text": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique, and once more by a new reader"
+   },
+   "translation": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "one reviewer for English and Italian"
+   }
+  }
+ },
+ "stiff-leg-deadlift": {
+  "files": "c6ecde6afb45",
+  "checks": {
+   "measured": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "joints.py, warp.py, smooth.py, fit.py and audit.py, man and woman, after the last correction"
+   },
+   "technique": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "start, middle and end, both views, man and woman, with the audit lines; reviewer of the technique"
+   },
+   "biomechanics": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "muscles, joint ranges, balance and line of the load, with the audit lines; reviewer of the biomechanics"
+   },
+   "picture": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "both views enlarged, man, woman and drawn man; reviewer of the pictures"
+   },
+   "second look": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "a new reviewer on the final version; finished files looked at again after the render"
+   },
+   "text": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique, and once more by a new reader"
+   },
+   "translation": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "one reviewer for English and Italian"
+   }
+  }
+ },
+ "trap-bar-deadlift": {
+  "files": "25755e44ccc1",
+  "checks": {
+   "measured": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "joints.py, warp.py, smooth.py, fit.py and audit.py, man and woman, after the last correction"
+   },
+   "technique": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "start, middle and end, both views, man and woman, with the audit lines; reviewer of the technique"
+   },
+   "biomechanics": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "muscles, joint ranges, balance and line of the load, with the audit lines; reviewer of the biomechanics"
+   },
+   "picture": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "both views enlarged, man, woman and drawn man; reviewer of the pictures"
+   },
+   "second look": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "a new reviewer on the final version; finished files looked at again after the render"
+   },
+   "text": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique, and once more by a new reader"
+   },
+   "translation": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "one reviewer for English and Italian"
+   }
+  }
+ },
+ "rack-pull": {
+  "files": "aa327ac68ca6",
+  "checks": {
+   "measured": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "joints.py, warp.py, smooth.py, fit.py and audit.py, man and woman, after the last correction"
+   },
+   "technique": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "start, middle and end, both views, man and woman, with the audit lines; reviewer of the technique"
+   },
+   "biomechanics": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "muscles, joint ranges, balance and line of the load, with the audit lines; reviewer of the biomechanics"
+   },
+   "picture": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "both views enlarged, man, woman and drawn man; reviewer of the pictures"
+   },
+   "second look": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "a new reviewer on the final version; finished files looked at again after the render"
+   },
+   "text": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique, and once more by a new reader"
+   },
+   "translation": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "one reviewer for English and Italian"
+   }
+  }
+ },
+ "push-press": {
+  "files": "cf33ee16572d",
+  "checks": {
+   "measured": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "joints.py, warp.py, smooth.py, fit.py and audit.py, man and woman, after the last correction"
+   },
+   "technique": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "start, middle and end, both views, man and woman, with the audit lines; reviewer of the technique"
+   },
+   "biomechanics": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "muscles, joint ranges, balance and line of the load, with the audit lines; reviewer of the biomechanics"
+   },
+   "picture": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "both views enlarged, man, woman and drawn man; reviewer of the pictures"
+   },
+   "second look": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "a new reviewer on the final version; finished files looked at again after the render"
+   },
+   "text": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique, and once more by a new reader"
+   },
+   "translation": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "one reviewer for English and Italian"
+   }
+  }
+ },
+ "box-squat": {
+  "files": "f3de8d20b0d0",
+  "checks": {
+   "measured": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "joints.py, warp.py, smooth.py, fit.py and audit.py, man and woman, after the last correction"
+   },
+   "technique": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "start, middle and end, both views, man and woman, with the audit lines; reviewer of the technique"
+   },
+   "biomechanics": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "muscles, joint ranges, balance and line of the load, with the audit lines; reviewer of the biomechanics"
+   },
+   "picture": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "both views enlarged, man, woman and drawn man; reviewer of the pictures"
+   },
+   "second look": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "a new reviewer on the final version; finished files looked at again after the render"
+   },
+   "text": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique, and once more by a new reader"
+   },
+   "translation": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "one reviewer for English and Italian"
+   }
+  }
+ },
+ "reverse-grip-barbell-row": {
+  "files": "47e5e67c2b18",
+  "checks": {
+   "measured": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "joints.py, warp.py, smooth.py, fit.py and audit.py, man and woman, after the last correction"
+   },
+   "technique": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "start, middle and end, both views, man and woman, with the audit lines; reviewer of the technique"
+   },
+   "biomechanics": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "muscles, joint ranges, balance and line of the load, with the audit lines; reviewer of the biomechanics"
+   },
+   "picture": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "both views enlarged, man, woman and drawn man; reviewer of the pictures"
+   },
+   "second look": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "a new reviewer on the final version; finished files looked at again after the render"
+   },
+   "text": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique, and once more by a new reader"
+   },
+   "translation": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "one reviewer for English and Italian"
+   }
+  }
+ },
+ "zercher-squat": {
+  "files": "bde959d9a71a",
+  "checks": {
+   "measured": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "joints.py, warp.py, smooth.py, fit.py and audit.py, man and woman, after the last correction"
+   },
+   "technique": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "start, middle and end, both views, man and woman, with the audit lines; reviewer of the technique"
+   },
+   "biomechanics": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "muscles, joint ranges, balance and line of the load, with the audit lines; reviewer of the biomechanics"
+   },
+   "picture": {
+    "date": "2026-12-31",
+    "result": "fixed",
+    "how": "both views enlarged, man, woman and drawn man; reviewer of the pictures"
+   },
+   "second look": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "a new reviewer on the final version; finished files looked at again after the render"
+   },
+   "text": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "written points and instructions read by a reviewer of the technique, and once more by a new reader"
+   },
+   "translation": {
+    "date": "2026-12-31",
+    "result": "ok",
+    "how": "one reviewer for English and Italian"
+   }
+  }
  }
 }

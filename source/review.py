@@ -57,6 +57,7 @@ def render(names: list[str], folder: str) -> None:
         at = {
             "hands": (f["arm0"][2] + f["arm1"][2]) / 2,
             "hand": f["arm1"][2],
+            "lefthand": f["arm0"][2],
             "elbow": f["arm1"][1],
             "hip": f["pelvis"][0],
             "knees": (f["leg0"][1] + f["leg1"][1]) / 2,

@@ -1,6 +1,6 @@
 build/
 __pycache__/
-.lock
+*.lock
 source/rest.npz
 source/rest-dummy.npz
 source/march

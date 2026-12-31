@@ -195,6 +195,45 @@ someone new.
 | reverse-grip-pushdown | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
 | cable-internal-rotation | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
 | cable-hip-adduction | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| bent-arm-dumbbell-pullover | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| incline-dumbbell-fly | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| neutral-grip-dumbbell-bench-press | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| seated-bent-over-reverse-fly | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| dumbbell-triceps-kickback | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| reverse-barbell-curl | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| cross-body-hammer-curl | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| spider-curl | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| walking-lunge | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| lateral-lunge | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| plie-dumbbell-squat | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| curtsy-lunge | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| step-up-with-knee-raise | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| kettlebell-pistol-squat | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| clamshell | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| monster-walk | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| wall-calf-stretch | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| lying-hamstring-stretch | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| standing-quad-stretch | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| kneeling-hip-flexor-stretch | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| figure-four-stretch | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| single-knee-to-chest | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| butterfly-stretch | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| worlds-greatest-stretch | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| cat-stretch | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| childs-pose | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| lying-knee-across-body | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| cross-body-shoulder-stretch | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| overhead-triceps-stretch | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| doorway-chest-stretch | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| side-neck-stretch | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| kneeling-forearm-stretch | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| stiff-leg-deadlift | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| trap-bar-deadlift | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| rack-pull | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| push-press | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| box-squat | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| reverse-grip-barbell-row | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| zercher-squat | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
 
 ## Notes
 

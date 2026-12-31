@@ -4510,5 +4510,904 @@
     "names": [
       "adduzioni dell'anca al cavo"
     ]
+  },
+  "bent-arm-dumbbell-pullover": {
+    "name_en": "Bent-arm dumbbell pullover",
+    "name_it": "Pullover con manubrio a braccia piegate",
+    "main": "front",
+    "equipment": [
+      "dumbbells",
+      "bench"
+    ],
+    "prime": [
+      "pectoralis"
+    ],
+    "helper": [
+      "latissimus",
+      "serratus",
+      "teres-major",
+      "triceps"
+    ],
+    "free_exercise_db": [
+      "Bent-Arm_Dumbbell_Pullover"
+    ],
+    "names": [
+      "dumbbell pullover",
+      "pullover con manubrio"
+    ]
+  },
+  "incline-dumbbell-fly": {
+    "name_en": "Incline dumbbell fly",
+    "name_it": "Croci su panca inclinata",
+    "main": "front",
+    "equipment": [
+      "dumbbells",
+      "bench"
+    ],
+    "prime": [
+      "pectoralis"
+    ],
+    "helper": [
+      "deltoid-ant"
+    ],
+    "free_exercise_db": [
+      "Incline_Dumbbell_Flyes"
+    ],
+    "names": [
+      "incline fly",
+      "croci su panca inclinata"
+    ]
+  },
+  "neutral-grip-dumbbell-bench-press": {
+    "name_en": "Neutral-grip dumbbell bench press",
+    "name_it": "Panca piana con manubri a presa neutra",
+    "main": "front",
+    "equipment": [
+      "dumbbells",
+      "bench"
+    ],
+    "prime": [
+      "pectoralis"
+    ],
+    "helper": [
+      "deltoid-ant",
+      "serratus",
+      "triceps"
+    ],
+    "free_exercise_db": [
+      "Dumbbell_Bench_Press_with_Neutral_Grip"
+    ],
+    "names": [
+      "hammer grip bench press",
+      "panca piana con manubri a presa neutra"
+    ]
+  },
+  "seated-bent-over-reverse-fly": {
+    "name_en": "Seated bent-over reverse fly",
+    "name_it": "Alzate posteriori da seduto con manubri",
+    "main": "back",
+    "equipment": [
+      "dumbbells",
+      "bench"
+    ],
+    "prime": [
+      "deltoid-post"
+    ],
+    "helper": [
+      "infraspinatus",
+      "teres-major",
+      "trapezius"
+    ],
+    "free_exercise_db": [
+      "Seated_Bent-Over_Rear_Delt_Raise"
+    ],
+    "names": [
+      "seated rear delt raise",
+      "alzate posteriori da seduto"
+    ]
+  },
+  "dumbbell-triceps-kickback": {
+    "name_en": "Dumbbell triceps kickback",
+    "name_it": "Kickback per i tricipiti",
+    "main": "back",
+    "equipment": [
+      "dumbbells",
+      "bench"
+    ],
+    "prime": [
+      "triceps"
+    ],
+    "helper": [
+      "deltoid-post"
+    ],
+    "free_exercise_db": [
+      "Tricep_Dumbbell_Kickback"
+    ],
+    "names": [
+      "triceps kickback",
+      "kickback per i tricipiti"
+    ]
+  },
+  "reverse-barbell-curl": {
+    "name_en": "Reverse barbell curl",
+    "name_it": "Curl inverso con bilanciere",
+    "main": "front",
+    "equipment": [
+      "barbell"
+    ],
+    "prime": [
+      "brachioradialis"
+    ],
+    "helper": [
+      "biceps",
+      "brachialis",
+      "forearm-extensors"
+    ],
+    "free_exercise_db": [
+      "Reverse_Barbell_Curl"
+    ],
+    "names": [
+      "reverse curl",
+      "curl inverso con bilanciere"
+    ]
+  },
+  "cross-body-hammer-curl": {
+    "name_en": "Cross-body hammer curl",
+    "name_it": "Curl a martello incrociato",
+    "main": "front",
+    "equipment": [
+      "dumbbells"
+    ],
+    "prime": [
+      "brachialis",
+      "brachioradialis"
+    ],
+    "helper": [
+      "biceps",
+      "forearm-flexors"
+    ],
+    "free_exercise_db": [
+      "Cross_Body_Hammer_Curl"
+    ],
+    "names": [
+      "cross body curl",
+      "curl a martello incrociato"
+    ]
+  },
+  "spider-curl": {
+    "name_en": "Spider curl",
+    "name_it": "Spider curl",
+    "main": "front",
+    "equipment": [
+      "barbell",
+      "bench"
+    ],
+    "prime": [
+      "biceps"
+    ],
+    "helper": [
+      "brachialis",
+      "brachioradialis"
+    ],
+    "free_exercise_db": [
+      "Spider_Curl"
+    ],
+    "names": [
+      "spider curl"
+    ]
+  },
+  "walking-lunge": {
+    "name_en": "Walking lunge",
+    "name_it": "Affondi camminati a corpo libero",
+    "main": "front",
+    "equipment": [],
+    "prime": [
+      "gluteus-maximus",
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "helper": [
+      "adductors",
+      "biceps-femoris",
+      "gastrocnemius",
+      "semitendinosus",
+      "soleus"
+    ],
+    "free_exercise_db": [
+      "Bodyweight_Walking_Lunge"
+    ],
+    "names": [
+      "walking lunges",
+      "affondi camminati"
+    ]
+  },
+  "lateral-lunge": {
+    "name_en": "Lateral lunge",
+    "name_it": "Affondo laterale",
+    "main": "front",
+    "equipment": [],
+    "prime": [
+      "gluteus-maximus",
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "helper": [
+      "adductors",
+      "biceps-femoris",
+      "gluteus-medius",
+      "semitendinosus"
+    ],
+    "free_exercise_db": [],
+    "names": [
+      "side lunge",
+      "affondo laterale"
+    ]
+  },
+  "plie-dumbbell-squat": {
+    "name_en": "Plie dumbbell squat",
+    "name_it": "Squat sumo con manubrio",
+    "main": "front",
+    "equipment": [
+      "dumbbells"
+    ],
+    "prime": [
+      "adductors",
+      "gluteus-maximus",
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "helper": [
+      "biceps-femoris",
+      "erector-spinae",
+      "semitendinosus",
+      "soleus"
+    ],
+    "free_exercise_db": [
+      "Plie_Dumbbell_Squat"
+    ],
+    "names": [
+      "dumbbell sumo squat",
+      "squat sumo con manubrio"
+    ]
+  },
+  "curtsy-lunge": {
+    "name_en": "Curtsy lunge",
+    "name_it": "Affondo incrociato",
+    "main": "front",
+    "equipment": [],
+    "prime": [
+      "gluteus-maximus",
+      "gluteus-medius",
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "helper": [
+      "adductors",
+      "biceps-femoris",
+      "semitendinosus",
+      "soleus"
+    ],
+    "free_exercise_db": [],
+    "names": [
+      "curtsy lunges",
+      "affondo incrociato"
+    ]
+  },
+  "step-up-with-knee-raise": {
+    "name_en": "Step-up with knee raise",
+    "name_it": "Salita sul gradino con ginocchio alto",
+    "main": "front",
+    "equipment": [
+      "box"
+    ],
+    "prime": [
+      "gluteus-maximus",
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "helper": [
+      "adductors",
+      "biceps-femoris",
+      "gluteus-medius",
+      "semitendinosus",
+      "soleus"
+    ],
+    "free_exercise_db": [
+      "Step-up_with_Knee_Raise"
+    ],
+    "names": [
+      "step up con ginocchio alto"
+    ]
+  },
+  "kettlebell-pistol-squat": {
+    "name_en": "Kettlebell pistol squat",
+    "name_it": "Pistol squat con kettlebell",
+    "main": "front",
+    "equipment": [
+      "kettlebell"
+    ],
+    "prime": [
+      "gluteus-maximus",
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "helper": [
+      "adductors",
+      "biceps-femoris",
+      "gluteus-medius",
+      "semitendinosus",
+      "soleus"
+    ],
+    "free_exercise_db": [
+      "Kettlebell_Pistol_Squat"
+    ],
+    "names": [
+      "pistol squat con kettlebell"
+    ]
+  },
+  "clamshell": {
+    "name_en": "Clamshell",
+    "name_it": "Clamshell con elastico",
+    "main": "back",
+    "equipment": [
+      "band",
+      "mat"
+    ],
+    "prime": [
+      "gluteus-medius"
+    ],
+    "helper": [
+      "gluteus-maximus"
+    ],
+    "free_exercise_db": [],
+    "names": [
+      "clamshell con elastico"
+    ]
+  },
+  "monster-walk": {
+    "name_en": "Monster walk",
+    "name_it": "Monster walk con elastico",
+    "main": "front",
+    "equipment": [
+      "band"
+    ],
+    "prime": [
+      "gluteus-medius"
+    ],
+    "helper": [
+      "gluteus-maximus",
+      "rectus-femoris",
+      "tensor-fasciae",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "free_exercise_db": [
+      "Monster_Walk"
+    ],
+    "names": [
+      "monster walk con elastico"
+    ]
+  },
+  "wall-calf-stretch": {
+    "name_en": "Wall calf stretch",
+    "name_it": "Allungamento del polpaccio al muro",
+    "main": "back",
+    "equipment": [
+      "wall"
+    ],
+    "prime": [
+      "gastrocnemius"
+    ],
+    "helper": [
+      "soleus"
+    ],
+    "free_exercise_db": [
+      "Calf_Stretch_Hands_Against_Wall"
+    ],
+    "names": [
+      "calf stretch",
+      "allungamento del polpaccio al muro"
+    ]
+  },
+  "lying-hamstring-stretch": {
+    "name_en": "Lying hamstring stretch",
+    "name_it": "Allungamento dei femorali da sdraiato con cinghia",
+    "main": "front",
+    "equipment": [
+      "strap",
+      "mat"
+    ],
+    "prime": [
+      "biceps-femoris",
+      "semitendinosus"
+    ],
+    "helper": [
+      "gastrocnemius"
+    ],
+    "free_exercise_db": [
+      "Hamstring_Stretch"
+    ],
+    "names": [
+      "strap hamstring stretch",
+      "stretching femorali con cinghia"
+    ]
+  },
+  "standing-quad-stretch": {
+    "name_en": "Standing quad stretch",
+    "name_it": "Allungamento del quadricipite in piedi",
+    "main": "front",
+    "equipment": [
+      "wall"
+    ],
+    "prime": [
+      "rectus-femoris"
+    ],
+    "helper": [
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "free_exercise_db": [],
+    "names": [
+      "quad stretch",
+      "allungamento del quadricipite in piedi"
+    ]
+  },
+  "kneeling-hip-flexor-stretch": {
+    "name_en": "Kneeling hip flexor stretch",
+    "name_it": "Allungamento dei flessori dell'anca in ginocchio",
+    "main": "front",
+    "equipment": [
+      "mat"
+    ],
+    "prime": [
+      "rectus-femoris"
+    ],
+    "helper": [
+      "tensor-fasciae"
+    ],
+    "free_exercise_db": [
+      "Kneeling_Hip_Flexor"
+    ],
+    "names": [
+      "half-kneeling hip flexor stretch",
+      "allungamento dei flessori dell'anca"
+    ]
+  },
+  "figure-four-stretch": {
+    "name_en": "Figure four stretch",
+    "name_it": "Allungamento del gluteo da sdraiato (figura 4)",
+    "main": "front",
+    "equipment": [
+      "mat"
+    ],
+    "prime": [
+      "gluteus-maximus"
+    ],
+    "helper": [
+      "gluteus-medius"
+    ],
+    "free_exercise_db": [
+      "Ankle_On_The_Knee"
+    ],
+    "names": [
+      "figure 4 stretch",
+      "stretching glutei figura 4"
+    ]
+  },
+  "single-knee-to-chest": {
+    "name_en": "Single knee to chest",
+    "name_it": "Ginocchio al petto da sdraiato",
+    "main": "front",
+    "equipment": [
+      "mat"
+    ],
+    "prime": [
+      "gluteus-maximus"
+    ],
+    "helper": [
+      "erector-spinae"
+    ],
+    "free_exercise_db": [
+      "One_Knee_To_Chest"
+    ],
+    "names": [
+      "knee to chest stretch",
+      "ginocchio al petto"
+    ]
+  },
+  "butterfly-stretch": {
+    "name_en": "Butterfly stretch",
+    "name_it": "Allungamento a farfalla",
+    "main": "front",
+    "equipment": [
+      "mat"
+    ],
+    "prime": [
+      "adductors"
+    ],
+    "helper": [],
+    "free_exercise_db": [],
+    "names": [
+      "stretching a farfalla"
+    ]
+  },
+  "worlds-greatest-stretch": {
+    "name_en": "World's greatest stretch",
+    "name_it": "World's greatest stretch",
+    "main": "front",
+    "equipment": [
+      "mat"
+    ],
+    "prime": [
+      "rectus-femoris"
+    ],
+    "helper": [
+      "gluteus-maximus",
+      "obliques",
+      "pectoralis"
+    ],
+    "free_exercise_db": [
+      "Worlds_Greatest_Stretch"
+    ],
+    "names": [
+      "affondo con rotazione del busto"
+    ]
+  },
+  "cat-stretch": {
+    "name_en": "Cat stretch",
+    "name_it": "Posizione del gatto",
+    "main": "back",
+    "equipment": [
+      "mat"
+    ],
+    "prime": [
+      "erector-spinae"
+    ],
+    "helper": [
+      "latissimus",
+      "trapezius"
+    ],
+    "free_exercise_db": [
+      "Cat_Stretch"
+    ],
+    "names": [
+      "cat pose",
+      "posizione del gatto"
+    ]
+  },
+  "childs-pose": {
+    "name_en": "Child's pose",
+    "name_it": "Posizione del bambino",
+    "main": "back",
+    "equipment": [
+      "mat"
+    ],
+    "prime": [
+      "erector-spinae",
+      "latissimus"
+    ],
+    "helper": [
+      "gluteus-maximus",
+      "teres-major",
+      "trapezius"
+    ],
+    "free_exercise_db": [
+      "Childs_Pose"
+    ],
+    "names": [
+      "posizione del bambino"
+    ]
+  },
+  "lying-knee-across-body": {
+    "name_en": "Lying knee across body",
+    "name_it": "Torsione da sdraiato con ginocchio incrociato",
+    "main": "front",
+    "equipment": [
+      "mat"
+    ],
+    "prime": [
+      "gluteus-maximus"
+    ],
+    "helper": [
+      "erector-spinae",
+      "gluteus-medius",
+      "obliques"
+    ],
+    "free_exercise_db": [
+      "Knee_Across_The_Body"
+    ],
+    "names": [
+      "supine twist",
+      "torsione da sdraiato"
+    ]
+  },
+  "cross-body-shoulder-stretch": {
+    "name_en": "Cross-body shoulder stretch",
+    "name_it": "Allungamento della spalla con braccio incrociato",
+    "main": "back",
+    "equipment": [],
+    "prime": [
+      "deltoid-post"
+    ],
+    "helper": [
+      "infraspinatus",
+      "teres-major"
+    ],
+    "free_exercise_db": [
+      "Shoulder_Stretch"
+    ],
+    "names": [
+      "stretching della spalla"
+    ]
+  },
+  "overhead-triceps-stretch": {
+    "name_en": "Overhead triceps stretch",
+    "name_it": "Allungamento dei tricipiti sopra la testa",
+    "main": "back",
+    "equipment": [],
+    "prime": [
+      "triceps"
+    ],
+    "helper": [
+      "latissimus",
+      "teres-major"
+    ],
+    "free_exercise_db": [
+      "Triceps_Stretch"
+    ],
+    "names": [
+      "stretching dei tricipiti"
+    ]
+  },
+  "doorway-chest-stretch": {
+    "name_en": "Doorway chest stretch",
+    "name_it": "Allungamento dei pettorali allo stipite della porta",
+    "main": "front",
+    "equipment": [],
+    "prime": [
+      "pectoralis"
+    ],
+    "helper": [
+      "deltoid-ant"
+    ],
+    "free_exercise_db": [],
+    "names": [
+      "chest stretch",
+      "stretching del petto"
+    ]
+  },
+  "side-neck-stretch": {
+    "name_en": "Side neck stretch",
+    "name_it": "Allungamento laterale del collo",
+    "main": "back",
+    "equipment": [],
+    "prime": [
+      "trapezius"
+    ],
+    "helper": [],
+    "free_exercise_db": [
+      "Side_Neck_Stretch"
+    ],
+    "names": [
+      "neck stretch",
+      "stretching del collo"
+    ]
+  },
+  "kneeling-forearm-stretch": {
+    "name_en": "Kneeling forearm stretch",
+    "name_it": "Allungamento degli avambracci in ginocchio",
+    "main": "front",
+    "equipment": [
+      "mat"
+    ],
+    "prime": [
+      "forearm-flexors"
+    ],
+    "helper": [],
+    "free_exercise_db": [
+      "Kneeling_Forearm_Stretch"
+    ],
+    "names": [
+      "stretching degli avambracci"
+    ]
+  },
+  "stiff-leg-deadlift": {
+    "name_en": "Stiff-leg deadlift",
+    "name_it": "Stacco a gambe tese con bilanciere",
+    "main": "back",
+    "equipment": [
+      "barbell"
+    ],
+    "prime": [
+      "biceps-femoris",
+      "gluteus-maximus",
+      "semitendinosus"
+    ],
+    "helper": [
+      "adductors",
+      "brachioradialis",
+      "erector-spinae",
+      "forearm-flexors"
+    ],
+    "free_exercise_db": [
+      "Stiff-Legged_Barbell_Deadlift"
+    ],
+    "names": [
+      "stiff legged deadlift",
+      "stacco gambe tese"
+    ]
+  },
+  "trap-bar-deadlift": {
+    "name_en": "Trap bar deadlift",
+    "name_it": "Stacco con trap bar",
+    "main": "front",
+    "equipment": [
+      "trap-bar"
+    ],
+    "prime": [
+      "gluteus-maximus",
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "helper": [
+      "adductors",
+      "biceps-femoris",
+      "brachioradialis",
+      "erector-spinae",
+      "forearm-flexors",
+      "semitendinosus",
+      "trapezius"
+    ],
+    "free_exercise_db": [
+      "Trap_Bar_Deadlift"
+    ],
+    "names": [
+      "hex bar deadlift",
+      "stacco con barra esagonale"
+    ]
+  },
+  "rack-pull": {
+    "name_en": "Rack pull",
+    "name_it": "Rack pull",
+    "main": "back",
+    "equipment": [
+      "barbell",
+      "rack"
+    ],
+    "prime": [
+      "erector-spinae",
+      "gluteus-maximus",
+      "trapezius"
+    ],
+    "helper": [
+      "biceps-femoris",
+      "brachioradialis",
+      "forearm-flexors",
+      "latissimus",
+      "rectus-femoris",
+      "semitendinosus",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "free_exercise_db": [
+      "Rack_Pulls"
+    ],
+    "names": [
+      "rack pulls",
+      "stacco parziale"
+    ]
+  },
+  "push-press": {
+    "name_en": "Push press",
+    "name_it": "Push press",
+    "main": "front",
+    "equipment": [
+      "barbell"
+    ],
+    "prime": [
+      "deltoid-ant",
+      "deltoid-lat",
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "helper": [
+      "gluteus-maximus",
+      "serratus",
+      "trapezius",
+      "triceps"
+    ],
+    "free_exercise_db": [
+      "Push_Press"
+    ],
+    "names": [
+      "push press con bilanciere"
+    ]
+  },
+  "box-squat": {
+    "name_en": "Box squat",
+    "name_it": "Box squat",
+    "main": "front",
+    "equipment": [
+      "barbell",
+      "box"
+    ],
+    "prime": [
+      "gluteus-maximus",
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "helper": [
+      "adductors",
+      "biceps-femoris",
+      "erector-spinae",
+      "semitendinosus"
+    ],
+    "free_exercise_db": [
+      "Box_Squat"
+    ],
+    "names": [
+      "squat al box"
+    ]
+  },
+  "reverse-grip-barbell-row": {
+    "name_en": "Reverse-grip barbell row",
+    "name_it": "Rematore con bilanciere a presa supina",
+    "main": "back",
+    "equipment": [
+      "barbell"
+    ],
+    "prime": [
+      "latissimus",
+      "trapezius"
+    ],
+    "helper": [
+      "biceps",
+      "brachialis",
+      "deltoid-post",
+      "erector-spinae",
+      "teres-major"
+    ],
+    "free_exercise_db": [
+      "Reverse_Grip_Bent-Over_Rows"
+    ],
+    "names": [
+      "underhand barbell row",
+      "rematore presa supina"
+    ]
+  },
+  "zercher-squat": {
+    "name_en": "Zercher squat",
+    "name_it": "Zercher squat",
+    "main": "front",
+    "equipment": [
+      "barbell"
+    ],
+    "prime": [
+      "gluteus-maximus",
+      "rectus-femoris",
+      "vastus-lateralis",
+      "vastus-medialis"
+    ],
+    "helper": [
+      "adductors",
+      "biceps",
+      "erector-spinae",
+      "soleus"
+    ],
+    "free_exercise_db": [
+      "Zercher_Squats"
+    ],
+    "names": [
+      "zercher squats"
+    ]
   }
 }
