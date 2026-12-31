@@ -4339,5 +4339,176 @@
     "names": [
       "leg curl in piedi"
     ]
+  },
+  "underhand-pulldown": {
+    "name_en": "Underhand pulldown",
+    "name_it": "Lat machine a presa supina",
+    "main": "back",
+    "equipment": [
+      "cable"
+    ],
+    "prime": [
+      "latissimus"
+    ],
+    "helper": [
+      "biceps",
+      "brachialis",
+      "deltoid-post",
+      "teres-major",
+      "trapezius"
+    ],
+    "free_exercise_db": [
+      "Underhand_Cable_Pulldowns"
+    ],
+    "names": [
+      "reverse grip lat pulldown",
+      "lat machine a presa supina"
+    ]
+  },
+  "single-arm-cable-row": {
+    "name_en": "Single-arm cable row",
+    "name_it": "Pulley basso a un braccio",
+    "main": "back",
+    "equipment": [
+      "cable"
+    ],
+    "prime": [
+      "latissimus",
+      "trapezius"
+    ],
+    "helper": [
+      "biceps",
+      "brachialis",
+      "deltoid-post",
+      "infraspinatus",
+      "teres-major"
+    ],
+    "free_exercise_db": [
+      "Seated_One-arm_Cable_Pulley_Rows"
+    ],
+    "names": [
+      "one-arm cable row",
+      "pulley basso a un braccio"
+    ]
+  },
+  "cable-rear-delt-fly": {
+    "name_en": "Cable rear delt fly",
+    "name_it": "Croci inverse ai cavi",
+    "main": "back",
+    "equipment": [
+      "cable"
+    ],
+    "prime": [
+      "deltoid-post"
+    ],
+    "helper": [
+      "infraspinatus",
+      "teres-major",
+      "trapezius"
+    ],
+    "free_exercise_db": [
+      "Cable_Rear_Delt_Fly"
+    ],
+    "names": [
+      "croci inverse ai cavi"
+    ]
+  },
+  "high-cable-curl": {
+    "name_en": "High cable curl",
+    "name_it": "Curl ai cavi alti",
+    "main": "front",
+    "equipment": [
+      "cable"
+    ],
+    "prime": [
+      "biceps"
+    ],
+    "helper": [
+      "brachialis",
+      "brachioradialis"
+    ],
+    "free_exercise_db": [
+      "High_Cable_Curls"
+    ],
+    "names": [
+      "overhead cable curl",
+      "curl ai cavi alti"
+    ]
+  },
+  "single-arm-reverse-pushdown": {
+    "name_en": "Single-arm reverse pushdown",
+    "name_it": "Pushdown a un braccio a presa supina",
+    "main": "back",
+    "equipment": [
+      "cable"
+    ],
+    "prime": [
+      "triceps"
+    ],
+    "helper": [],
+    "free_exercise_db": [
+      "Cable_One_Arm_Tricep_Extension"
+    ],
+    "names": [
+      "pushdown a un braccio a presa supina"
+    ]
+  },
+  "reverse-grip-pushdown": {
+    "name_en": "Reverse-grip pushdown",
+    "name_it": "Pushdown a presa supina",
+    "main": "back",
+    "equipment": [
+      "cable"
+    ],
+    "prime": [
+      "triceps"
+    ],
+    "helper": [],
+    "free_exercise_db": [
+      "Reverse_Grip_Triceps_Pushdown"
+    ],
+    "names": [
+      "pushdown a presa supina"
+    ]
+  },
+  "cable-internal-rotation": {
+    "name_en": "Cable internal rotation",
+    "name_it": "Rotazione interna al cavo",
+    "main": "front",
+    "equipment": [
+      "cable"
+    ],
+    "prime": [],
+    "helper": [
+      "latissimus",
+      "pectoralis",
+      "teres-major"
+    ],
+    "free_exercise_db": [
+      "Cable_Internal_Rotation"
+    ],
+    "names": [
+      "rotazione interna al cavo"
+    ]
+  },
+  "cable-hip-adduction": {
+    "name_en": "Cable hip adduction",
+    "name_it": "Adduzioni dell'anca al cavo",
+    "main": "front",
+    "equipment": [
+      "cable"
+    ],
+    "prime": [
+      "adductors"
+    ],
+    "helper": [
+      "gluteus-medius"
+    ],
+    "free_exercise_db": [
+      "Cable_Hip_Adduction"
+    ],
+    "names": [
+      "adduzioni dell'anca al cavo"
+    ]
   }
 }

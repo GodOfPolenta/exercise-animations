@@ -187,6 +187,14 @@ someone new.
 | machine-triceps-extension | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-30 |
 | leg-press-calf-raise | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-30 |
 | standing-leg-curl | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-30 |
+| underhand-pulldown | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| single-arm-cable-row | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| cable-rear-delt-fly | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| high-cable-curl | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| single-arm-reverse-pushdown | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| reverse-grip-pushdown | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| cable-internal-rotation | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
+| cable-hip-adduction | ✓ | ✓ ² | ✓ ² | ✓ ² | ✓ | ✓ | ✓ | 2026-12-31 |
 
 ## Notes
 
